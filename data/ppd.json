@@ -507,5 +507,1789 @@
    "answer": 1,
    "explanation": "An n-year storm has a 1/n annual probability of being equaled or exceeded, so a 25-year storm has a 4% probability. (A 100-year storm = 1%, a 10-year storm = 10%.)"
   }
- ]
+ ],
+ "notes": {
+  "0": [
+   {
+    "term": "design development",
+    "gloss": "The phase that refines the schematic design into coordinated drawings fixing materials, systems, and dimensions."
+   }
+  ],
+  "2": [
+   {
+    "term": "Stormwater",
+    "gloss": "Rain runoff that must be collected, conveyed, and managed so it does not pond or flood the site."
+   },
+   {
+    "term": "positive drainage",
+    "gloss": "Grading that always slopes water away from buildings and toward inlets, never letting it pool."
+   },
+   {
+    "term": "drain inlet",
+    "gloss": "A surface opening, usually grated, that captures runoff and sends it into the storm system."
+   },
+   {
+    "term": "catch basin",
+    "gloss": "An inlet with a sump below the pipe that traps sediment and debris before water enters the line."
+   },
+   {
+    "term": "runoff coefficient",
+    "gloss": "A factor (0 to 1) for how much rain runs off rather than soaking into a surface."
+   },
+   {
+    "term": "n-year storm",
+    "gloss": "A storm intensity with a 1-in-n chance of being equaled or exceeded in any year."
+   },
+   {
+    "term": "holding pond",
+    "gloss": "A basin that detains stormwater and releases it slowly to limit downstream peak flow."
+   }
+  ],
+  "3": [
+   {
+    "term": "invert",
+    "gloss": "The elevation of the inside bottom of a pipe, used to set slope and connections."
+   },
+   {
+    "term": "building sewer",
+    "gloss": "The pipe carrying wastewater from the building drain out to the public sewer or septic system."
+   }
+  ],
+  "4": [
+   {
+    "term": "crown",
+    "gloss": "The raised centerline of a road or walk that sheds water to both sides."
+   }
+  ],
+  "5": [
+   {
+    "term": "90° (perpendicular) parking",
+    "gloss": "Stalls set at a right angle to the aisle, maximizing capacity but needing wider aisles."
+   }
+  ],
+  "6": [
+   {
+    "term": "2010 ADA Standards for Accessible Design",
+    "gloss": "The federal accessibility rules governing parking, routes, and facilities under the Americans with Disabilities Act."
+   },
+   {
+    "term": "parking access aisle",
+    "gloss": "The striped clear space beside an accessible stall for transfer and wheelchair maneuvering."
+   },
+   {
+    "term": "Van-accessible",
+    "gloss": "An accessible stall with a wider access aisle and added clearance to serve wheelchair vans."
+   }
+  ],
+  "7": [
+   {
+    "term": "Deciduous trees",
+    "gloss": "Trees that drop leaves in winter, shading in summer yet allowing solar gain when bare."
+   },
+   {
+    "term": "drip line",
+    "gloss": "The ground circle below a tree's outermost branches, marking the root-protection zone."
+   }
+  ],
+  "9": [
+   {
+    "term": "azimuth",
+    "gloss": "The sun's horizontal compass angle, measured from south (or north)."
+   },
+   {
+    "term": "altitude",
+    "gloss": "The sun's vertical angle above the horizon."
+   },
+   {
+    "term": "gnomonic projection",
+    "gloss": "A sun-path diagram projecting the sky dome onto a flat plane for shadow studies."
+   },
+   {
+    "term": "solar south",
+    "gloss": "True geographic south, the direction of the sun at solar noon."
+   },
+   {
+    "term": "magnetic south",
+    "gloss": "The direction a compass points, offset from true south by local declination."
+   },
+   {
+    "term": "magnetic declination",
+    "gloss": "The local angular difference between magnetic north and true (geographic) north."
+   }
+  ],
+  "10": [
+   {
+    "term": "passive solar system",
+    "gloss": "Heating or cooling that uses building form and materials, without pumps or fans."
+   },
+   {
+    "term": "Direct-gain systems",
+    "gloss": "Sunlight enters occupied space through glazing and is stored in floors and walls."
+   },
+   {
+    "term": "Indirect-gain systems",
+    "gloss": "Solar heat is collected in a mass element between sun and space, then released indoors."
+   },
+   {
+    "term": "thermal storage wall",
+    "gloss": "A massive sun-facing wall behind glazing that absorbs heat by day and radiates it later."
+   },
+   {
+    "term": "Trombe wall",
+    "gloss": "A glazed masonry storage wall that captures and slowly re-radiates solar heat indoors."
+   },
+   {
+    "term": "Phase-change materials",
+    "gloss": "Substances that store and release large heat amounts as they melt and solidify."
+   },
+   {
+    "term": "Convective loop (thermosiphon) systems",
+    "gloss": "Passive systems where warmed air or water rises and circulates by natural buoyancy."
+   }
+  ],
+  "11": [
+   {
+    "term": "collector",
+    "gloss": "The active-solar component that captures sunlight and converts it to usable heat."
+   },
+   {
+    "term": "flat-plate",
+    "gloss": "A glazed, insulated panel collector suited to moderate-temperature water and space heating."
+   },
+   {
+    "term": "focusing",
+    "gloss": "A concentrating collector using mirrors or lenses to reach high temperatures."
+   },
+   {
+    "term": "open-loop",
+    "gloss": "A solar system circulating the actual potable or process fluid through the collector."
+   },
+   {
+    "term": "closed-loop",
+    "gloss": "A solar system circulating a separate antifreeze fluid that exchanges heat indirectly."
+   },
+   {
+    "term": "absorption cooling",
+    "gloss": "Cooling driven by heat rather than a compressor, using a refrigerant-absorbent pair."
+   }
+  ],
+  "12": [
+   {
+    "term": "Geothermal",
+    "gloss": "Using stable earth or groundwater temperatures as a heat source and sink."
+   },
+   {
+    "term": "ground-source heat pumps (GSHPs)",
+    "gloss": "Heat pumps exchanging heat with buried loops in the ground for efficient heating and cooling."
+   },
+   {
+    "term": "Photovoltaics",
+    "gloss": "Cells that convert sunlight directly into electricity."
+   },
+   {
+    "term": "crystalline",
+    "gloss": "Single-crystal silicon PV cells, the most efficient but costlier type."
+   },
+   {
+    "term": "polycrystalline",
+    "gloss": "PV cells of multiple silicon crystals, slightly less efficient and cheaper than monocrystalline."
+   },
+   {
+    "term": "thin-film",
+    "gloss": "PV made of thin semiconductor layers, flexible and low-cost but less efficient."
+   }
+  ],
+  "14": [
+   {
+    "term": "external-load (skin-load) dominated building",
+    "gloss": "A building whose loads come mainly through its envelope, like small or residential structures."
+   },
+   {
+    "term": "internal-load dominated building",
+    "gloss": "A building whose loads come mainly from people, lights, and equipment, like large offices."
+   }
+  ],
+  "15": [
+   {
+    "term": "vertical louvers",
+    "gloss": "Fins on a vertical axis that block low east and west sun on those facades."
+   },
+   {
+    "term": "IECC",
+    "gloss": "The International Energy Conservation Code, setting minimum building energy-efficiency requirements."
+   },
+   {
+    "term": "ANSI/ASHRAE/IES Standard 90.1",
+    "gloss": "The energy standard for commercial buildings widely adopted as a code baseline."
+   },
+   {
+    "term": "R-values",
+    "gloss": "A measure of a material's resistance to heat flow; higher means better insulation."
+   },
+   {
+    "term": "Superinsulation",
+    "gloss": "Insulating far beyond code minimums to drastically cut envelope heat loss."
+   },
+   {
+    "term": "Infiltration and exfiltration",
+    "gloss": "Uncontrolled air leaking into and out of a building through the envelope."
+   },
+   {
+    "term": "stack effect",
+    "gloss": "Buoyancy-driven vertical airflow as warm air rises and escapes high while cold air enters low."
+   },
+   {
+    "term": "air barrier",
+    "gloss": "A continuous envelope layer that stops uncontrolled air leakage."
+   },
+   {
+    "term": "Permeance",
+    "gloss": "The rate at which water vapor passes through a material, measured in perms."
+   },
+   {
+    "term": "perms",
+    "gloss": "The unit of water-vapor permeance; lower values mean a tighter vapor barrier."
+   }
+  ],
+  "16": [
+   {
+    "term": "Earth sheltering",
+    "gloss": "Using surrounding soil mass to buffer temperature swings and reduce envelope loads."
+   },
+   {
+    "term": "Green (vegetated) roofs",
+    "gloss": "Roofs planted with vegetation over a waterproof, drainage, and growing-medium assembly."
+   },
+   {
+    "term": "Extensive",
+    "gloss": "A thin, low-maintenance green roof with shallow soil and hardy ground cover."
+   },
+   {
+    "term": "intensive",
+    "gloss": "A deep-soil green roof supporting larger plants, like a usable roof garden."
+   },
+   {
+    "term": "flood test",
+    "gloss": "Temporarily ponding water on a roof to confirm the waterproofing has no leaks."
+   },
+   {
+    "term": "cool roof",
+    "gloss": "A high-reflectance, high-emittance roof that stays cooler and cuts heat gain."
+   },
+   {
+    "term": "air lock (vestibule)",
+    "gloss": "A double-door entry buffer that limits conditioned-air loss when people pass through."
+   }
+  ],
+  "17": [
+   {
+    "term": "solar heat gain coefficient (SHGC)",
+    "gloss": "The fraction of solar radiation a window admits as heat; lower limits cooling loads."
+   },
+   {
+    "term": "shading coefficient (SC)",
+    "gloss": "An older ratio of a glazing's solar gain relative to clear single glass."
+   },
+   {
+    "term": "argon",
+    "gloss": "An inert gas filling insulated glass cavities to reduce heat transfer."
+   },
+   {
+    "term": "krypton",
+    "gloss": "A denser inert gas-fill giving better insulation than argon in thin cavities."
+   },
+   {
+    "term": "Low-e glass",
+    "gloss": "Glass with a low-emissivity coating that reflects heat while passing visible light."
+   },
+   {
+    "term": "Spectrally selective glazing",
+    "gloss": "Glazing that admits daylight while blocking infrared solar heat."
+   },
+   {
+    "term": "Super windows",
+    "gloss": "High-performance multi-pane units combining low-e coatings and gas fills for very low U-factors."
+   },
+   {
+    "term": "Switchable (chromogenic) glazings",
+    "gloss": "Glass that changes tint on demand or with light, heat, or voltage."
+   },
+   {
+    "term": "double-envelope",
+    "gloss": "A two-layer facade with a ventilated air space between inner and outer glazing."
+   }
+  ],
+  "18": [
+   {
+    "term": "daylight factor (DF)",
+    "gloss": "Indoor daylight illuminance as a percentage of available outdoor illuminance under overcast sky."
+   },
+   {
+    "term": "effective daylighted zone",
+    "gloss": "The interior depth from windows that receives usable daylight, roughly 1.5 times head height."
+   },
+   {
+    "term": "effective aperture (EA)",
+    "gloss": "A daylighting metric combining window area ratio with glazing's visible transmittance."
+   },
+   {
+    "term": "visible light transmittance (VLT)",
+    "gloss": "The fraction of visible light a glazing lets through."
+   },
+   {
+    "term": "window-to-wall ratio (WWR)",
+    "gloss": "The proportion of facade area that is glazing versus opaque wall."
+   },
+   {
+    "term": "light shelf",
+    "gloss": "A horizontal element that bounces daylight onto the ceiling and deeper into a room."
+   },
+   {
+    "term": "Top lighting",
+    "gloss": "Daylight delivered from above through skylights, monitors, or clerestories."
+   },
+   {
+    "term": "Light pipes",
+    "gloss": "Reflective tubes that channel daylight from roof to interior spaces."
+   }
+  ],
+  "19": [
+   {
+    "term": "solid sound barrier",
+    "gloss": "A continuous wall or berm that blocks the direct path of noise."
+   },
+   {
+    "term": "diffraction",
+    "gloss": "The bending of sound waves over and around a barrier's edge."
+   },
+   {
+    "term": "Maekawa equation",
+    "gloss": "A formula estimating a barrier's noise reduction from the sound path-length difference."
+   },
+   {
+    "term": "effective height",
+    "gloss": "A barrier's height relative to the line of sight between source and listener."
+   },
+   {
+    "term": "perimeter protection",
+    "gloss": "Security measures at a site's outer boundary, such as fences and gates."
+   },
+   {
+    "term": "building envelope protection",
+    "gloss": "Hardening of walls, glazing, and openings to resist blast or forced entry."
+   },
+   {
+    "term": "standoff distance",
+    "gloss": "The separation kept between a building and a potential vehicle-borne threat."
+   },
+   {
+    "term": "sally port",
+    "gloss": "A secured two-gate vehicle entry where one gate closes before the next opens."
+   },
+   {
+    "term": "Neighborhood context",
+    "gloss": "The surrounding built and social character a design should respond to."
+   }
+  ],
+  "20": [
+   {
+    "term": "Sustainable design",
+    "gloss": "Design that reduces environmental impact across a building's life while meeting human needs."
+   },
+   {
+    "term": "LEED",
+    "gloss": "The USGBC's point-based green-building rating and certification system."
+   },
+   {
+    "term": "Green Globes",
+    "gloss": "An online, questionnaire-based green-building rating system alternative to LEED."
+   }
+  ],
+  "21": [
+   {
+    "term": "potable",
+    "gloss": "Water that is safe and treated for human drinking."
+   },
+   {
+    "term": "graywater",
+    "gloss": "Lightly used wastewater from sinks, showers, and laundry, reusable for irrigation or flushing."
+   },
+   {
+    "term": "blackwater",
+    "gloss": "Wastewater containing sewage from toilets, requiring full treatment."
+   },
+   {
+    "term": "stormwater management plan",
+    "gloss": "A required strategy for controlling runoff quantity and quality on a site."
+   },
+   {
+    "term": "Pervious paving",
+    "gloss": "Paving that lets water infiltrate the ground, reducing runoff."
+   },
+   {
+    "term": "catchment area",
+    "gloss": "The surface that collects rainfall for harvesting or drainage calculations."
+   },
+   {
+    "term": "Energy Policy Act of 2005",
+    "gloss": "Federal law setting efficiency standards, including plumbing fixture water-use limits."
+   },
+   {
+    "term": "WaterSense",
+    "gloss": "An EPA label certifying water-efficient fixtures and products."
+   }
+  ],
+  "22": [
+   {
+    "term": "life-cycle assessment (LCA)",
+    "gloss": "Evaluating a product's environmental impacts across its full life, from extraction to disposal."
+   },
+   {
+    "term": "whole-building LCA",
+    "gloss": "Applying life-cycle assessment to an entire building's materials and systems together."
+   },
+   {
+    "term": "environmental product declaration (EPD)",
+    "gloss": "A verified report disclosing a product's life-cycle environmental impacts."
+   },
+   {
+    "term": "product category rules (PCR)",
+    "gloss": "Standardized methods governing how EPDs for a product type are prepared."
+   },
+   {
+    "term": "embodied energy",
+    "gloss": "Total energy used to extract, make, transport, and install a material."
+   },
+   {
+    "term": "fly ash",
+    "gloss": "A coal-combustion byproduct used to replace some cement in concrete."
+   },
+   {
+    "term": "Forest Stewardship Council (FSC)",
+    "gloss": "An organization certifying that wood comes from responsibly managed forests."
+   }
+  ],
+  "23": [
+   {
+    "term": "VOCs",
+    "gloss": "Volatile organic compounds that off-gas from finishes and harm indoor air quality."
+   },
+   {
+    "term": "formaldehyde",
+    "gloss": "A common VOC emitted by composite woods and adhesives, an irritant and carcinogen."
+   },
+   {
+    "term": "sick building syndrome (SBS)",
+    "gloss": "Occupant symptoms tied to a building with no identifiable specific illness."
+   },
+   {
+    "term": "building-related illness (BRI)",
+    "gloss": "A diagnosable illness traced to a specific building contaminant or source."
+   },
+   {
+    "term": "multiple chemical sensitivity (MCS)",
+    "gloss": "A heightened adverse reaction to low levels of common chemicals."
+   },
+   {
+    "term": "ANSI/ASHRAE 62.1",
+    "gloss": "The standard setting minimum ventilation rates for acceptable indoor air quality."
+   },
+   {
+    "term": "adsorption",
+    "gloss": "Air cleaning where contaminants adhere to a medium such as activated carbon."
+   }
+  ],
+  "24": [
+   {
+    "term": "Asbestos",
+    "gloss": "A fibrous mineral once used in insulation and fireproofing, now a known carcinogen."
+   },
+   {
+    "term": "friable",
+    "gloss": "Material that crumbles easily by hand, releasing hazardous fibers like asbestos."
+   },
+   {
+    "term": "Vermiculite",
+    "gloss": "A mineral insulation that may contain asbestos contamination."
+   },
+   {
+    "term": "Lead",
+    "gloss": "A toxic metal found in old paint and pipes, especially hazardous to children."
+   },
+   {
+    "term": "Radon",
+    "gloss": "A radioactive soil gas that can accumulate indoors and cause lung cancer."
+   },
+   {
+    "term": "PCBs",
+    "gloss": "Toxic industrial compounds once used in caulks, ballasts, and transformers."
+   }
+  ],
+  "25": [
+   {
+    "term": "Life-cycle cost analysis (LCCA)",
+    "gloss": "Comparing options by total ownership cost over time, not just first cost."
+   },
+   {
+    "term": "study period",
+    "gloss": "The span of years over which life-cycle costs are evaluated."
+   },
+   {
+    "term": "discounted",
+    "gloss": "Converting future costs to present value to account for the time value of money."
+   },
+   {
+    "term": "residual value",
+    "gloss": "An asset's remaining worth at the end of the study period."
+   },
+   {
+    "term": "National Green Building Standard (ICC/ASHRAE 700)",
+    "gloss": "An ANSI-approved rating system for residential green building."
+   },
+   {
+    "term": "WELL Building Standard",
+    "gloss": "A rating system focused on occupant health and wellbeing."
+   },
+   {
+    "term": "Cradle to Cradle",
+    "gloss": "A certification rating products on safe, circular, reusable material design."
+   },
+   {
+    "term": "ENERGY STAR",
+    "gloss": "An EPA program labeling energy-efficient products and buildings."
+   },
+   {
+    "term": "FloorScore",
+    "gloss": "A certification for low-VOC emissions from flooring products."
+   },
+   {
+    "term": "FSC",
+    "gloss": "Forest Stewardship Council certification of responsibly sourced wood."
+   },
+   {
+    "term": "SFI",
+    "gloss": "Sustainable Forestry Initiative, another forest-certification program."
+   },
+   {
+    "term": "Green Label Plus",
+    "gloss": "A carpet-industry certification for low-VOC carpet and adhesives."
+   },
+   {
+    "term": "Green Seal",
+    "gloss": "A third-party certification of environmentally preferable products."
+   },
+   {
+    "term": "GREENGUARD",
+    "gloss": "A certification for products with low chemical emissions indoors."
+   },
+   {
+    "term": "WaterSense",
+    "gloss": "An EPA label certifying water-efficient plumbing products."
+   }
+  ],
+  "26": [
+   {
+    "term": "fire-resistance rating of construction materials/assemblies",
+    "gloss": "The hours an assembly resists fire in a standard test before failing."
+   },
+   {
+    "term": "surface burning characteristics of finishes",
+    "gloss": "How fast flame spreads and smoke develops across a finish material's surface."
+   }
+  ],
+  "27": [
+   {
+    "term": "ASTM E119",
+    "gloss": "The standard fire test rating walls, floors, and assemblies in hours."
+   },
+   {
+    "term": "NFPA 252",
+    "gloss": "The fire test standard for door assemblies."
+   },
+   {
+    "term": "NFPA 257",
+    "gloss": "The fire test standard for window assemblies and glass block."
+   },
+   {
+    "term": "fire dampers",
+    "gloss": "Devices that close ducts at rated barriers to block flame passage."
+   },
+   {
+    "term": "smoke dampers",
+    "gloss": "Devices that close to stop smoke movement through ducts and openings."
+   }
+  ],
+  "28": [
+   {
+    "term": "fire partition",
+    "gloss": "A lower-rated interior wall separating tenant or dwelling spaces, typically 1-hour."
+   },
+   {
+    "term": "fire barrier",
+    "gloss": "A rated vertical assembly enclosing exits, shafts, or separating occupancies."
+   },
+   {
+    "term": "fire wall",
+    "gloss": "A wall with enough rating and structural independence to be treated as separate buildings."
+   },
+   {
+    "term": "smoke barrier",
+    "gloss": "A continuous membrane limiting smoke movement, often forming refuge areas."
+   }
+  ],
+  "29": [
+   {
+    "term": "ASTM E84",
+    "gloss": "The Steiner tunnel test measuring flame spread and smoke developed of finishes."
+   },
+   {
+    "term": "NFPA 253",
+    "gloss": "The test measuring critical radiant flux of floor finishes."
+   },
+   {
+    "term": "Class I",
+    "gloss": "The top interior-finish flame-spread classification (0–25), the most fire-restrictive."
+   },
+   {
+    "term": "Class II",
+    "gloss": "A mid-range interior-finish flame-spread classification (26–75)."
+   },
+   {
+    "term": "NFPA 701",
+    "gloss": "The flame-propagation test for curtains, drapes, and textiles."
+   }
+  ],
+  "30": [
+   {
+    "term": "10 major occupancy groups",
+    "gloss": "The IBC's classification of buildings by use, such as Assembly, Business, and Residential."
+   },
+   {
+    "term": "mixed occupancy",
+    "gloss": "A building with two or more occupancy types requiring separation or area limits."
+   },
+   {
+    "term": "accessory occupancy",
+    "gloss": "A minor use subordinate to the main occupancy, exempt from full separation."
+   },
+   {
+    "term": "incidental use",
+    "gloss": "A hazardous ancillary space, like a boiler room, needing specific protection."
+   }
+  ],
+  "31": [
+   {
+    "term": "Type I",
+    "gloss": "The most fire-resistive construction type, of noncombustible, highly rated materials."
+   },
+   {
+    "term": "Type V",
+    "gloss": "The least restrictive construction type, allowing combustible framing like wood."
+   },
+   {
+    "term": "fire separation distance",
+    "gloss": "The distance from an exterior wall to a lot line or other building, setting opening limits."
+   },
+   {
+    "term": "frontage increase",
+    "gloss": "An allowable-area bonus earned by open space around a building's perimeter."
+   }
+  ],
+  "32": [
+   {
+    "term": "means of egress",
+    "gloss": "The continuous path from any point in a building to a public way."
+   },
+   {
+    "term": "exit access",
+    "gloss": "The egress portion leading from an occupied space to an exit."
+   },
+   {
+    "term": "exit",
+    "gloss": "The protected egress portion, like an enclosed stair, separated from the building."
+   },
+   {
+    "term": "exit discharge",
+    "gloss": "The egress portion between an exit and the public way."
+   },
+   {
+    "term": "public way",
+    "gloss": "A street or open space, at least 10 feet wide, that is permanently accessible."
+   },
+   {
+    "term": "occupant load",
+    "gloss": "The number of people a space is designed to hold for egress sizing."
+   },
+   {
+    "term": "occupant load factor",
+    "gloss": "The assumed floor area per person used to compute occupant load."
+   },
+   {
+    "term": "clear width",
+    "gloss": "The unobstructed usable width of an egress path."
+   },
+   {
+    "term": "corridor",
+    "gloss": "An enclosed exit-access path, often fire-rated, leading toward an exit."
+   },
+   {
+    "term": "Dead-end corridors",
+    "gloss": "Corridor segments with only one way out, limited in permitted length."
+   }
+  ],
+  "33": [
+   {
+    "term": "swing in the direction of travel",
+    "gloss": "Egress doors serving high occupant loads must open toward the exit path."
+   }
+  ],
+  "34": [
+   {
+    "term": "high-rise",
+    "gloss": "A building with an occupied floor above the height firefighting can reach from the ground, typically over 75 feet."
+   },
+   {
+    "term": "Guards",
+    "gloss": "Protective barriers at open edges to prevent falls."
+   },
+   {
+    "term": "IMC",
+    "gloss": "The International Mechanical Code governing HVAC systems."
+   },
+   {
+    "term": "IFGC",
+    "gloss": "The International Fuel Gas Code governing gas piping and appliances."
+   },
+   {
+    "term": "IECC",
+    "gloss": "The International Energy Conservation Code for building energy efficiency."
+   },
+   {
+    "term": "IPC",
+    "gloss": "The International Plumbing Code governing plumbing systems."
+   },
+   {
+    "term": "NEC",
+    "gloss": "The National Electrical Code governing electrical installations."
+   },
+   {
+    "term": "STC of 50",
+    "gloss": "A sound transmission class rating commonly required between dwelling units."
+   }
+  ],
+  "35": [
+   {
+    "term": "Floor area ratio (FAR)",
+    "gloss": "The ratio of total building floor area to lot area, capping development density."
+   },
+   {
+    "term": "Setbacks",
+    "gloss": "Minimum required distances from buildings to property lines."
+   },
+   {
+    "term": "bulk plane restriction",
+    "gloss": "An angled envelope limiting building height as it nears property lines."
+   },
+   {
+    "term": "Variances",
+    "gloss": "Zoning-board approvals to deviate from a regulation due to hardship."
+   },
+   {
+    "term": "nonconforming uses",
+    "gloss": "Pre-existing uses that no longer comply with current zoning but are allowed to continue."
+   },
+   {
+    "term": "conditional use permit",
+    "gloss": "Permission for a use allowed in a zone only under specified conditions."
+   }
+  ],
+  "36": [
+   {
+    "term": "ADA",
+    "gloss": "The Americans with Disabilities Act mandating accessibility in public buildings."
+   },
+   {
+    "term": "2010 ADA Standards for Accessible Design",
+    "gloss": "The current enforceable federal accessibility design requirements."
+   },
+   {
+    "term": "ICC/ANSI A117.1",
+    "gloss": "The technical accessibility standard referenced by building codes."
+   },
+   {
+    "term": "Fair Housing Act",
+    "gloss": "Federal law requiring accessibility features in covered multifamily housing."
+   },
+   {
+    "term": "reach ranges",
+    "gloss": "Code limits on how high and low controls can be for wheelchair users."
+   },
+   {
+    "term": "threshold",
+    "gloss": "The sill at a doorway, height-limited to allow accessible passage."
+   },
+   {
+    "term": "ambulatory stall",
+    "gloss": "A narrow grab-bar toilet stall for people who walk but need support."
+   },
+   {
+    "term": "area of refuge",
+    "gloss": "A protected space where occupants who can't use stairs await rescue."
+   },
+   {
+    "term": "Protruding objects",
+    "gloss": "Wall- or post-mounted elements limited so they don't endanger people with vision loss."
+   },
+   {
+    "term": "Detectable warnings",
+    "gloss": "Truncated-dome surfaces warning of hazards like platform edges."
+   }
+  ],
+  "37": [
+   {
+    "term": "mets",
+    "gloss": "A unit of human metabolic heat output, one met being a seated resting person."
+   },
+   {
+    "term": "convection",
+    "gloss": "Body heat loss to moving air."
+   },
+   {
+    "term": "evaporation",
+    "gloss": "Body heat loss through sweat evaporating from the skin."
+   },
+   {
+    "term": "radiation",
+    "gloss": "Heat exchange between the body and surrounding surfaces."
+   },
+   {
+    "term": "Relative humidity",
+    "gloss": "The percentage of moisture in air relative to its saturation point."
+   },
+   {
+    "term": "Mean radiant temperature (MRT)",
+    "gloss": "The average temperature of surrounding surfaces affecting comfort."
+   },
+   {
+    "term": "operative temperature",
+    "gloss": "A combined comfort index of air temperature and mean radiant temperature."
+   },
+   {
+    "term": "clo",
+    "gloss": "A unit measuring the insulating value of clothing."
+   },
+   {
+    "term": "psychrometric chart",
+    "gloss": "A graph relating air temperature, humidity, and energy content for HVAC analysis."
+   },
+   {
+    "term": "enthalpy",
+    "gloss": "The total heat content of air, including both temperature and moisture."
+   },
+   {
+    "term": "Evaporative coolers",
+    "gloss": "Devices that cool air by evaporating water into it, effective in dry climates."
+   }
+  ],
+  "38": [
+   {
+    "term": "conductivity (k)",
+    "gloss": "A material's rate of heat conduction per unit thickness."
+   },
+   {
+    "term": "conductance (C)",
+    "gloss": "Heat flow through a specific material thickness."
+   },
+   {
+    "term": "resistance (R)",
+    "gloss": "A material's opposition to heat flow; the inverse of conductance."
+   },
+   {
+    "term": "coefficient of heat transmission (U)",
+    "gloss": "Overall heat flow through an assembly; the inverse of total R-value."
+   },
+   {
+    "term": "vapor barrier",
+    "gloss": "A layer resisting moisture diffusion through an assembly."
+   },
+   {
+    "term": "dew point",
+    "gloss": "The temperature at which air's moisture condenses into liquid."
+   },
+   {
+    "term": "Infiltration",
+    "gloss": "Uncontrolled outside air leaking into a building."
+   },
+   {
+    "term": "design equivalent temperature difference (DETD)",
+    "gloss": "An adjusted temperature difference for sizing cooling loads through walls and roofs."
+   },
+   {
+    "term": "sol-air temperature",
+    "gloss": "An effective outdoor temperature combining air heat and absorbed solar radiation."
+   },
+   {
+    "term": "Latent heat",
+    "gloss": "Heat associated with moisture change rather than temperature change."
+   }
+  ],
+  "40": [
+   {
+    "term": "No. 2 fuel oil",
+    "gloss": "A common grade of heating oil for furnaces and boilers."
+   },
+   {
+    "term": "heat pump",
+    "gloss": "Equipment that moves heat between indoors and outdoors, reversible for heating or cooling."
+   },
+   {
+    "term": "degree days",
+    "gloss": "A measure summing how far daily temperatures fall below or rise above a base, indicating heating or cooling demand."
+   },
+   {
+    "term": "compressive refrigeration",
+    "gloss": "Mechanical cooling that compresses a refrigerant to move heat."
+   },
+   {
+    "term": "absorption",
+    "gloss": "Heat-driven cooling using a refrigerant-absorbent pair instead of a compressor."
+   },
+   {
+    "term": "ton of cooling",
+    "gloss": "A cooling-capacity unit equal to 12,000 Btu/hr."
+   }
+  ],
+  "41": [
+   {
+    "term": "direct expansion (DX)",
+    "gloss": "Cooling where refrigerant directly absorbs heat from the supply air."
+   },
+   {
+    "term": "All-air systems",
+    "gloss": "HVAC delivering heating and cooling entirely through conditioned air."
+   },
+   {
+    "term": "variable air volume (VAV)",
+    "gloss": "A system that varies supply airflow at constant temperature to match loads."
+   },
+   {
+    "term": "high-velocity dual-duct",
+    "gloss": "A system mixing hot and cold air streams from separate ducts at each zone."
+   },
+   {
+    "term": "reheat/constant-volume",
+    "gloss": "A system supplying cool air at fixed volume, then reheating it per zone."
+   },
+   {
+    "term": "multizone",
+    "gloss": "A unit blending hot and cold air at the air handler for several zones."
+   },
+   {
+    "term": "All-water systems",
+    "gloss": "HVAC delivering heating and cooling via piped water to terminal units."
+   },
+   {
+    "term": "Air-water systems",
+    "gloss": "HVAC combining ducted ventilation air with water-fed terminal units."
+   }
+  ],
+  "42": [
+   {
+    "term": "economizer cycle",
+    "gloss": "Using cool outside air for free cooling when conditions allow."
+   },
+   {
+    "term": "displacement ventilation",
+    "gloss": "Supplying cool air low and slow so warm air rises and exits high."
+   },
+   {
+    "term": "water-loop heat pumps",
+    "gloss": "Distributed heat pumps sharing a common water loop to move heat between zones."
+   },
+   {
+    "term": "thermal energy storage",
+    "gloss": "Storing heating or cooling, often as ice or chilled water, to shift loads off-peak."
+   },
+   {
+    "term": "Energy recovery ventilators (air-to-air heat exchangers)",
+    "gloss": "Devices recovering heat and moisture from exhaust to pre-condition incoming air."
+   },
+   {
+    "term": "energy transfer (enthalpy) wheels",
+    "gloss": "Rotating heat exchangers transferring both heat and humidity between airstreams."
+   },
+   {
+    "term": "heat pipes",
+    "gloss": "Sealed tubes that passively transfer heat between supply and exhaust airstreams."
+   },
+   {
+    "term": "Chilled beams",
+    "gloss": "Ceiling units that cool rooms by passing air over water-cooled coils."
+   },
+   {
+    "term": "variable refrigerant flow (VRF)",
+    "gloss": "A system varying refrigerant flow to multiple indoor units for zoned comfort."
+   },
+   {
+    "term": "building automation system (BAS)",
+    "gloss": "Centralized controls monitoring and managing building HVAC and systems."
+   },
+   {
+    "term": "energy management system (EMS)",
+    "gloss": "Controls that optimize energy use across building systems."
+   }
+  ],
+  "43": [
+   {
+    "term": "Ohm's law",
+    "gloss": "The relation that voltage equals current times resistance."
+   },
+   {
+    "term": "impedance",
+    "gloss": "Total opposition to alternating current, combining resistance and reactance."
+   },
+   {
+    "term": "power factor",
+    "gloss": "The ratio of real to apparent power, indicating electrical efficiency."
+   },
+   {
+    "term": "Transformers",
+    "gloss": "Devices that step voltage up or down between circuits."
+   },
+   {
+    "term": "peak demand",
+    "gloss": "The highest electrical load over a billing interval, affecting utility charges."
+   },
+   {
+    "term": "load control/shedding",
+    "gloss": "Reducing or deferring electrical loads to limit peak demand."
+   },
+   {
+    "term": "grounding",
+    "gloss": "Connecting electrical systems to earth for safety and fault protection."
+   },
+   {
+    "term": "GFCIs",
+    "gloss": "Ground-fault circuit interrupters that cut power on detecting current leakage."
+   },
+   {
+    "term": "AFCIs",
+    "gloss": "Arc-fault circuit interrupters that cut power on detecting dangerous arcing."
+   },
+   {
+    "term": "Emergency power",
+    "gloss": "Backup power for life-safety loads that must start within seconds."
+   },
+   {
+    "term": "standby power",
+    "gloss": "Backup power for non-life-safety loads, with less stringent timing."
+   }
+  ],
+  "44": [
+   {
+    "term": "Potable",
+    "gloss": "Water safe and treated for human drinking."
+   },
+   {
+    "term": "aquifers",
+    "gloss": "Underground water-bearing rock or soil layers tapped for supply."
+   },
+   {
+    "term": "turbidity",
+    "gloss": "The cloudiness of water from suspended particles."
+   },
+   {
+    "term": "E. coli",
+    "gloss": "Bacteria indicating fecal contamination of water."
+   },
+   {
+    "term": "Legionella",
+    "gloss": "Waterborne bacteria causing Legionnaires' disease, often in warm plumbing or towers."
+   },
+   {
+    "term": "Giardia",
+    "gloss": "A waterborne protozoan parasite causing intestinal illness."
+   },
+   {
+    "term": "Cryptosporidium",
+    "gloss": "A chlorine-resistant waterborne parasite causing gastrointestinal illness."
+   },
+   {
+    "term": "SEER",
+    "gloss": "Seasonal energy efficiency ratio rating a cooling system's seasonal efficiency."
+   }
+  ],
+  "45": [
+   {
+    "term": "long span",
+    "gloss": "A structural span long enough to need special long-span systems, generally over 60 feet."
+   }
+  ],
+  "46": [
+   {
+    "term": "plate girders",
+    "gloss": "Large built-up steel beams fabricated from welded plates for long spans."
+   },
+   {
+    "term": "rigid frames",
+    "gloss": "Frames with moment-resisting joints that carry both gravity and lateral loads."
+   },
+   {
+    "term": "trusses",
+    "gloss": "Triangulated assemblies of members carrying loads efficiently over long spans."
+   },
+   {
+    "term": "open-web steel joists",
+    "gloss": "Lightweight prefabricated steel trusses used for floor and roof framing."
+   },
+   {
+    "term": "LH-series",
+    "gloss": "Long-span open-web steel joists for greater spans."
+   },
+   {
+    "term": "DLH-series",
+    "gloss": "Deep long-span steel joists for the largest joist spans, mainly roofs."
+   },
+   {
+    "term": "joist girders",
+    "gloss": "Truss-like primary members designed to support open-web joists."
+   },
+   {
+    "term": "Vierendeel trusses",
+    "gloss": "Rigid rectangular-panel trusses without diagonals, allowing clear openings."
+   },
+   {
+    "term": "glued-laminated beams",
+    "gloss": "Beams built from glued wood laminations for long spans and large sections."
+   },
+   {
+    "term": "prestressed concrete",
+    "gloss": "Concrete pre-compressed with tensioned tendons to resist tensile stresses."
+   },
+   {
+    "term": "parabola",
+    "gloss": "The ideal funicular curve for an arch under uniform load."
+   }
+  ],
+  "47": [
+   {
+    "term": "redundant",
+    "gloss": "Having multiple load paths so failure of one member doesn't collapse the structure."
+   },
+   {
+    "term": "space frames",
+    "gloss": "Three-dimensional truss grids spanning two ways over large column-free areas."
+   },
+   {
+    "term": "geodesic domes",
+    "gloss": "Spherical frameworks of triangles distributing loads efficiently."
+   },
+   {
+    "term": "thin-shell structures",
+    "gloss": "Curved concrete surfaces carrying loads through their form rather than thickness."
+   },
+   {
+    "term": "membrane structures",
+    "gloss": "Structures spanned by tensioned fabric or thin sheets in pure tension."
+   },
+   {
+    "term": "air-supported (pneumatic) roofs",
+    "gloss": "Membrane roofs held up by internal air pressure."
+   },
+   {
+    "term": "folded plates",
+    "gloss": "Spanning structures gaining stiffness from folded planar geometry."
+   },
+   {
+    "term": "suspension/cable structures",
+    "gloss": "Roofs hung from cables in tension, like suspension bridges."
+   }
+  ],
+  "48": [
+   {
+    "term": "ponding",
+    "gloss": "Progressive roof deflection that traps water, adding load and risking collapse."
+   }
+  ],
+  "50": [
+   {
+    "term": "transmittance",
+    "gloss": "The fraction of light passing through a material."
+   },
+   {
+    "term": "reflectance",
+    "gloss": "The fraction of light a surface reflects."
+   },
+   {
+    "term": "cones",
+    "gloss": "Retinal cells sensing color and detail in bright light."
+   },
+   {
+    "term": "rods",
+    "gloss": "Retinal cells sensing low-light and peripheral vision."
+   },
+   {
+    "term": "candlepower/candela",
+    "gloss": "The unit of luminous intensity from a light source in a direction."
+   },
+   {
+    "term": "lumen",
+    "gloss": "The unit of total luminous flux emitted by a source."
+   },
+   {
+    "term": "illuminance/foot-candle",
+    "gloss": "Light falling on a surface, measured in lumens per square foot."
+   },
+   {
+    "term": "luminance/footlambert",
+    "gloss": "The brightness of a surface as perceived by the eye."
+   },
+   {
+    "term": "glare",
+    "gloss": "Excessive brightness contrast that impairs vision or comfort."
+   },
+   {
+    "term": "Efficacy",
+    "gloss": "A light source's efficiency, in lumens produced per watt."
+   },
+   {
+    "term": "HID",
+    "gloss": "High-intensity discharge lamps, efficient for high-output applications."
+   },
+   {
+    "term": "LED",
+    "gloss": "Light-emitting diodes, highly efficient long-life solid-state lighting."
+   },
+   {
+    "term": "ballast",
+    "gloss": "A device regulating current to discharge lamps like fluorescents and HID."
+   }
+  ],
+  "51": [
+   {
+    "term": "inverse square law",
+    "gloss": "Sound intensity falls with the square of distance from a point source."
+   },
+   {
+    "term": "sound intensity level",
+    "gloss": "Sound power per area expressed in decibels."
+   },
+   {
+    "term": "dBA scale",
+    "gloss": "A decibel scale weighted to match human hearing sensitivity."
+   },
+   {
+    "term": "Transmission loss (TL)",
+    "gloss": "The decibel reduction in sound passing through a barrier."
+   },
+   {
+    "term": "noise reduction (NR)",
+    "gloss": "The measured difference in sound level between two adjacent spaces."
+   },
+   {
+    "term": "sound transmission class (STC)",
+    "gloss": "A single-number rating of an assembly's airborne-sound isolation."
+   },
+   {
+    "term": "Noise criteria (NC) curves",
+    "gloss": "Standard curves rating acceptable background noise across frequencies."
+   },
+   {
+    "term": "coefficient of absorption",
+    "gloss": "The fraction of sound energy a material absorbs rather than reflects."
+   },
+   {
+    "term": "noise reduction coefficient (NRC)",
+    "gloss": "An averaged single-number rating of a material's sound absorption."
+   },
+   {
+    "term": "sabins",
+    "gloss": "The unit of total sound absorption in a space."
+   },
+   {
+    "term": "Reverberation time",
+    "gloss": "The time for sound to decay 60 decibels in a room."
+   }
+  ],
+  "52": [
+   {
+    "term": "Hydraulic elevators",
+    "gloss": "Elevators raised by a fluid-driven piston, used for low-rise buildings."
+   },
+   {
+    "term": "Electric (traction) elevators",
+    "gloss": "Elevators moved by cables over a sheave, used in mid- and high-rise buildings."
+   },
+   {
+    "term": "gearless",
+    "gloss": "Traction elevators with the motor directly driving the sheave, for high speed and rise."
+   },
+   {
+    "term": "geared",
+    "gloss": "Traction elevators using a gear reduction, for moderate speed and rise."
+   },
+   {
+    "term": "selective collective",
+    "gloss": "A control system answering calls in sequence by direction of travel."
+   },
+   {
+    "term": "destination floor guidance",
+    "gloss": "A dispatch system grouping passengers by destination entered before boarding."
+   },
+   {
+    "term": "VVVF",
+    "gloss": "Variable-voltage variable-frequency drives giving smooth, efficient elevator motion."
+   },
+   {
+    "term": "five-minute peak",
+    "gloss": "The busiest five-minute traffic period used to size elevator capacity."
+   },
+   {
+    "term": "sky lobby",
+    "gloss": "An intermediate transfer floor where express and local elevators meet."
+   },
+   {
+    "term": "double-deck cabs",
+    "gloss": "Elevators with two stacked cabs serving two floors at once."
+   },
+   {
+    "term": "machine-room-less (MRL)",
+    "gloss": "Elevators with the machine within the hoistway, eliminating a separate machine room."
+   },
+   {
+    "term": "2R + T = 25",
+    "gloss": "The escalator step proportion rule relating rise and tread dimensions."
+   }
+  ],
+  "53": [
+   {
+    "term": "Bedrock",
+    "gloss": "Solid continuous rock beneath soil, offering strong foundation bearing."
+   },
+   {
+    "term": "standard penetration test",
+    "gloss": "A field test counting blows to drive a sampler, indicating soil density."
+   },
+   {
+    "term": "Unified Soil Classification System (USCS)",
+    "gloss": "The standard system classifying soils by grain size and plasticity."
+   },
+   {
+    "term": "brownfield",
+    "gloss": "Previously developed land whose reuse is complicated by contamination."
+   },
+   {
+    "term": "karst",
+    "gloss": "Soluble bedrock terrain prone to sinkholes and voids."
+   },
+   {
+    "term": "Proctor test",
+    "gloss": "A lab test establishing soil's optimum moisture and maximum compaction density."
+   },
+   {
+    "term": "geotextiles",
+    "gloss": "Engineered fabrics used for soil separation, drainage, and reinforcement."
+   },
+   {
+    "term": "expansive soils",
+    "gloss": "Clays that swell and shrink with moisture, threatening foundations."
+   },
+   {
+    "term": "angle of repose",
+    "gloss": "The steepest stable slope angle an unsupported soil will hold."
+   },
+   {
+    "term": "Underpinning",
+    "gloss": "Strengthening or deepening an existing foundation to add support."
+   },
+   {
+    "term": "Pervious paving",
+    "gloss": "Paving that lets water infiltrate, reducing runoff."
+   },
+   {
+    "term": "deadman",
+    "gloss": "A buried anchor resisting the pull of a tieback or retaining wall."
+   }
+  ],
+  "54": [
+   {
+    "term": "Portland cement",
+    "gloss": "The common hydraulic cement that binds concrete when mixed with water."
+   },
+   {
+    "term": "Type I",
+    "gloss": "General-purpose Portland cement for ordinary construction."
+   },
+   {
+    "term": "Type II",
+    "gloss": "Portland cement with moderate sulfate resistance and lower heat."
+   },
+   {
+    "term": "Type III",
+    "gloss": "High-early-strength Portland cement for rapid strength gain."
+   },
+   {
+    "term": "Type IV",
+    "gloss": "Low-heat Portland cement for massive concrete pours."
+   },
+   {
+    "term": "Type V",
+    "gloss": "Portland cement with high sulfate resistance for aggressive soils."
+   },
+   {
+    "term": "water-cementitious materials (w/cm) ratio",
+    "gloss": "The water-to-cement ratio governing concrete strength and durability."
+   },
+   {
+    "term": "laitance",
+    "gloss": "A weak surface layer of cement and fines brought up by excess water."
+   },
+   {
+    "term": "28-day compressive strength (f′c)",
+    "gloss": "Concrete's specified design strength measured after 28 days of curing."
+   },
+   {
+    "term": "Supplementary cementitious materials (SCMs)",
+    "gloss": "Additives like fly ash or slag that partly replace cement and improve concrete."
+   },
+   {
+    "term": "slump test",
+    "gloss": "A field test of fresh concrete's consistency and workability."
+   },
+   {
+    "term": "cylinder test",
+    "gloss": "A lab test crushing cured concrete cylinders to verify strength."
+   },
+   {
+    "term": "alkali-silica reaction (ASR)",
+    "gloss": "A reaction between cement alkalis and reactive aggregates that cracks concrete."
+   },
+   {
+    "term": "pretensioning",
+    "gloss": "Tensioning tendons before casting concrete, common in precast members."
+   },
+   {
+    "term": "post-tensioning",
+    "gloss": "Tensioning tendons after concrete hardens, then anchoring them."
+   }
+  ],
+  "55": [
+   {
+    "term": "Grout",
+    "gloss": "A fluid mortar poured into masonry cells to bond and strengthen them."
+   },
+   {
+    "term": "wythe",
+    "gloss": "A continuous vertical section of masonry one unit thick."
+   },
+   {
+    "term": "tooled joints",
+    "gloss": "Mortar joints shaped with a tool for weather resistance and appearance."
+   },
+   {
+    "term": "Weep holes",
+    "gloss": "Openings in masonry that let trapped moisture drain out."
+   },
+   {
+    "term": "Efflorescence",
+    "gloss": "White salt deposits left on masonry as water evaporates."
+   },
+   {
+    "term": "Tuckpointing",
+    "gloss": "Removing and replacing deteriorated mortar in existing joints."
+   },
+   {
+    "term": "Concrete masonry units (CMUs)",
+    "gloss": "Hollow precast concrete blocks used for masonry walls."
+   }
+  ],
+  "56": [
+   {
+    "term": "gage",
+    "gloss": "A thickness designation for sheet metal; higher numbers are thinner."
+   },
+   {
+    "term": "Galvanic action",
+    "gloss": "Corrosion caused when dissimilar metals contact in the presence of moisture."
+   },
+   {
+    "term": "Ferrous metals",
+    "gloss": "Iron-based metals, including steel, prone to rust."
+   },
+   {
+    "term": "ASTM A992",
+    "gloss": "The standard specification for structural wide-flange steel shapes."
+   },
+   {
+    "term": "Stainless steel",
+    "gloss": "Corrosion-resistant steel alloyed with chromium."
+   },
+   {
+    "term": "passivity",
+    "gloss": "A protective oxide film that makes stainless steel corrosion-resistant."
+   },
+   {
+    "term": "Weathering steel",
+    "gloss": "Steel that forms a stable rust patina protecting it from further corrosion."
+   },
+   {
+    "term": "Nonferrous metals",
+    "gloss": "Metals without iron, such as aluminum, copper, and their alloys."
+   },
+   {
+    "term": "bronze",
+    "gloss": "A copper-tin alloy valued for durability and appearance."
+   },
+   {
+    "term": "brass",
+    "gloss": "A copper-zinc alloy used for hardware and trim."
+   },
+   {
+    "term": "wide-flange (W)",
+    "gloss": "The common I-shaped structural steel section with parallel flanges."
+   },
+   {
+    "term": "Light-gage framing",
+    "gloss": "Cold-formed thin steel members used for studs and joists."
+   }
+  ],
+  "57": [
+   {
+    "term": "Softwoods",
+    "gloss": "Wood from coniferous trees, used mainly for framing."
+   },
+   {
+    "term": "hardwoods",
+    "gloss": "Wood from deciduous trees, used mainly for finishes and flooring."
+   },
+   {
+    "term": "board foot",
+    "gloss": "A lumber volume unit equal to a 1-by-12-inch board one foot long."
+   },
+   {
+    "term": "fiber saturation point",
+    "gloss": "The moisture level where wood cell walls are saturated but cavities are empty, below which shrinkage begins."
+   },
+   {
+    "term": "kiln dry",
+    "gloss": "Lumber dried in a controlled oven for stable low moisture content."
+   },
+   {
+    "term": "Platform (western) framing",
+    "gloss": "Framing where each floor is built as a platform for the walls above."
+   },
+   {
+    "term": "balloon framing",
+    "gloss": "Older framing with continuous studs running full height past floors."
+   },
+   {
+    "term": "laminated veneer lumber",
+    "gloss": "An engineered beam of glued wood veneers for strong, uniform members."
+   },
+   {
+    "term": "structural insulated panels (SIPs)",
+    "gloss": "Prefab panels of foam sandwiched between sheathing for walls and roofs."
+   },
+   {
+    "term": "cross-laminated timber (CLT)",
+    "gloss": "Mass-timber panels of crosswise-glued layers for floors, walls, and roofs."
+   },
+   {
+    "term": "Glued-laminated (glulam)",
+    "gloss": "Beams of glued wood laminations for long spans and large sections."
+   },
+   {
+    "term": "ACQ",
+    "gloss": "A waterborne wood preservative (alkaline copper quaternary) for treated lumber."
+   },
+   {
+    "term": "Advanced framing",
+    "gloss": "Framing that reduces lumber and thermal bridging while keeping strength."
+   }
+  ],
+  "58": [
+   {
+    "term": "Dampproofing",
+    "gloss": "A coating resisting soil moisture but not hydrostatic water pressure."
+   },
+   {
+    "term": "Waterproofing",
+    "gloss": "A membrane resisting water under hydrostatic pressure."
+   },
+   {
+    "term": "Waterstops",
+    "gloss": "Embedded barriers preventing water from passing through concrete joints."
+   },
+   {
+    "term": "eight climate zones",
+    "gloss": "The energy-code map dividing the U.S. into zones for insulation requirements."
+   },
+   {
+    "term": "barrier system",
+    "gloss": "A wall relying on a single outer plane to stop all water."
+   },
+   {
+    "term": "rain screen system",
+    "gloss": "A wall with a vented cavity behind cladding that drains and dries incidental water."
+   },
+   {
+    "term": "vapor retarder",
+    "gloss": "A layer slowing water-vapor diffusion through an assembly."
+   },
+   {
+    "term": "long-term thermal resistance (LTTR)",
+    "gloss": "An insulation's aged R-value accounting for performance decline over time."
+   },
+   {
+    "term": "NFPA 285",
+    "gloss": "The fire-propagation test for combustible components in exterior wall assemblies."
+   }
+  ],
+  "59": [
+   {
+    "term": "float (annealed) glass",
+    "gloss": "Standard glass cooled slowly, which breaks into large sharp shards."
+   },
+   {
+    "term": "heat-strengthened",
+    "gloss": "Glass heat-treated to about twice annealed strength, but not safety glazing."
+   },
+   {
+    "term": "tempered",
+    "gloss": "Heat-treated safety glass that shatters into small blunt pieces."
+   },
+   {
+    "term": "laminated",
+    "gloss": "Glass with a plastic interlayer that holds fragments together when broken."
+   },
+   {
+    "term": "low-iron",
+    "gloss": "Extra-clear glass with reduced green tint for high transparency."
+   },
+   {
+    "term": "spandrel",
+    "gloss": "Opaque glass concealing floor and structure areas in a curtain wall."
+   },
+   {
+    "term": "low-e",
+    "gloss": "Glass with a low-emissivity coating reflecting heat while passing light."
+   },
+   {
+    "term": "Electrochromic glazing",
+    "gloss": "Glass that tints when a small voltage is applied."
+   },
+   {
+    "term": "Fire-protection-rated glazing",
+    "gloss": "Glazing tested to block flame and smoke but not radiant heat."
+   },
+   {
+    "term": "Fire-resistance-rated glazing",
+    "gloss": "Glazing tested to block flame, smoke, and radiant heat like a rated wall."
+   },
+   {
+    "term": "setting blocks",
+    "gloss": "Supports cushioning glass at the bottom of a frame."
+   },
+   {
+    "term": "bite",
+    "gloss": "The depth a frame or sealant engages the edge of glass."
+   },
+   {
+    "term": "Safety glazing",
+    "gloss": "Glass required in hazardous locations to resist or safely break on impact."
+   },
+   {
+    "term": "curtain wall",
+    "gloss": "A non-loadbearing exterior wall hung from the building structure."
+   },
+   {
+    "term": "stick",
+    "gloss": "A curtain wall assembled piece by piece on site."
+   },
+   {
+    "term": "unit",
+    "gloss": "A curtain wall of factory-built panels craned into place."
+   },
+   {
+    "term": "safing insulation",
+    "gloss": "Firestopping packed at floor slab edges to block fire spread behind curtain walls."
+   }
+  ],
+  "60": [
+   {
+    "term": "VOCs",
+    "gloss": "Volatile organic compounds off-gassed by finishes, degrading indoor air quality."
+   }
+  ],
+  "61": [
+   {
+    "term": "program",
+    "gloss": "The documented list of a project's spaces, needs, and requirements."
+   },
+   {
+    "term": "programmatic concepts",
+    "gloss": "Early ideas addressing the project's functional and organizational requirements."
+   },
+   {
+    "term": "design concepts",
+    "gloss": "Physical design responses that give form to the programmatic concepts."
+   }
+  ],
+  "62": [
+   {
+    "term": "organization concepts",
+    "gloss": "Patterns for arranging spaces, such as linear, radial, grid, or clustered."
+   },
+   {
+    "term": "Flexibility",
+    "gloss": "A building's overall capacity to adapt to changing needs."
+   },
+   {
+    "term": "expansibility",
+    "gloss": "The ability to enlarge a building over time."
+   },
+   {
+    "term": "convertibility",
+    "gloss": "The ability to change a space's use through alteration."
+   },
+   {
+    "term": "versatility",
+    "gloss": "The ability of one space to serve multiple uses without change."
+   },
+   {
+    "term": "Environmental design research",
+    "gloss": "Study of how built environments affect human behavior to inform design."
+   },
+   {
+    "term": "evidence-based design (EBD)",
+    "gloss": "Designing from credible research to improve measurable outcomes."
+   }
+  ],
+  "64": [
+   {
+    "term": "parameter method",
+    "gloss": "Early cost estimating using broad measures like cost per square foot."
+   },
+   {
+    "term": "matrix costing",
+    "gloss": "Estimating that organizes costs by system across building components."
+   },
+   {
+    "term": "unit cost method",
+    "gloss": "Detailed estimating by quantity and price of each work item."
+   },
+   {
+    "term": "Cost indexes",
+    "gloss": "Factors adjusting costs for time and location differences."
+   },
+   {
+    "term": "Life-cycle cost analysis (LCCA)",
+    "gloss": "Comparing options by total ownership cost over time, not just first cost."
+   },
+   {
+    "term": "Value engineering (VE)",
+    "gloss": "Systematic review to improve value by balancing function against cost."
+   }
+  ]
+ }
 }

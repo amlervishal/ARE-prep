@@ -367,5 +367,1101 @@
    "answer": 1,
    "explanation": "Under design-build the owner assumes construction administration duties normally done by the architect, including certifying substantial completion using AIA Document G744, the Certificate of Substantial Completion for a Design-Build Project."
   }
- ]
+ ],
+ "notes": {
+  "0": [
+   {
+    "term": "Business Operations",
+    "gloss": "First PPI chapter: firm legal structure, office organization, ethics, human resources, and marketing."
+   },
+   {
+    "term": "Financial and Risk Management",
+    "gloss": "Second PPI chapter: accounting, profit planning, fees, legal principles, and insurance."
+   },
+   {
+    "term": "Delivery of Services",
+    "gloss": "Third PPI chapter: choosing a project delivery method and the practice methodologies that carry out the work."
+   }
+  ],
+  "1": [
+   {
+    "term": "liability",
+    "gloss": "Whose personal assets are exposed if the firm is sued; varies by business structure."
+   },
+   {
+    "term": "taxation",
+    "gloss": "How firm income is taxed, including whether it is taxed twice (corporate profits then dividends)."
+   },
+   {
+    "term": "management control",
+    "gloss": "Who has authority to direct the firm; concentrated in a sole owner or shared among partners/officers."
+   }
+  ],
+  "2": [
+   {
+    "term": "sole proprietorship",
+    "gloss": "Simplest structure: one individual owns the business, with minimal setup formalities."
+   },
+   {
+    "term": "unlimited personal liability",
+    "gloss": "The owner's personal income, property, and assets can be seized to satisfy a judgment against the firm."
+   }
+  ],
+  "3": [
+   {
+    "term": "general partnership",
+    "gloss": "Two or more partners share management, profits, and risk; each is personally liable for business debts."
+   },
+   {
+    "term": "limited partnership",
+    "gloss": "Has general partners plus investor limited partners who share profits but have no management role and limited liability."
+   }
+  ],
+  "4": [
+   {
+    "term": "corporation",
+    "gloss": "A legal entity separate from its owners, formed by statute; also called a C corporation."
+   },
+   {
+    "term": "articles of incorporation",
+    "gloss": "The legal document, prepared by an attorney and filed with the state, that creates a corporation."
+   },
+   {
+    "term": "Shareholders",
+    "gloss": "Owners who hold shares in proportion to investment and elect the directors."
+   },
+   {
+    "term": "Directors",
+    "gloss": "Have a fiduciary duty to shareholders, set broad policy, and elect the officers."
+   },
+   {
+    "term": "Officers",
+    "gloss": "Carry out the corporation's day-to-day management."
+   },
+   {
+    "term": "limited liability",
+    "gloss": "Each shareholder risks only the money invested; personal assets are protected if the corporation is sued."
+   },
+   {
+    "term": "taxed twice",
+    "gloss": "Corporate profits are taxed, then shareholder dividends are taxed again."
+   },
+   {
+    "term": "S corporation",
+    "gloss": "Avoids double taxation by passing income and losses directly to shareholders' personal returns."
+   },
+   {
+    "term": "professional corporation",
+    "gloss": "Corporate form for licensed professionals; malpractice liability is generally limited to the person responsible."
+   }
+  ],
+  "5": [
+   {
+    "term": "limited liability company (LLC)",
+    "gloss": "Combines a partnership's pass-through taxation with a corporation's limited liability."
+   },
+   {
+    "term": "limited liability partnership (LLP)",
+    "gloss": "Partnership-style entity offering limited liability and pass-through taxation."
+   },
+   {
+    "term": "members",
+    "gloss": "The investors/owners of an LLC."
+   },
+   {
+    "term": "managers",
+    "gloss": "Those who run an LLC; unlike a partnership, a non-member can serve as manager."
+   }
+  ],
+  "6": [
+   {
+    "term": "joint venture",
+    "gloss": "Temporary association of firms formed to complete one specific project, usually dissolved when it ends."
+   },
+   {
+    "term": "treated like a partnership",
+    "gloss": "A joint venture is not a separate legal entity and cannot be sued as a corporation can."
+   },
+   {
+    "term": "teaming agreement",
+    "gloss": "Pre-venture memorandum defining roles and relationships that take effect if the team wins the project."
+   },
+   {
+    "term": "AIA Document C101",
+    "gloss": "AIA joint venture agreement for professional services between two architecture firms."
+   },
+   {
+    "term": "C corporation",
+    "gloss": "Standard corporation; the usual exam answer for multiple owners wanting growth plus asset protection."
+   }
+  ],
+  "7": [
+   {
+    "term": "standard of care",
+    "gloss": "Legal measure: the skill and diligence a reasonably prudent architect would exercise under like circumstances."
+   },
+   {
+    "term": "reasonably prudent architect",
+    "gloss": "Hypothetical competent architect in the same community used to judge whether care was adequate."
+   },
+   {
+    "term": "\"In the same time frame\"",
+    "gloss": "Care is judged by knowledge and materials available when the project was designed, not at the dispute."
+   },
+   {
+    "term": "\"The same or similar facts and circumstances\"",
+    "gloss": "Includes budget, schedule, and complexity when judging whether the architect acted reasonably."
+   },
+   {
+    "term": "uninsurable",
+    "gloss": "Promising higher-than-customary standards or guarantees can void coverage by raising the standard of care."
+   }
+  ],
+  "9": [
+   {
+    "term": "departmental organization",
+    "gloss": "Flat structure grouping staff by function (design, specs, CA); projects pass from department to department."
+   },
+   {
+    "term": "studio organization",
+    "gloss": "Vertical structure of studios that each complete an entire project from planning through construction administration."
+   },
+   {
+    "term": "outsource",
+    "gloss": "Sending work, often construction documents or renderings, to outside companies to absorb fluctuating workload."
+   }
+  ],
+  "10": [
+   {
+    "term": "Support staff",
+    "gloss": "Non-professional, non-management employees such as administrators, bookkeepers, and model builders."
+   },
+   {
+    "term": "business license",
+    "gloss": "Permit required by most local jurisdictions, usually serving as the basis for taxation."
+   },
+   {
+    "term": "corporate identification number",
+    "gloss": "State-issued number, typically from the secretary of state, registering a corporation."
+   },
+   {
+    "term": "certificate of authorization (COA)",
+    "gloss": "State registration-board filing some states require before a firm may offer services publicly."
+   },
+   {
+    "term": "IRS Form SS-4",
+    "gloss": "Application filed to obtain an Employer Identification Number (EIN)."
+   },
+   {
+    "term": "Form W-4",
+    "gloss": "Employee's withholding allowance certificate collected from each new hire."
+   },
+   {
+    "term": "Form W-2",
+    "gloss": "Wage and Tax Statement furnished to each employee by January 31."
+   },
+   {
+    "term": "estimated taxes quarterly",
+    "gloss": "Tax prepayments sole proprietors and some partners make four times a year."
+   },
+   {
+    "term": "self-employment tax",
+    "gloss": "Social Security and Medicare tax paid by the self-employed in place of employer withholding."
+   },
+   {
+    "term": "Architect Registration Examination (ARE)",
+    "gloss": "NCARB-administered exam required for initial architectural licensure."
+   },
+   {
+    "term": "NCARB",
+    "gloss": "National Council of Architectural Registration Boards, which administers the ARE and certificates."
+   },
+   {
+    "term": "National Architectural Accrediting Board (NAAB)",
+    "gloss": "Accredits professional architecture degrees most states require for licensure."
+   },
+   {
+    "term": "Architectural Experience Program (AXP)",
+    "gloss": "NCARB program documenting required practical experience before licensure."
+   },
+   {
+    "term": "Broadly Experienced Architect (BEA)",
+    "gloss": "NCARB path letting some candidates without a formal degree license after the ARE and AXP."
+   },
+   {
+    "term": "reciprocal licensure",
+    "gloss": "Becoming licensed in another state by documenting existing education, experience, and exam status."
+   }
+  ],
+  "11": [
+   {
+    "term": "American Institute of Architects (AIA)",
+    "gloss": "The profession's main trade organization and source of the ethics code and standard contracts."
+   },
+   {
+    "term": "Code of Ethics and Professional Conduct",
+    "gloss": "AIA code setting minimum conduct standards, enforcement procedures, and sanctions for members."
+   },
+   {
+    "term": "nonpublic admonishment",
+    "gloss": "Mildest AIA sanction: a private reprimand not published."
+   },
+   {
+    "term": "censure",
+    "gloss": "AIA sanction publishing a description of the violation in an AIA periodical."
+   },
+   {
+    "term": "Canons",
+    "gloss": "The Code's six broad principles of conduct."
+   },
+   {
+    "term": "Ethical Standards",
+    "gloss": "Specific goals within the Code that members should aspire to."
+   },
+   {
+    "term": "Rules of Conduct",
+    "gloss": "Mandatory Code statements members must follow; violating one is grounds for discipline."
+   },
+   {
+    "term": "Canon I — General Obligations:",
+    "gloss": "Maintain skill, raise standards, exercise judgment, uphold human rights, and not discriminate."
+   },
+   {
+    "term": "Canon II — Obligations to the Public:",
+    "gloss": "Uphold the law, avoid improper influence, serve the public interest, and render pro bono service."
+   },
+   {
+    "term": "Canon III — Obligations to the Client:",
+    "gloss": "Serve competently, avoid conflicts of interest, be truthful, and keep clients informed and confidential."
+   },
+   {
+    "term": "Canon IV — Obligations to the Profession:",
+    "gloss": "Practice with honesty and only sign or seal documents under one's responsible control."
+   },
+   {
+    "term": "Canon V — Obligations to Colleagues:",
+    "gloss": "Respect colleagues' rights, give fair working conditions and compensation, and credit their work."
+   },
+   {
+    "term": "Canon VI — Obligations to the Environment:",
+    "gloss": "Practice sustainably and advocate environmentally responsible design."
+   }
+  ],
+  "13": [
+   {
+    "term": "equal employment opportunity",
+    "gloss": "Laws barring questions or discrimination based on age, race, national origin, and similar categories."
+   },
+   {
+    "term": "Civil Rights Act of 1964",
+    "gloss": "Prohibits employment discrimination by sex, race, color, religion, or national origin."
+   },
+   {
+    "term": "Equal Employment Opportunity Act of 1972",
+    "gloss": "Strengthened enforcement of the 1964 ban on employment discrimination."
+   },
+   {
+    "term": "Civil Rights Act of 1991",
+    "gloss": "Reaffirmed bans on discrimination by sex, race, color, religion, or national origin."
+   },
+   {
+    "term": "Americans with Disabilities Act (ADA)",
+    "gloss": "Prohibits employment discrimination on the basis of disability."
+   },
+   {
+    "term": "employment contract",
+    "gloss": "Formal agreement spelling out duties, compensation, benefits, termination, and outside-work policies."
+   },
+   {
+    "term": "noncompete clause",
+    "gloss": "Restrictive covenant limiting whom a departing employee may work for or compete against."
+   },
+   {
+    "term": "employment at will",
+    "gloss": "Default arrangement letting either party end employment anytime without explanation, subject to protected categories."
+   },
+   {
+    "term": "independent contractor",
+    "gloss": "A freelancer hired without withholding taxes or providing benefits; must not be reclassifiable as an employee."
+   },
+   {
+    "term": "behavioral control, financial control, and the relationship",
+    "gloss": "The three areas the IRS weighs to decide if a worker is truly an independent contractor."
+   }
+  ],
+  "14": [
+   {
+    "term": "written job descriptions",
+    "gloss": "Documents defining each position's duties, qualifications, and reporting relationships."
+   },
+   {
+    "term": "personnel policy manual",
+    "gloss": "Collected statement of the firm's commitment to employees, clients, and the public."
+   },
+   {
+    "term": "Compensation",
+    "gloss": "Any payment for work: base salary or wage plus benefits and sometimes bonuses."
+   },
+   {
+    "term": "fixed expense",
+    "gloss": "A cost like salary that the firm must pay regardless of project revenue."
+   },
+   {
+    "term": "flextime",
+    "gloss": "Flexible scheduling around a defined core time within the standard workday."
+   },
+   {
+    "term": "flexible benefit packages",
+    "gloss": "Benefits employees select from a menu against a lump-sum allowance."
+   },
+   {
+    "term": "sabbaticals",
+    "gloss": "Extended refresher breaks offered roughly every three to five years."
+   },
+   {
+    "term": "profit sharing",
+    "gloss": "Distributing a share of profits to employees, often based on project performance."
+   },
+   {
+    "term": "family and medical leave",
+    "gloss": "Legally required unpaid time off for family or medical needs at employers with 50+ employees."
+   }
+  ],
+  "15": [
+   {
+    "term": "performance evaluation",
+    "gloss": "Formal manager review of an employee's work, basis for pay, promotion, and termination decisions."
+   },
+   {
+    "term": "salary reviews separate from performance reviews",
+    "gloss": "Best practice keeping pay decisions, which also weigh tenure and market, apart from performance feedback."
+   }
+  ],
+  "16": [
+   {
+    "term": "Architectural Experience Program (AXP)",
+    "gloss": "NCARB experience program that is a prerequisite for taking the ARE."
+   },
+   {
+    "term": "intern",
+    "gloss": "Someone satisfying a board's experience requirement before or while taking the ARE."
+   },
+   {
+    "term": "supervisor",
+    "gloss": "Licensed architect in the intern's firm who guides daily work and certifies experience reports."
+   },
+   {
+    "term": "mentor",
+    "gloss": "Informal adviser, inside or outside the firm, giving the intern a different perspective."
+   },
+   {
+    "term": "quality control circles",
+    "gloss": "Small ongoing employee groups meeting with management to identify and solve workplace problems."
+   },
+   {
+    "term": "Employee Stock Ownership Plan (ESOP)",
+    "gloss": "Trust that gives employees firm stock, providing ownership plus tax and financing advantages."
+   },
+   {
+    "term": "vested",
+    "gloss": "Point at which an employee fully owns allocated ESOP stock, typically reached over ten to fifteen years."
+   },
+   {
+    "term": "Termination",
+    "gloss": "Ending employment, due either to low business volume (layoff) or unacceptable behavior."
+   }
+  ],
+  "18": [
+   {
+    "term": "marketing plan",
+    "gloss": "Plan identifying desired work, service area, competition, workload needs, and a marketing budget."
+   },
+   {
+    "term": "networking",
+    "gloss": "Person-to-person contact to understand the market, build trust, and surface leads."
+   },
+   {
+    "term": "lead",
+    "gloss": "Information about a potential client or planned project needing design services."
+   },
+   {
+    "term": "corporate identity",
+    "gloss": "Consistent graphic image (logo, letterhead, website) communicating the firm's philosophy."
+   },
+   {
+    "term": "advertising",
+    "gloss": "Paid media communication, once considered unethical but now allowed if not misleading."
+   }
+  ],
+  "19": [
+   {
+    "term": "Public relations",
+    "gloss": "Building a positive firm image with various audiences, not tied to any specific job or client."
+   },
+   {
+    "term": "press release",
+    "gloss": "Short statement of a newsworthy event sent to publications hoping an editor will use it."
+   }
+  ],
+  "20": [
+   {
+    "term": "General ledger accounting",
+    "gloss": "Basic accounting tracking firm-wide money flow for operations, taxes, and overall financial statements."
+   },
+   {
+    "term": "Project cost accounting",
+    "gloss": "Accounting that tracks revenue, expenses, and profit by individual project."
+   }
+  ],
+  "21": [
+   {
+    "term": "Accounts payable:",
+    "gloss": "Amounts the firm owes suppliers or consultants but has not yet paid."
+   },
+   {
+    "term": "Accounts receivable:",
+    "gloss": "Money others owe the firm through invoices for services rendered."
+   },
+   {
+    "term": "Assets:",
+    "gloss": "Any tangible or intangible resource measurable in money."
+   },
+   {
+    "term": "Current assets:",
+    "gloss": "Resources that can be converted into cash within one year."
+   },
+   {
+    "term": "Fixed assets:",
+    "gloss": "Long-term resources kept and used by the firm, such as equipment and property."
+   },
+   {
+    "term": "Chart of accounts:",
+    "gloss": "The numbered list of all accounts a business uses."
+   },
+   {
+    "term": "Direct labor:",
+    "gloss": "Staff labor directly chargeable to specific projects."
+   },
+   {
+    "term": "Indirect labor:",
+    "gloss": "Labor not charged to a project, such as administration and marketing."
+   },
+   {
+    "term": "Direct personnel expense:",
+    "gloss": "Employee salaries plus mandatory and discretionary benefits like payroll taxes and health insurance."
+   },
+   {
+    "term": "Discretionary distribution:",
+    "gloss": "Voluntary profit distributions such as bonuses, profit sharing, or incentive pay."
+   },
+   {
+    "term": "Gross revenue:",
+    "gloss": "All revenue generated during a stated period."
+   },
+   {
+    "term": "Net operating revenue (net revenue):",
+    "gloss": "Billings remaining after deducting consultant fees and project expenses."
+   },
+   {
+    "term": "Liabilities:",
+    "gloss": "Claims by outsiders and owners against the firm's total assets."
+   },
+   {
+    "term": "Overhead:",
+    "gloss": "Costs to keep the business running whether or not revenue is generated, like rent and utilities."
+   }
+  ],
+  "22": [
+   {
+    "term": "cash accounting",
+    "gloss": "Recognizes revenue and expenses only when cash is actually received or paid."
+   },
+   {
+    "term": "accrual accounting",
+    "gloss": "Recognizes revenue and expenses when earned or incurred, regardless of when cash moves."
+   },
+   {
+    "term": "modified accrual basis method",
+    "gloss": "Architect-common hybrid that records billed items but excludes fees earned yet unbilled."
+   },
+   {
+    "term": "double-entry bookkeeping",
+    "gloss": "Method recording transactions in a journal, then posting them to grouped ledger accounts."
+   },
+   {
+    "term": "profit and loss statement",
+    "gloss": "Income statement listing income and expenses for a period to show profit or loss."
+   },
+   {
+    "term": "balance sheet",
+    "gloss": "Statement summarizing assets and liabilities; assets equal liabilities plus net worth."
+   },
+   {
+    "term": "net worth (owner's equity)",
+    "gloss": "Total assets minus total liabilities; the value owners hold in the firm."
+   },
+   {
+    "term": "cash flow statement",
+    "gloss": "Statement showing actual inflows and outflows of cash and cash equivalents."
+   }
+  ],
+  "23": [
+   {
+    "term": "target profit as a goal set first",
+    "gloss": "Treating profit as a planned objective, then controlling expenses and revenue to achieve it."
+   },
+   {
+    "term": "indirect labor",
+    "gloss": "Staff time not on projects; often the largest overhead component to control."
+   },
+   {
+    "term": "project progress report",
+    "gloss": "Report comparing each phase's actual hours and costs against estimates so managers can adjust."
+   },
+   {
+    "term": "office earnings report",
+    "gloss": "Summary of each project's revenue, expenses, completion, and profit or loss to date."
+   },
+   {
+    "term": "Aged accounts receivable",
+    "gloss": "Report listing unpaid invoices by age, used to identify clients who have not paid."
+   },
+   {
+    "term": "time analysis report",
+    "gloss": "Report of each employee's direct, indirect, and leave hours, yielding the chargeable ratio."
+   },
+   {
+    "term": "chargeable ratio (utilization rate)",
+    "gloss": "Percentage of time spent on direct (billable) labor versus total labor and leave."
+   }
+  ],
+  "24": [
+   {
+    "term": "Current ratio:",
+    "gloss": "Current assets divided by current liabilities, measuring ability to meet short-term obligations."
+   },
+   {
+    "term": "Quick ratio:",
+    "gloss": "Conservative liquidity ratio counting only the most liquid assets against current liabilities."
+   },
+   {
+    "term": "Net profit before tax:",
+    "gloss": "Profit expressed as a percentage of net revenue."
+   },
+   {
+    "term": "Overhead rate:",
+    "gloss": "Total indirect expenses divided by total direct labor; ideally 1.30 to 1.50."
+   },
+   {
+    "term": "Revenue per technical staff:",
+    "gloss": "Net revenue produced per technical staff member, useful for budgeting and staffing estimates."
+   }
+  ],
+  "25": [
+   {
+    "term": "billing rate",
+    "gloss": "Hourly charge per staff member, varying with position, experience, and service type."
+   },
+   {
+    "term": "retainer",
+    "gloss": "Upfront payment (typically 10-20% of fee) required before work begins."
+   },
+   {
+    "term": "lien",
+    "gloss": "Legal claim against the project the firm can file to secure unpaid fees."
+   },
+   {
+    "term": "Controlling overhead",
+    "gloss": "Reducing non-project costs to raise profit or allow lower fees."
+   }
+  ],
+  "27": [
+   {
+    "term": "agency",
+    "gloss": "Relationship where one person acts on another's behalf in dealings with a third party."
+   },
+   {
+    "term": "agent",
+    "gloss": "Party acting on behalf of another; in construction this is the architect."
+   },
+   {
+    "term": "principal",
+    "gloss": "Party the agent represents; in construction this is the owner."
+   },
+   {
+    "term": "third party",
+    "gloss": "Outside party the agent deals with for the principal; in construction this is the contractor."
+   },
+   {
+    "term": "vendors",
+    "gloss": "Suppliers who provide a specific product for a fixed price, acting in their own interest."
+   },
+   {
+    "term": "Duties",
+    "gloss": "What the law says one party owes another, set by contract, legislation, or conduct."
+   },
+   {
+    "term": "terms of a contract",
+    "gloss": "Written or oral agreement establishing the architect's duties and services."
+   },
+   {
+    "term": "legislative enactment",
+    "gloss": "Duties imposed by law, such as building codes and licensing requirements."
+   },
+   {
+    "term": "implied duties",
+    "gloss": "Obligations arising from how the parties have actually behaved, not stated in contract."
+   }
+  ],
+  "28": [
+   {
+    "term": "Liability",
+    "gloss": "Legal responsibility for injury to a person or damage to property."
+   },
+   {
+    "term": "negligence",
+    "gloss": "Failure to use due care; a leading source of architect liability."
+   },
+   {
+    "term": "legal duty",
+    "gloss": "An obligation between parties that must exist for negligence to be found."
+   },
+   {
+    "term": "Betterment",
+    "gloss": "Defense limiting an omission claim to the extra cost of the change, not work the owner would have paid for anyway."
+   },
+   {
+    "term": "Privity",
+    "gloss": "Defense shielding architects from claims by parties with no direct contractual relationship."
+   },
+   {
+    "term": "indemnification clause",
+    "gloss": "A201 provision holding owner and architect harmless for damage caused by parties they have no contract with."
+   }
+  ],
+  "30": [
+   {
+    "term": "risk management",
+    "gloss": "Limiting liability exposure through client selection, good contracts, documentation, and insurance."
+   },
+   {
+    "term": "Copyright",
+    "gloss": "Protection covering both the architect's drawings and the building design itself."
+   },
+   {
+    "term": "Architectural Works Copyright Protection Act",
+    "gloss": "Law protecting building designs erected after December 1, 1990."
+   },
+   {
+    "term": "derivative works",
+    "gloss": "Later buildings substantially similar to or modified from a copyrighted original."
+   },
+   {
+    "term": "AIA Document B101",
+    "gloss": "Standard owner-architect agreement; states the architect owns the instruments of service and copyrights."
+   },
+   {
+    "term": "instruments of service",
+    "gloss": "The architect's drawings, specifications, and other documents produced for the project."
+   },
+   {
+    "term": "U.S. Copyright Office",
+    "gloss": "Federal office where the architect registers a work to enable infringement suits and damages."
+   },
+   {
+    "term": "license",
+    "gloss": "Permission the architect grants the owner to use the instruments of service to build the project."
+   }
+  ],
+  "31": [
+   {
+    "term": "insurance counselor",
+    "gloss": "Qualified adviser who recommends project-specific insurance, since architects cannot give insurance advice."
+   }
+  ],
+  "32": [
+   {
+    "term": "AIA Document B101",
+    "gloss": "Owner-architect agreement requiring the architect to carry specified insurance coverages."
+   },
+   {
+    "term": "Professional liability insurance",
+    "gloss": "Errors-and-omissions coverage for damage from the architect's mistakes or negligence."
+   },
+   {
+    "term": "General liability insurance:",
+    "gloss": "Covers property damage and personal injury caused by the architect, employees, or consultants."
+   },
+   {
+    "term": "Property insurance:",
+    "gloss": "Protects the contents of the architect's office."
+   },
+   {
+    "term": "Personal injury protection:",
+    "gloss": "Covers torts like slander, libel, defamation, and misrepresentation."
+   },
+   {
+    "term": "Automobile insurance:",
+    "gloss": "Covers liability and damage involving business vehicles."
+   },
+   {
+    "term": "Workers' compensation:",
+    "gloss": "Mandatory coverage protecting employees injured in work-related activities."
+   }
+  ],
+  "33": [
+   {
+    "term": "AIA Document A201",
+    "gloss": "General Conditions of the Contract for Construction, setting owner and contractor insurance duties."
+   },
+   {
+    "term": "\"all risk\"",
+    "gloss": "Broad property insurance covering all hazards except those specifically excluded."
+   },
+   {
+    "term": "boiler and machinery insurance",
+    "gloss": "Coverage the owner must carry against equipment breakdown losses."
+   },
+   {
+    "term": "contractual liability insurance",
+    "gloss": "Coverage the contractor must carry for liabilities assumed under the contract."
+   }
+  ],
+  "34": [
+   {
+    "term": "project delivery method",
+    "gloss": "The overall approach for designing and building a project, chosen by owner and architect."
+   },
+   {
+    "term": "fast-track",
+    "gloss": "Compressing the schedule by starting construction before design is complete."
+   },
+   {
+    "term": "Project scope",
+    "gloss": "A project's size, complexity, and unknowns, which influence the delivery method chosen."
+   },
+   {
+    "term": "guaranteed maximum price",
+    "gloss": "A negotiated cap on construction cost letting an owner avoid competitive bidding."
+   }
+  ],
+  "35": [
+   {
+    "term": "design-bid-build (DBB)",
+    "gloss": "Traditional method: design is completed, then bid, then built under separate owner contracts."
+   },
+   {
+    "term": "construction manager as adviser (CMa)",
+    "gloss": "CM acts as the owner's independent agent with no financial stake in the construction."
+   },
+   {
+    "term": "construction manager as constructor (CMc)",
+    "gloss": "CM is part of the contracting firm, holding a single agreement for CM services and construction."
+   },
+   {
+    "term": "design-build (DB)",
+    "gloss": "Owner contracts a single entity for both design and construction."
+   },
+   {
+    "term": "design-assist contracting",
+    "gloss": "Delivery method bringing specialty contractors into design for constructability input."
+   },
+   {
+    "term": "integrated project delivery (IPD)",
+    "gloss": "Collaborative method binding owner, architect, and builder under shared risk and reward."
+   },
+   {
+    "term": "A-series",
+    "gloss": "AIA owner-contractor agreement documents."
+   },
+   {
+    "term": "B-series",
+    "gloss": "AIA owner-architect agreement documents."
+   },
+   {
+    "term": "C-series",
+    "gloss": "AIA 'other agreements,' such as the C101 joint venture agreement."
+   },
+   {
+    "term": "D-series",
+    "gloss": "AIA miscellaneous documents."
+   },
+   {
+    "term": "E-series",
+    "gloss": "AIA exhibit documents."
+   },
+   {
+    "term": "G-series",
+    "gloss": "AIA contract administration and project management forms."
+   }
+  ],
+  "36": [
+   {
+    "term": "design-award-build",
+    "gloss": "Alternate name for design-bid-build, reflecting that one bidder is awarded the contract."
+   }
+  ],
+  "37": [
+   {
+    "term": "adviser (CMa)",
+    "gloss": "Construction manager hired by the owner outside the architect's contract, with no financial stake."
+   },
+   {
+    "term": "B132",
+    "gloss": "Owner-architect agreement used in the CMa delivery method."
+   },
+   {
+    "term": "A132",
+    "gloss": "Owner-contractor agreement used in the CMa delivery method."
+   },
+   {
+    "term": "A232",
+    "gloss": "General conditions for the CMa delivery method."
+   },
+   {
+    "term": "C132",
+    "gloss": "Owner-construction manager-as-adviser agreement."
+   },
+   {
+    "term": "joint construction administration",
+    "gloss": "CA duties the architect and CM share under A232, like certifying payments and reviewing submittals."
+   },
+   {
+    "term": "fixed-price (stipulated sum / lump sum)",
+    "gloss": "Pricing where the owner knows the final cost up front and bears no overruns but shares no savings."
+   },
+   {
+    "term": "cost-plus-fee with a guaranteed maximum price (GMP)",
+    "gloss": "Owner pays actual cost plus a fee under a guaranteed cap and keeps any savings."
+   },
+   {
+    "term": "cost-plus-fee without a GMP",
+    "gloss": "Owner pays actual cost plus a fee with no guaranteed maximum."
+   }
+  ],
+  "38": [
+   {
+    "term": "Fast-track",
+    "gloss": "Scheduling approach starting construction before design is finished to save time."
+   },
+   {
+    "term": "bid packages",
+    "gloss": "Staged sets of documents (e.g. foundations first) issued so construction can begin early."
+   }
+  ],
+  "39": [
+   {
+    "term": "CMc",
+    "gloss": "Construction manager that is part of the contracting firm and also builds the project."
+   },
+   {
+    "term": "single agreement",
+    "gloss": "One owner-CMc contract covering both CM services and construction."
+   },
+   {
+    "term": "preconstruction phase",
+    "gloss": "Early CMc stage of advising on constructability, cost, scheduling, and material purchasing."
+   },
+   {
+    "term": "construction phase",
+    "gloss": "CMc stage of actually building, which may overlap preconstruction to fast-track."
+   },
+   {
+    "term": "Construction Manager at Risk (CM@R)",
+    "gloss": "Common name for the CMc arrangement using cost-plus-fee without a GMP."
+   },
+   {
+    "term": "B133",
+    "gloss": "Owner-architect agreement used in the CMc delivery method."
+   },
+   {
+    "term": "A133",
+    "gloss": "Owner-CMc agreement, cost plus fee with a GMP."
+   },
+   {
+    "term": "A134",
+    "gloss": "Owner-CMc agreement, cost plus fee without a GMP."
+   },
+   {
+    "term": "A201",
+    "gloss": "General Conditions of the Contract for Construction, used with the CMc agreements."
+   },
+   {
+    "term": "control estimate",
+    "gloss": "CM's estimate of work cost plus fee that sets the expected completion date and listed documents."
+   }
+  ],
+  "40": [
+   {
+    "term": "design-build",
+    "gloss": "Owner contracts a single entity for both design and construction."
+   },
+   {
+    "term": "single entity",
+    "gloss": "The one design-builder responsible to the owner for both design and construction."
+   },
+   {
+    "term": "consultants to the contractor",
+    "gloss": "Architect and engineer who work under the design-build contractor, not directly for the owner."
+   },
+   {
+    "term": "joint venture",
+    "gloss": "Project-specific pairing of a design firm and construction firm to act as the design-builder."
+   },
+   {
+    "term": "criteria",
+    "gloss": "Owner's stated requirements that the design-builder uses to develop the design and price."
+   },
+   {
+    "term": "performance requirements",
+    "gloss": "Outcome-based criteria specifying results rather than detailed design solutions."
+   },
+   {
+    "term": "AIA Document A141",
+    "gloss": "Standard agreement between owner and design-builder."
+   },
+   {
+    "term": "AIA Document B143",
+    "gloss": "Standard agreement between design-builder and architect."
+   },
+   {
+    "term": "Design-Build Institute of America (DBIA)",
+    "gloss": "Organization that also publishes standard design-build contract documents."
+   },
+   {
+    "term": "AIA Document G744",
+    "gloss": "AIA form used within the design-build delivery method."
+   }
+  ],
+  "41": [
+   {
+    "term": "Bridging",
+    "gloss": "Design-build variant where a criteria architect prepares partial design for the design-builder to complete."
+   },
+   {
+    "term": "criteria architect",
+    "gloss": "Architect who prepares the owner's design criteria but does not produce final documents."
+   },
+   {
+    "term": "not legally responsible",
+    "gloss": "The criteria architect is generally not liable for the final design produced by the design-builder."
+   }
+  ],
+  "42": [
+   {
+    "term": "Design-assist contracting",
+    "gloss": "Method bringing specialty contractors into design early for constructability and pricing input."
+   }
+  ],
+  "43": [
+   {
+    "term": "integrated project delivery (IPD)",
+    "gloss": "Collaborative delivery binding owner, architect, and builder under shared risk and reward."
+   },
+   {
+    "term": "conceptualization (predesign)",
+    "gloss": "IPD's early phase, where front-loaded decision-making concentrates effort."
+   },
+   {
+    "term": "building information model (BIM)",
+    "gloss": "Shared 3-D digital model coordinating design data across the project team."
+   },
+   {
+    "term": "MacLeamy curve",
+    "gloss": "Diagram showing IPD shifts design effort earlier, when changes cost less."
+   },
+   {
+    "term": "AIA Document A295",
+    "gloss": "General conditions for the integrated project delivery method."
+   },
+   {
+    "term": "Transitional forms",
+    "gloss": "IPD documents adapting traditional contracts toward collaborative delivery."
+   },
+   {
+    "term": "B195",
+    "gloss": "Owner-architect agreement in the transitional IPD document set."
+   },
+   {
+    "term": "A195",
+    "gloss": "Owner-contractor agreement in the transitional IPD document set."
+   },
+   {
+    "term": "A295",
+    "gloss": "General conditions in the transitional IPD document set."
+   },
+   {
+    "term": "multi-party agreement",
+    "gloss": "Single IPD contract signed by owner, architect, and contractor together."
+   },
+   {
+    "term": "AIA Document C191",
+    "gloss": "Multi-party agreement for integrated project delivery."
+   },
+   {
+    "term": "single purpose entity (SPE)",
+    "gloss": "Separate legal entity the IPD parties form to deliver one project together."
+   },
+   {
+    "term": "AIA Document C195",
+    "gloss": "Agreement forming a single purpose entity for IPD."
+   }
+  ],
+  "44": [
+   {
+    "term": "Practice methodologies",
+    "gloss": "The approaches a firm uses to carry out design, documentation, and consultant coordination."
+   }
+  ],
+  "45": [
+   {
+    "term": "Design-based",
+    "gloss": "Design methodology emphasizing design as the firm's central organizing focus."
+   },
+   {
+    "term": "Specialist",
+    "gloss": "Firm focusing on one building type or service area."
+   },
+   {
+    "term": "Generalist",
+    "gloss": "Firm handling a broad range of project types and services."
+   }
+  ],
+  "46": [
+   {
+    "term": "two-dimensional (2-D) CAD",
+    "gloss": "Computer-aided drafting producing flat plans, sections, and elevations."
+   },
+   {
+    "term": "three-dimensional (3-D) building information modeling (BIM)",
+    "gloss": "Modeling buildings as data-rich 3-D objects coordinating documentation."
+   },
+   {
+    "term": "outsource",
+    "gloss": "Sending documentation work to outside firms while retaining final responsibility."
+   },
+   {
+    "term": "master specification system",
+    "gloss": "Standardized base specifications the firm edits for each project."
+   },
+   {
+    "term": "architect always bears final responsibility",
+    "gloss": "Regardless of tools or outsourcing, the architect remains accountable for the documents."
+   }
+  ],
+  "47": [
+   {
+    "term": "structural and building-systems engineers",
+    "gloss": "Consultants the architect coordinates for structure and mechanical, electrical, and plumbing design."
+   },
+   {
+    "term": "\"pay when paid\"",
+    "gloss": "Clause making the consultant's payment contingent on the architect first being paid by the owner."
+   },
+   {
+    "term": "lump-sum contract price",
+    "gloss": "Fixed total fee for a consultant's defined scope of work."
+   }
+  ]
+ }
 }

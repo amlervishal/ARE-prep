@@ -42,6 +42,44 @@
       const concepts = (d.concepts||[]).map(c =>
         `<dt>${esc(c.term)}</dt><dd>${c.def||''}</dd>`).join('');
 
+      // ---- accordion builder: split study HTML at h3/h4 into collapsible panels ----
+      function noteHtml(notes){
+        if(!notes || !notes.length) return '';
+        const items = notes.map(n => `<dt>${esc(n.term)}</dt><dd>${esc(n.gloss)}</dd>`).join('');
+        return `<div class="fnotes"><span class="fnotes-lbl">Notes</span><dl>${items}</dl></div>`;
+      }
+      function buildStudy(d){
+        const notesMap = d.notes || {};
+        const tpl = document.createElement('template');
+        tpl.innerHTML = d.study || '';
+        const nodes = Array.from(tpl.content.childNodes);
+        let html = '', lead = '', idx = -1, panel = null;
+        function flush(){
+          if(!panel) return;
+          const body = panel.body.join('').trim();
+          const fn = noteHtml(notesMap[panel.index]);
+          if(panel.level==='H3' && !body && !fn){
+            html += `<h3 class="group">${panel.title}</h3>`;
+          } else {
+            const cls = panel.level==='H3' ? 'topic lvl3' : 'topic lvl4';
+            html += `<details class="${cls}"><summary><span class="sum-t">${panel.title}</span><span class="chev" aria-hidden="true"></span></summary>`
+                  + `<div class="topic-body">${body}${fn}</div></details>`;
+          }
+          panel = null;
+        }
+        nodes.forEach(n => {
+          if(n.nodeType===1 && (n.tagName==='H3' || n.tagName==='H4')){
+            flush(); idx++;
+            panel = { level:n.tagName, title:n.innerHTML, body:[], index:String(idx) };
+          } else {
+            const s = n.nodeType===1 ? n.outerHTML : (n.textContent || '');
+            if(panel) panel.body.push(s); else lead += s;
+          }
+        });
+        flush();
+        return (lead.trim() ? `<div class="lead">${lead}</div>` : '') + html;
+      }
+
       const quiz = qs.map((q,i) => {
         const opts = (q.options||[]).map((o,j) =>
           `<li><button class="opt" data-q="${i}" data-o="${j}">
@@ -67,9 +105,12 @@
         <h1 class="title">${esc(d.title)}</h1>
         <p class="lede">${d.lede||''}</p>
 
-        <h2 class="section-head">Study notes</h2>
-        <div class="study">${d.study||''}</div>
-        ${concepts ? `<h3>Key terms</h3><dl class="concepts">${concepts}</dl>` : ''}
+        <div class="study-head">
+          <h2 class="section-head">Study notes</h2>
+          <button class="toggle-all" id="toggle-all" type="button">Expand all</button>
+        </div>
+        <div class="study" id="study">${buildStudy(d)}</div>
+        ${concepts ? `<details class="topic lvl3"><summary><span class="sum-t">Key terms</span><span class="chev" aria-hidden="true"></span></summary><div class="topic-body"><dl class="concepts">${concepts}</dl></div></details>` : ''}
 
         <h2 class="section-head">Practice questions</h2>
         ${total ? `
@@ -81,6 +122,17 @@
           <button class="reset-btn" id="reset">Reset quiz</button>
         ` : '<p class="empty">No questions for this division yet.</p>'}
       `;
+
+      // expand / collapse all study panels
+      const toggleAll = document.getElementById('toggle-all');
+      if (toggleAll) {
+        toggleAll.addEventListener('click', () => {
+          const panels = document.querySelectorAll('#study details.topic');
+          const anyClosed = Array.from(panels).some(p => !p.open);
+          panels.forEach(p => { p.open = anyClosed; });
+          toggleAll.textContent = anyClosed ? 'Collapse all' : 'Expand all';
+        });
+      }
 
       // quiz logic
       const answered = new Set();

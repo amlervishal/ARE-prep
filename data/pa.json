@@ -451,5 +451,1491 @@
    "answer": 3,
    "explanation": "Clay (particles under 0.002 mm) expands when wet, is prone to slippage, retains water, and is poor for foundations and drain fields. Gravel and sand are good for loads and drainage; silt is stable only when dry."
   }
- ]
+ ],
+ "notes": {
+  "0": [
+   {
+    "term": "analysis",
+    "gloss": "Breaking a problem into its parts to study site, building, and code constraints."
+   },
+   {
+    "term": "synthesis",
+    "gloss": "Recombining analyzed information into integrated design and structural solutions."
+   }
+  ],
+  "1": [
+   {
+    "term": "agora",
+    "gloss": "The central open marketplace and public gathering space of an ancient Greek city."
+   },
+   {
+    "term": "star-shaped city",
+    "gloss": "Renaissance fortified town with radial, pointed walls designed for defensive cannon fire."
+   },
+   {
+    "term": "Georges-Eugène Haussmann's",
+    "gloss": "19th-century planner who cut broad boulevards through Paris to create order and grand axes."
+   },
+   {
+    "term": "Camillo Sitte",
+    "gloss": "Austrian theorist who advocated irregular, picturesque urban spaces over rigid geometric plans."
+   },
+   {
+    "term": "turbine square",
+    "gloss": "Sitte's plaza layout where streets enter offset, pinwheel-fashion, to enclose the space."
+   },
+   {
+    "term": "garden city",
+    "gloss": "Self-contained town ringed by greenbelt, balancing housing, industry, and agriculture."
+   },
+   {
+    "term": "Ebenezer Howard",
+    "gloss": "British reformer who originated the garden city concept in 1898."
+   },
+   {
+    "term": "cité industrielle",
+    "gloss": "Tony Garnier's planned industrial city using zoning to separate functions like work and housing."
+   },
+   {
+    "term": "zoning",
+    "gloss": "Dividing land into districts that regulate permitted uses and building forms."
+   },
+   {
+    "term": "ward",
+    "gloss": "Savannah's repeating planning unit of housing blocks arranged around a public square."
+   },
+   {
+    "term": "Pierre Charles L'Enfant",
+    "gloss": "Designer of Washington, DC's baroque plan of diagonal avenues over a grid."
+   },
+   {
+    "term": "Frederick Law Olmsted",
+    "gloss": "Landscape architect of Central Park, a founder of the profession in America."
+   },
+   {
+    "term": "Columbian Exposition",
+    "gloss": "1893 Chicago world's fair whose monumental classicism launched the City Beautiful movement."
+   },
+   {
+    "term": "City Beautiful movement",
+    "gloss": "Early-1900s reform using grand civic architecture and boulevards to uplift cities."
+   },
+   {
+    "term": "Frank Lloyd Wright's Broadacre City",
+    "gloss": "Wright's decentralized vision giving every family an acre, dependent on the automobile."
+   },
+   {
+    "term": "Le Corbusier",
+    "gloss": "Modernist architect who proposed high-rise towers set in open parkland."
+   },
+   {
+    "term": "urban sprawl",
+    "gloss": "Low-density, auto-dependent development spreading outward from a city's edge."
+   },
+   {
+    "term": "new town",
+    "gloss": "Comprehensively planned self-sufficient community built on previously undeveloped land."
+   },
+   {
+    "term": "New urbanism",
+    "gloss": "Movement reviving walkable, mixed-use, traditional neighborhood design."
+   },
+   {
+    "term": "mixed-use",
+    "gloss": "Combining residential, commercial, and other uses within one building or district."
+   }
+  ],
+  "2": [
+   {
+    "term": "Commissioners' Plan of 1811",
+    "gloss": "The rectilinear street grid laid over Manhattan, an example of an expanding grid."
+   },
+   {
+    "term": "Density",
+    "gloss": "The number of people or dwelling units per unit of land area."
+   },
+   {
+    "term": "crowding",
+    "gloss": "The subjective, negative feeling of too little space, distinct from measured density."
+   },
+   {
+    "term": "sociopetal",
+    "gloss": "Spatial arrangement that brings people together and encourages interaction."
+   },
+   {
+    "term": "sociofugal",
+    "gloss": "Spatial arrangement that keeps people apart and discourages interaction."
+   },
+   {
+    "term": "territoriality",
+    "gloss": "People's tendency to claim, mark, and defend a particular space as their own."
+   },
+   {
+    "term": "personal space",
+    "gloss": "The invisible buffer zone individuals maintain around their bodies."
+   },
+   {
+    "term": "Edward T. Hall",
+    "gloss": "Anthropologist who defined proxemics and the four interpersonal distance zones."
+   },
+   {
+    "term": "intimate distance",
+    "gloss": "Closest proxemic zone (0–18 in) reserved for embracing or whispering."
+   },
+   {
+    "term": "personal distance",
+    "gloss": "Proxemic zone (1.5–4 ft) for conversations among friends."
+   },
+   {
+    "term": "social distance",
+    "gloss": "Proxemic zone (4–12 ft) for formal or business interactions."
+   },
+   {
+    "term": "public distance",
+    "gloss": "Farthest proxemic zone (12+ ft) used for public speaking."
+   },
+   {
+    "term": "Oscar Newman",
+    "gloss": "Architect who developed 'defensible space' theory linking design to crime reduction."
+   },
+   {
+    "term": "crime prevention through environmental design (CPTED)",
+    "gloss": "Designing space to deter crime through surveillance, access control, and territoriality."
+   }
+  ],
+  "4": [
+   {
+    "term": "catchment area",
+    "gloss": "The geographic zone from which a facility draws its users or customers."
+   },
+   {
+    "term": "composition",
+    "gloss": "The makeup of a population by age, income, and other characteristics affecting demand."
+   }
+  ],
+  "5": [
+   {
+    "term": "neighborhood",
+    "gloss": "A residential planning unit sized around a walkable area and its services."
+   },
+   {
+    "term": "Clarence Perry in 1929",
+    "gloss": "Planner who defined the neighborhood unit centered on an elementary school."
+   }
+  ],
+  "6": [
+   {
+    "term": "client",
+    "gloss": "The party who commissions and pays for the project, not always the user."
+   },
+   {
+    "term": "users",
+    "gloss": "The people who actually occupy and use the building day to day."
+   },
+   {
+    "term": "Proxemics",
+    "gloss": "The study of how people use and perceive space around themselves."
+   },
+   {
+    "term": "behavior setting",
+    "gloss": "A place where physical environment and recurring activity are linked together."
+   },
+   {
+    "term": "Territoriality",
+    "gloss": "The drive to claim and control a defined area as one's own."
+   },
+   {
+    "term": "personalization",
+    "gloss": "Modifying a space with personal items to mark identity and ownership."
+   },
+   {
+    "term": "100-year floodplains",
+    "gloss": "Land with a 1% annual chance of flooding, restricting development."
+   }
+  ],
+  "8": [
+   {
+    "term": "Local streets",
+    "gloss": "Low-speed roads providing direct access to individual properties."
+   },
+   {
+    "term": "Collector streets",
+    "gloss": "Roads gathering traffic from local streets and feeding it to arterials."
+   },
+   {
+    "term": "Arterial streets",
+    "gloss": "High-capacity roads moving traffic across larger areas of a city."
+   },
+   {
+    "term": "Expressways",
+    "gloss": "Limited-access, high-speed roadways for long-distance through traffic."
+   },
+   {
+    "term": "horizontal alignment",
+    "gloss": "A road's path as seen in plan, including its curves and straight runs."
+   },
+   {
+    "term": "vertical alignment",
+    "gloss": "A road's profile of slopes and grade changes along its length."
+   },
+   {
+    "term": "tangent",
+    "gloss": "A straight segment of road between curves."
+   }
+  ],
+  "9": [
+   {
+    "term": "transit-oriented development",
+    "gloss": "Dense, walkable, mixed-use development clustered around a transit station."
+   },
+   {
+    "term": "easements",
+    "gloss": "A legal right for others to use part of a property for a specific purpose."
+   },
+   {
+    "term": "sanitary and storm sewer lines take precedence",
+    "gloss": "Gravity sewers are placed first because they must follow fixed downhill slopes."
+   },
+   {
+    "term": "Municipal services",
+    "gloss": "Public services like police, fire, and trash collection serving a site."
+   }
+  ],
+  "10": [
+   {
+    "term": "macroclimate",
+    "gloss": "The general climate of a large region, such as a state or zone."
+   },
+   {
+    "term": "microclimate",
+    "gloss": "Localized climate conditions at a specific site, shaped by terrain and structures."
+   }
+  ],
+  "11": [
+   {
+    "term": "inversion",
+    "gloss": "Warm air trapping cooler air below, holding pollutants near the ground."
+   }
+  ],
+  "12": [
+   {
+    "term": "albedo",
+    "gloss": "A surface's fraction of solar radiation reflected rather than absorbed."
+   },
+   {
+    "term": "solar reflectance (SR)",
+    "gloss": "The share of sunlight a surface reflects, rated from 0 to 1."
+   },
+   {
+    "term": "emissivity",
+    "gloss": "A surface's ability to radiate absorbed heat back away as infrared energy."
+   },
+   {
+    "term": "thermal emittance",
+    "gloss": "How efficiently a surface releases absorbed heat, rated 0 to 1."
+   },
+   {
+    "term": "solar reflectance index (SRI)",
+    "gloss": "Combined measure of reflectance and emittance indicating how hot a surface gets."
+   },
+   {
+    "term": "heat island effect",
+    "gloss": "Urban areas running hotter than surroundings due to dark, paved surfaces."
+   }
+  ],
+  "13": [
+   {
+    "term": "Sustainable (green) building design",
+    "gloss": "Design minimizing environmental impact across a building's whole life."
+   },
+   {
+    "term": "life cycle",
+    "gloss": "All stages of a building from material extraction through use to demolition."
+   }
+  ],
+  "14": [
+   {
+    "term": "Ecology",
+    "gloss": "The study of relationships between organisms and their environment."
+   },
+   {
+    "term": "environmental impact statements (EISs)",
+    "gloss": "Federally required reports assessing a project's environmental effects."
+   },
+   {
+    "term": "National Environmental Policy Act of 1969",
+    "gloss": "Federal law requiring environmental review of major federal actions."
+   },
+   {
+    "term": "Environmental Protection Agency (EPA)",
+    "gloss": "Federal agency that sets and enforces environmental regulations."
+   },
+   {
+    "term": "wetland",
+    "gloss": "Land saturated by water enough to support water-dependent vegetation."
+   },
+   {
+    "term": "U.S. Army Corps of Engineers",
+    "gloss": "Federal agency regulating construction in wetlands and navigable waters."
+   },
+   {
+    "term": "jurisdictional wetlands",
+    "gloss": "Wetlands meeting legal criteria that trigger federal regulatory protection."
+   },
+   {
+    "term": "Clean Water Act of 1972",
+    "gloss": "Federal law regulating pollutant discharge and protecting U.S. waters."
+   }
+  ],
+  "15": [
+   {
+    "term": "bioswales",
+    "gloss": "Vegetated channels that slow, filter, and absorb stormwater runoff."
+   },
+   {
+    "term": "phytoremediation",
+    "gloss": "Using plants to absorb or break down contaminants in soil or water."
+   },
+   {
+    "term": "infiltration basin",
+    "gloss": "A shallow basin that holds runoff so it can soak into the ground."
+   },
+   {
+    "term": "catch basin",
+    "gloss": "An inlet structure that collects runoff and traps debris before piping it away."
+   }
+  ],
+  "16": [
+   {
+    "term": "building codes",
+    "gloss": "Regulations governing safe building construction, materials, and systems."
+   },
+   {
+    "term": "zoning ordinances",
+    "gloss": "Local laws controlling land use, density, and building placement."
+   },
+   {
+    "term": "authority having jurisdiction (AHJ)",
+    "gloss": "The official or agency empowered to enforce and interpret a code."
+   },
+   {
+    "term": "International Building Code (IBC)",
+    "gloss": "The widely adopted model building code published by the ICC."
+   },
+   {
+    "term": "International Code Council (ICC)",
+    "gloss": "Organization that develops and publishes the I-Codes, including the IBC."
+   }
+  ],
+  "17": [
+   {
+    "term": "NFPA 1: Fire Code",
+    "gloss": "NFPA's model code regulating fire prevention and protection measures."
+   },
+   {
+    "term": "NFPA 101: Life Safety Code",
+    "gloss": "NFPA standard governing egress and occupant safety from fire."
+   },
+   {
+    "term": "NFPA 70: National Electrical Code",
+    "gloss": "NFPA standard governing safe electrical installation, also called the NEC."
+   },
+   {
+    "term": "Americans with Disabilities Act (ADA)",
+    "gloss": "Federal civil rights law requiring accessibility in buildings and facilities."
+   },
+   {
+    "term": "ICC/ANSI A117.1",
+    "gloss": "The technical standard for accessible building design referenced by codes."
+   },
+   {
+    "term": "civil rights legislation",
+    "gloss": "Laws like the ADA enforced as anti-discrimination rather than building codes."
+   }
+  ],
+  "18": [
+   {
+    "term": "Code of Hammurabi",
+    "gloss": "Ancient Babylonian law holding builders liable for structural failures."
+   },
+   {
+    "term": "Laws of the Twelve Tables",
+    "gloss": "Early Roman law that included basic building and setback rules."
+   },
+   {
+    "term": "Assize of Buildings (1189)",
+    "gloss": "Early London ordinance regulating construction and party walls."
+   },
+   {
+    "term": "Metropolitan Buildings Act of 1844",
+    "gloss": "London law that systematized modern building regulation."
+   },
+   {
+    "term": "BOCA National Building Code (1915)",
+    "gloss": "One of three regional U.S. model codes, used mainly in the Northeast."
+   },
+   {
+    "term": "Uniform Building Code (1927)",
+    "gloss": "Regional U.S. model code used mainly in the West."
+   },
+   {
+    "term": "Standard Building Code (1945)",
+    "gloss": "Regional U.S. model code used mainly in the Southeast."
+   },
+   {
+    "term": "Triangle Shirtwaist factory fire (March 1911)",
+    "gloss": "Deadly NYC factory fire that spurred major fire-safety and egress reforms."
+   },
+   {
+    "term": "police powers",
+    "gloss": "Government authority to regulate for public health, safety, and welfare."
+   },
+   {
+    "term": "Tenth Amendment",
+    "gloss": "Constitutional clause reserving police powers, including codes, to the states."
+   },
+   {
+    "term": "permit process",
+    "gloss": "Required review and approval of plans before construction may begin."
+   }
+  ],
+  "19": [
+   {
+    "term": "model code",
+    "gloss": "A template code drafted by an organization for jurisdictions to adopt."
+   },
+   {
+    "term": "NFPA 5000, Building Construction and Safety Code (2002)",
+    "gloss": "NFPA's model building code offered as an alternative to the IBC."
+   },
+   {
+    "term": "prescriptive",
+    "gloss": "Code approach specifying exact materials and methods to follow."
+   },
+   {
+    "term": "performance-based",
+    "gloss": "Code approach stating goals and letting designers prove compliance flexibly."
+   },
+   {
+    "term": "least acceptable risk",
+    "gloss": "Codes set the minimum safety threshold, not an optimal standard."
+   },
+   {
+    "term": "administrative chapter",
+    "gloss": "Code section covering enforcement, permits, and official authority."
+   },
+   {
+    "term": "certificate of occupancy",
+    "gloss": "Official approval that a completed building is safe to occupy."
+   },
+   {
+    "term": "adjuncts",
+    "gloss": "Separate standards a code references and incorporates by adoption."
+   },
+   {
+    "term": "National Electrical Code (NEC)",
+    "gloss": "NFPA 70, the standard governing safe electrical installations."
+   },
+   {
+    "term": "ANSI",
+    "gloss": "American National Standards Institute, which accredits standards development."
+   }
+  ],
+  "21": [
+   {
+    "term": "ASTM International",
+    "gloss": "Organization that develops voluntary material and testing standards."
+   },
+   {
+    "term": "American National Standards Institute (ANSI)",
+    "gloss": "Body that accredits and approves U.S. consensus standards."
+   },
+   {
+    "term": "Nationally Recognized Testing Laboratory (NRTL)",
+    "gloss": "OSHA-recognized lab authorized to test and certify products for safety."
+   },
+   {
+    "term": "OSHA",
+    "gloss": "Federal agency setting workplace safety rules and recognizing test labs."
+   },
+   {
+    "term": "Underwriters Laboratories (UL)",
+    "gloss": "Major independent product safety testing and certification organization."
+   },
+   {
+    "term": "listed",
+    "gloss": "Product tested and published by a lab as meeting a specific standard."
+   },
+   {
+    "term": "listed label",
+    "gloss": "Mark certifying a whole product meets the standard it was tested against."
+   },
+   {
+    "term": "classified label",
+    "gloss": "Mark certifying a product meets a standard for specific properties only."
+   },
+   {
+    "term": "UL 10B",
+    "gloss": "UL fire test standard for fire door assemblies."
+   }
+  ],
+  "22": [
+   {
+    "term": "ASTM E119",
+    "gloss": "Standard fire test measuring how long an assembly resists fire."
+   },
+   {
+    "term": "hose stream test",
+    "gloss": "Post-fire spray test checking an assembly's structural integrity under impact."
+   },
+   {
+    "term": "NFPA 252",
+    "gloss": "Fire test standard for door assemblies."
+   },
+   {
+    "term": "NFPA 257",
+    "gloss": "Fire test standard for window assemblies."
+   },
+   {
+    "term": "ASTM E84",
+    "gloss": "Steiner tunnel test rating finish materials for flame spread and smoke."
+   },
+   {
+    "term": "Steiner tunnel test",
+    "gloss": "Tunnel furnace test producing flame spread and smoke-developed indices."
+   },
+   {
+    "term": "flame spread index (FSI)",
+    "gloss": "Rating of how quickly flame travels across a finish material's surface."
+   },
+   {
+    "term": "smoke-developed index (SDI)",
+    "gloss": "Rating of how much smoke a finish material produces while burning."
+   },
+   {
+    "term": "NFPA 265",
+    "gloss": "Room corner fire test for textile wall coverings."
+   },
+   {
+    "term": "room corner test",
+    "gloss": "Full-scale test burning materials in a room corner to assess fire growth."
+   },
+   {
+    "term": "NFPA 286",
+    "gloss": "Room corner fire test for interior wall and ceiling finishes."
+   },
+   {
+    "term": "NFPA 289",
+    "gloss": "Fire test for single combustible items used in buildings."
+   },
+   {
+    "term": "NFPA 701",
+    "gloss": "Flame-propagation test for curtains, drapes, and other textiles."
+   }
+  ],
+  "23": [
+   {
+    "term": "Zoning",
+    "gloss": "Dividing land into districts that regulate use, density, and building form."
+   },
+   {
+    "term": "1916 in New York City",
+    "gloss": "Year of the first comprehensive U.S. zoning ordinance."
+   }
+  ],
+  "24": [
+   {
+    "term": "Solar altitude",
+    "gloss": "The sun's vertical angle above the horizon at a given time."
+   },
+   {
+    "term": "azimuth",
+    "gloss": "The sun's horizontal angle measured from true south or north."
+   },
+   {
+    "term": "Window overhangs",
+    "gloss": "Horizontal projections shading windows from high summer sun."
+   },
+   {
+    "term": "vertical sun baffles",
+    "gloss": "Vertical fins blocking low-angle sun from the east and west."
+   },
+   {
+    "term": "Exterior louvers",
+    "gloss": "Angled exterior slats that block direct sun while allowing some light."
+   },
+   {
+    "term": "deciduous trees",
+    "gloss": "Trees that shade in summer but drop leaves to admit winter sun."
+   }
+  ],
+  "25": [
+   {
+    "term": "Victor Olgyay's 1963",
+    "gloss": "Pioneer of bioclimatic design matching building form to four climate regions."
+   }
+  ],
+  "26": [
+   {
+    "term": "passive solar heating",
+    "gloss": "Capturing and storing the sun's heat without mechanical equipment."
+   },
+   {
+    "term": "Natural cooling",
+    "gloss": "Cooling through ventilation, shading, and thermal mass rather than machines."
+   },
+   {
+    "term": "ground coupling",
+    "gloss": "Using the earth's stable temperature to moderate a building's climate."
+   },
+   {
+    "term": "Active solar",
+    "gloss": "Mechanical systems using pumps or fans to collect and move solar heat."
+   },
+   {
+    "term": "Photovoltaics (PV)",
+    "gloss": "Panels that convert sunlight directly into electricity."
+   },
+   {
+    "term": "building-integrated photovoltaics",
+    "gloss": "PV cells built into roofing, glazing, or facade materials themselves."
+   }
+  ],
+  "27": [
+   {
+    "term": "Public Land Survey System (PLSS)",
+    "gloss": "Federal grid system describing land by township, range, and section."
+   },
+   {
+    "term": "principal meridians",
+    "gloss": "North-south reference lines anchoring each PLSS survey area."
+   },
+   {
+    "term": "base lines",
+    "gloss": "East-west reference lines anchoring each PLSS survey area."
+   },
+   {
+    "term": "guide meridians",
+    "gloss": "North-south correction lines spaced to offset the earth's curvature."
+   },
+   {
+    "term": "standard parallels",
+    "gloss": "East-west correction lines spaced to offset the earth's curvature."
+   },
+   {
+    "term": "township",
+    "gloss": "A PLSS square about six miles on a side, divided into 36 sections."
+   },
+   {
+    "term": "range",
+    "gloss": "A column of townships counted east or west from a principal meridian."
+   },
+   {
+    "term": "T.13N, R.7E, 6th PM",
+    "gloss": "Sample PLSS designation giving township, range, and principal meridian."
+   },
+   {
+    "term": "metes and bounds",
+    "gloss": "Property description by directions and distances tracing a parcel's perimeter."
+   },
+   {
+    "term": "43,560 ft²",
+    "gloss": "The number of square feet in one acre."
+   }
+  ],
+  "29": [
+   {
+    "term": "Topography",
+    "gloss": "The shape and elevation of the land surface."
+   },
+   {
+    "term": "topographic map",
+    "gloss": "A map showing land elevation using contour lines."
+   },
+   {
+    "term": "Cut should balance fill",
+    "gloss": "Grading earth removed should equal earth added to avoid hauling costs."
+   },
+   {
+    "term": "contour line",
+    "gloss": "A line on a map connecting points of equal elevation."
+   },
+   {
+    "term": "contour interval",
+    "gloss": "The vertical elevation difference between adjacent contour lines."
+   }
+  ],
+  "30": [
+   {
+    "term": "water table",
+    "gloss": "The underground level below which the soil is saturated with water."
+   },
+   {
+    "term": "runoff coefficient",
+    "gloss": "Factor estimating how much rainfall a surface sheds rather than absorbs."
+   },
+   {
+    "term": "holding ponds",
+    "gloss": "Basins that temporarily detain stormwater to control downstream flow."
+   },
+   {
+    "term": "silt fence",
+    "gloss": "Temporary barrier trapping sediment in runoff during construction."
+   },
+   {
+    "term": "Peat and organic soils",
+    "gloss": "Compressible soils with poor bearing capacity, unsuitable for foundations."
+   }
+  ],
+  "32": [
+   {
+    "term": "exterior envelope",
+    "gloss": "The outer enclosure of walls, roof, windows, and doors separating inside from out."
+   }
+  ],
+  "33": [
+   {
+    "term": "Sonic devices",
+    "gloss": "Tools measuring distance by timing reflected sound waves."
+   },
+   {
+    "term": "Electromagnetic distance measurement (EDM)",
+    "gloss": "Measuring distance using the travel time of an electromagnetic signal."
+   },
+   {
+    "term": "Reflectorless EDM (REDM)",
+    "gloss": "EDM that measures to a surface without needing a reflective target."
+   },
+   {
+    "term": "rectified photography",
+    "gloss": "Correcting a photo's perspective to allow accurate flat measurement."
+   },
+   {
+    "term": "orthophotography",
+    "gloss": "Geometrically corrected aerial imagery with uniform, map-accurate scale."
+   },
+   {
+    "term": "photogrammetry",
+    "gloss": "Deriving precise measurements and 3D data from photographs."
+   },
+   {
+    "term": "Stereophotogrammetry",
+    "gloss": "Using overlapping photo pairs to extract three-dimensional measurements."
+   },
+   {
+    "term": "convergent photogrammetry",
+    "gloss": "Photogrammetry using multiple angled shots converging on one object."
+   },
+   {
+    "term": "Laser scanning",
+    "gloss": "Capturing surface geometry as a dense field of laser-measured points."
+   },
+   {
+    "term": "point cloud",
+    "gloss": "A dense set of 3D points produced by laser scanning a structure."
+   }
+  ],
+  "35": [
+   {
+    "term": "Historic Preservation Service of the National Park Service",
+    "gloss": "Federal body administering historic preservation programs and standards."
+   },
+   {
+    "term": "designated landmark",
+    "gloss": "A property officially recognized and protected for its historic value."
+   },
+   {
+    "term": "federal tax credits",
+    "gloss": "Tax incentives rewarding qualified rehabilitation of historic buildings."
+   },
+   {
+    "term": "certified rehabilitation",
+    "gloss": "Rehab approved as meeting the Secretary's Standards to qualify for tax credits."
+   },
+   {
+    "term": "Secretary of the Interior's Standards for Rehabilitation",
+    "gloss": "Federal guidelines for appropriately altering historic buildings."
+   },
+   {
+    "term": "state historic preservation officer",
+    "gloss": "State official who reviews and certifies historic preservation projects."
+   },
+   {
+    "term": "preservation",
+    "gloss": "Treatment maintaining a building's existing historic fabric as found."
+   },
+   {
+    "term": "rehabilitation",
+    "gloss": "Treatment adapting a historic building for new use while keeping its character."
+   },
+   {
+    "term": "restoration",
+    "gloss": "Treatment returning a building to its appearance at a specific past period."
+   },
+   {
+    "term": "reconstruction",
+    "gloss": "Treatment rebuilding a vanished structure using new materials and evidence."
+   }
+  ],
+  "36": [
+   {
+    "term": "36 CFR 67",
+    "gloss": "Federal regulation codifying the Standards for Rehabilitation and tax certification."
+   }
+  ],
+  "37": [
+   {
+    "term": "masonry",
+    "gloss": "Construction of units like brick or stone bonded with mortar."
+   }
+  ],
+  "38": [
+   {
+    "term": "Programming",
+    "gloss": "Defining a project's goals, requirements, and constraints before design."
+   },
+   {
+    "term": "additional service",
+    "gloss": "Work beyond the basic scope, billed separately under the owner-architect agreement."
+   },
+   {
+    "term": "Problem Seeking",
+    "gloss": "Pena's five-step programming method separating analysis from design."
+   },
+   {
+    "term": "function, form, economy, and time",
+    "gloss": "The four considerations examined throughout the Problem Seeking method."
+   },
+   {
+    "term": "programmatic concepts",
+    "gloss": "Abstract organizing ideas for the program, distinct from physical design concepts."
+   },
+   {
+    "term": "wants from needs",
+    "gloss": "Distinguishing essential requirements from desirable but optional features."
+   },
+   {
+    "term": "problem statements",
+    "gloss": "Concise conclusions defining the design problem to be solved."
+   }
+  ],
+  "39": [
+   {
+    "term": "Function",
+    "gloss": "Programming consideration covering people, activities, and relationships."
+   },
+   {
+    "term": "form",
+    "gloss": "Programming consideration covering the site, environment, and physical quality."
+   },
+   {
+    "term": "economy",
+    "gloss": "Programming consideration covering budget, cost, and operating expenses."
+   },
+   {
+    "term": "time",
+    "gloss": "Programming consideration covering past, present, and future timeframes."
+   }
+  ],
+  "40": [
+   {
+    "term": "home base",
+    "gloss": "A personal territory or place that gives an occupant a sense of belonging."
+   },
+   {
+    "term": "separated flow",
+    "gloss": "Keeping different types of circulation apart to avoid conflict."
+   },
+   {
+    "term": "mixed flow",
+    "gloss": "Allowing different circulation types to share the same paths."
+   },
+   {
+    "term": "flexibility",
+    "gloss": "Umbrella concept covering a space's ability to adapt over time."
+   },
+   {
+    "term": "expansibility",
+    "gloss": "Designing so a building can grow in size later."
+   },
+   {
+    "term": "convertibility",
+    "gloss": "Designing so spaces can change function with minor alteration."
+   },
+   {
+    "term": "versatility",
+    "gloss": "Designing one space to serve multiple uses without change."
+   },
+   {
+    "term": "phasing",
+    "gloss": "Dividing construction into stages built over time."
+   }
+  ],
+  "42": [
+   {
+    "term": "continental seating",
+    "gloss": "Wide-row seating with aisles only on the sides, no center aisle."
+   },
+   {
+    "term": "multiple-aisle seating",
+    "gloss": "Seating broken into sections by several intermediate aisles."
+   },
+   {
+    "term": "Benchmarking",
+    "gloss": "Estimating space needs by comparison with similar existing facilities."
+   }
+  ],
+  "43": [
+   {
+    "term": "net area",
+    "gloss": "The usable assignable floor area of program spaces."
+   },
+   {
+    "term": "nonassignable (unassignable) areas",
+    "gloss": "Support space like corridors, restrooms, and mechanical rooms."
+   },
+   {
+    "term": "gross building area",
+    "gloss": "Total floor area including all walls, circulation, and support space."
+   },
+   {
+    "term": "efficiency",
+    "gloss": "Ratio of net usable area to gross building area."
+   }
+  ],
+  "44": [
+   {
+    "term": "rentable area",
+    "gloss": "Leasable floor area combining a tenant's space plus shared common areas."
+   },
+   {
+    "term": "prorated share of common areas",
+    "gloss": "A tenant's allocated portion of shared building space added to rent."
+   },
+   {
+    "term": "load factor",
+    "gloss": "Multiplier converting usable area into rentable area for leasing."
+   },
+   {
+    "term": "BOMA International",
+    "gloss": "Organization publishing standard methods for measuring floor area."
+   },
+   {
+    "term": "demising partitions",
+    "gloss": "Walls separating one tenant's space from another or from common areas."
+   },
+   {
+    "term": "Method A",
+    "gloss": "A BOMA floor-measurement approach (legacy single-load-factor method)."
+   },
+   {
+    "term": "Method B",
+    "gloss": "A BOMA floor-measurement approach distributing common areas differently."
+   }
+  ],
+  "45": [
+   {
+    "term": "adjacency matrix",
+    "gloss": "A grid charting which spaces should be near or far from each other."
+   },
+   {
+    "term": "adjacency (bubble) diagram",
+    "gloss": "A loose diagram showing spaces as bubbles linked by desired relationships."
+   }
+  ],
+  "46": [
+   {
+    "term": "speculative or for-profit",
+    "gloss": "Projects built to generate financial return for an investor or developer."
+   },
+   {
+    "term": "pro forma",
+    "gloss": "A projected financial statement estimating a project's costs and returns."
+   },
+   {
+    "term": "Value engineering",
+    "gloss": "Systematic review to cut cost while preserving required function and quality."
+   }
+  ],
+  "47": [
+   {
+    "term": "furnishings (FF&E)",
+    "gloss": "Furniture, fixtures, and equipment budgeted separately from construction."
+   },
+   {
+    "term": "escalation estimate",
+    "gloss": "Allowance for cost increases due to inflation before construction."
+   },
+   {
+    "term": "contingency",
+    "gloss": "Budget reserve set aside for unforeseen costs."
+   },
+   {
+    "term": "debt service",
+    "gloss": "Ongoing payments of principal and interest on project loans."
+   }
+  ],
+  "48": [
+   {
+    "term": "project comparison method",
+    "gloss": "Early rough budgeting by comparing to similar completed projects."
+   },
+   {
+    "term": "area method",
+    "gloss": "Budgeting by multiplying building area by a cost per square foot."
+   },
+   {
+    "term": "assembly (system) method",
+    "gloss": "Detailed budgeting by pricing major building assemblies or systems."
+   }
+  ],
+  "49": [
+   {
+    "term": "highest and best use",
+    "gloss": "The legally permitted use yielding a property's greatest value."
+   },
+   {
+    "term": "market approach",
+    "gloss": "Valuing property by comparing recent sales of similar parcels."
+   },
+   {
+    "term": "cost approach",
+    "gloss": "Valuing property by land value plus the cost to rebuild improvements."
+   },
+   {
+    "term": "income approach",
+    "gloss": "Valuing property based on the income it can generate."
+   },
+   {
+    "term": "mill levy",
+    "gloss": "The property tax rate expressed in dollars per thousand of assessed value."
+   }
+  ],
+  "50": [
+   {
+    "term": "ad valorem",
+    "gloss": "Tax assessed in proportion to a property's value."
+   },
+   {
+    "term": "General obligation bonds",
+    "gloss": "Public debt backed by the issuer's full taxing power, needing voter approval."
+   },
+   {
+    "term": "Revenue (rate-supported) bonds",
+    "gloss": "Public debt repaid from fees of the facility it funds, not general taxes."
+   },
+   {
+    "term": "Public enterprise revenue bonds",
+    "gloss": "Bonds repaid from a self-supporting public enterprise's income."
+   },
+   {
+    "term": "Tax-increment financing",
+    "gloss": "Funding improvements with the future tax growth they are expected to generate."
+   },
+   {
+    "term": "tax increment",
+    "gloss": "The added tax revenue from rising property values in a redevelopment area."
+   },
+   {
+    "term": "Development impact fees",
+    "gloss": "Charges on new development to fund the public infrastructure it requires."
+   },
+   {
+    "term": "Subdivision exactions",
+    "gloss": "Required developer contributions of land or improvements when subdividing."
+   },
+   {
+    "term": "Special district assessments",
+    "gloss": "Charges on properties in a district benefiting from a specific improvement."
+   }
+  ],
+  "51": [
+   {
+    "term": "mortgage loan",
+    "gloss": "Long-term loan secured by the real property being financed."
+   },
+   {
+    "term": "blanket loan",
+    "gloss": "A single loan covering multiple properties or parcels."
+   },
+   {
+    "term": "bridge loan",
+    "gloss": "Short-term financing covering the gap until permanent funding is arranged."
+   },
+   {
+    "term": "construction loan",
+    "gloss": "Short-term loan funding construction, drawn down as work progresses."
+   },
+   {
+    "term": "hard money loan",
+    "gloss": "Short-term, high-interest loan secured mainly by property value."
+   },
+   {
+    "term": "mezzanine loan",
+    "gloss": "Subordinate financing layered between senior debt and owner equity."
+   },
+   {
+    "term": "pro forma statement",
+    "gloss": "Projected financial statement forecasting a project's income and costs."
+   }
+  ],
+  "52": [
+   {
+    "term": "fast-track schedule",
+    "gloss": "Overlapping design and construction phases to shorten total project time."
+   },
+   {
+    "term": "design-bid-build",
+    "gloss": "Traditional sequence where design finishes before bidding and construction."
+   },
+   {
+    "term": "(1) schematic design",
+    "gloss": "First design phase establishing overall scale and relationships."
+   },
+   {
+    "term": "(2) design development",
+    "gloss": "Phase refining schematic design into defined systems and materials."
+   },
+   {
+    "term": "(3) construction document production",
+    "gloss": "Phase producing drawings and specs used to build and bid the project."
+   },
+   {
+    "term": "(4) bidding or negotiation",
+    "gloss": "Phase selecting a contractor through competitive bids or negotiation."
+   },
+   {
+    "term": "(5) construction administration",
+    "gloss": "Phase overseeing the contractor's work during construction."
+   }
+  ],
+  "53": [
+   {
+    "term": "amortization",
+    "gloss": "Gradual repayment of a loan through scheduled installments over time."
+   },
+   {
+    "term": "anchor tenant",
+    "gloss": "A major tenant that draws traffic and stabilizes a development."
+   },
+   {
+    "term": "satellite tenant",
+    "gloss": "A smaller tenant benefiting from proximity to an anchor tenant."
+   },
+   {
+    "term": "assessed value",
+    "gloss": "The value assigned to property by a taxing authority."
+   },
+   {
+    "term": "buffer zone",
+    "gloss": "Transitional area separating incompatible land uses."
+   },
+   {
+    "term": "CCRs",
+    "gloss": "Covenants, conditions, and restrictions: private rules governing property use."
+   },
+   {
+    "term": "condominium",
+    "gloss": "Ownership of an individual unit plus a share of common property."
+   },
+   {
+    "term": "cooperative",
+    "gloss": "Ownership of shares in a corporation that owns the whole building."
+   },
+   {
+    "term": "conditional use permit (CUP)",
+    "gloss": "Approval allowing a use normally not permitted, under set conditions."
+   },
+   {
+    "term": "dedication",
+    "gloss": "An owner's transfer of private land to public use, like for streets."
+   },
+   {
+    "term": "easement",
+    "gloss": "A right to use part of another's land for a defined purpose."
+   },
+   {
+    "term": "eminent domain",
+    "gloss": "Government power to take private property for public use with compensation."
+   },
+   {
+    "term": "inverse condemnation",
+    "gloss": "Owner's claim that government action effectively took property without paying."
+   },
+   {
+    "term": "equity",
+    "gloss": "The owner's value in a property beyond what is owed on it."
+   },
+   {
+    "term": "fair market value",
+    "gloss": "Price a willing buyer and seller would agree on in an open market."
+   },
+   {
+    "term": "ground lease",
+    "gloss": "Long-term lease of land where the tenant owns improvements built on it."
+   },
+   {
+    "term": "mechanic's and materialman's lien",
+    "gloss": "Claim by unpaid contractors or suppliers against the improved property."
+   },
+   {
+    "term": "party (demising) wall",
+    "gloss": "A shared wall on the boundary between two adjoining properties."
+   },
+   {
+    "term": "pro forma",
+    "gloss": "Projected financial statement estimating a project's costs and returns."
+   },
+   {
+    "term": "spot zoning",
+    "gloss": "Rezoning one small parcel inconsistently with its surroundings."
+   },
+   {
+    "term": "variance",
+    "gloss": "Permission to deviate from a zoning requirement due to hardship."
+   },
+   {
+    "term": "special use permit",
+    "gloss": "Approval for a specified use allowed only with discretionary review."
+   },
+   {
+    "term": "downzoning",
+    "gloss": "Rezoning land to a lower-intensity or less dense use."
+   },
+   {
+    "term": "zero lot line",
+    "gloss": "Placing a building directly on a property line with no setback."
+   },
+   {
+    "term": "riparian rights",
+    "gloss": "A landowner's rights to use water adjoining their property."
+   },
+   {
+    "term": "occupancy permit / certificate of occupancy",
+    "gloss": "Official approval that a building is complete and safe to occupy."
+   },
+   {
+    "term": "land sale leaseback",
+    "gloss": "Selling land then leasing it back to free capital while keeping use."
+   }
+  ],
+  "55": [
+   {
+    "term": "one-way systems",
+    "gloss": "Framing where loads span in a single direction to supports."
+   },
+   {
+    "term": "Joists",
+    "gloss": "Closely spaced parallel beams supporting floor or roof decking."
+   },
+   {
+    "term": "bridging",
+    "gloss": "Bracing between joists to distribute load and prevent twisting."
+   },
+   {
+    "term": "Plank-and-beam framing",
+    "gloss": "System using fewer large beams and thick planks at wider spacing."
+   },
+   {
+    "term": "Glued-laminated construction (glulam)",
+    "gloss": "Structural members made of wood layers glued for long spans."
+   },
+   {
+    "term": "box beam",
+    "gloss": "A hollow built-up beam with plywood webs and lumber flanges."
+   },
+   {
+    "term": "stressed-skin panels",
+    "gloss": "Panels where glued sheathing acts structurally with the framing."
+   }
+  ],
+  "56": [
+   {
+    "term": "ductile",
+    "gloss": "Able to deform significantly before failing, absorbing energy."
+   },
+   {
+    "term": "beam-and-girder system",
+    "gloss": "Framing where beams carry loads to larger girders on columns."
+   },
+   {
+    "term": "open-web steel joist system",
+    "gloss": "Lightweight trussed steel joists spanning between supports."
+   }
+  ],
+  "57": [
+   {
+    "term": "cast-in-place",
+    "gloss": "Concrete poured into forms at its final location on site."
+   },
+   {
+    "term": "precast",
+    "gloss": "Concrete cast off-site or in a plant, then erected in place."
+   },
+   {
+    "term": "prestressed",
+    "gloss": "Concrete pre-compressed with tensioned steel to resist tension."
+   },
+   {
+    "term": "tilt-up wall panels",
+    "gloss": "Wall panels cast flat on site then tilted upright into position."
+   },
+   {
+    "term": "lift-slab construction",
+    "gloss": "Casting slabs at grade then jacking them up the columns."
+   },
+   {
+    "term": "flat plate",
+    "gloss": "A uniform-thickness slab resting directly on columns without beams."
+   },
+   {
+    "term": "flat slab",
+    "gloss": "A slab on columns thickened at supports with drop panels or capitals."
+   },
+   {
+    "term": "drop panels",
+    "gloss": "Thickened slab areas over columns to resist punching shear."
+   },
+   {
+    "term": "column capitals",
+    "gloss": "Flared column tops widening support beneath a flat slab."
+   },
+   {
+    "term": "waffle slab",
+    "gloss": "A two-way slab with a grid of ribs forming a waffle pattern."
+   },
+   {
+    "term": "camber",
+    "gloss": "Slight upward curve built into a member to offset future deflection."
+   },
+   {
+    "term": "Post-tensioned concrete",
+    "gloss": "Concrete tensioned by steel tendons stressed after it cures."
+   },
+   {
+    "term": "tendons",
+    "gloss": "High-strength steel cables tensioned to compress prestressed concrete."
+   }
+  ],
+  "58": [
+   {
+    "term": "bearing walls",
+    "gloss": "Walls that carry structural loads from above to the foundation."
+   },
+   {
+    "term": "single wythe",
+    "gloss": "A masonry wall one masonry-unit thick."
+   },
+   {
+    "term": "double wythe",
+    "gloss": "A masonry wall two masonry-units thick."
+   },
+   {
+    "term": "cavity",
+    "gloss": "An air gap between masonry wythes for drainage and insulation."
+   },
+   {
+    "term": "slenderness ratio",
+    "gloss": "Ratio of a wall's height to thickness, limiting buckling."
+   },
+   {
+    "term": "flexural strength",
+    "gloss": "A member's capacity to resist bending forces."
+   },
+   {
+    "term": "fire-resistance rating",
+    "gloss": "Hours an assembly withstands fire in a standard test."
+   }
+  ],
+  "59": [
+   {
+    "term": "Composite construction",
+    "gloss": "Combining materials, like steel and concrete, to act as one structural unit."
+   },
+   {
+    "term": "headed stud anchors",
+    "gloss": "Steel studs welded to beams to bond them with concrete slabs."
+   },
+   {
+    "term": "creep",
+    "gloss": "Slow permanent deformation of a material under sustained load."
+   },
+   {
+    "term": "pre-engineered rigid steel frame",
+    "gloss": "Factory-designed steel frame system for economical low-rise buildings."
+   }
+  ],
+  "60": [
+   {
+    "term": "Trusses",
+    "gloss": "Triangulated frameworks spanning distances efficiently with light members."
+   },
+   {
+    "term": "Arches",
+    "gloss": "Curved structures carrying loads mainly in compression."
+   },
+   {
+    "term": "funicular shape",
+    "gloss": "The form an arch takes to carry its load purely in compression."
+   },
+   {
+    "term": "horizontal reactions (thrust)",
+    "gloss": "Outward sideways forces an arch exerts on its supports."
+   },
+   {
+    "term": "thrust is inversely proportional to rise",
+    "gloss": "A flatter arch pushes outward harder; a taller arch pushes less."
+   },
+   {
+    "term": "three-hinged arch",
+    "gloss": "An arch with three pins, making it statically determinate."
+   },
+   {
+    "term": "statically determinate",
+    "gloss": "A structure solvable by equilibrium equations alone."
+   },
+   {
+    "term": "Rigid frames",
+    "gloss": "Frames with rigid joints transferring moments between beams and columns."
+   },
+   {
+    "term": "space frame",
+    "gloss": "A three-dimensional triangulated framework spanning large areas."
+   },
+   {
+    "term": "folded plate",
+    "gloss": "A structure gaining stiffness from folded planar surfaces."
+   },
+   {
+    "term": "thin-shell structure",
+    "gloss": "A thin curved surface carrying loads through its shape."
+   },
+   {
+    "term": "Suspension structures",
+    "gloss": "Structures hanging loads from cables in tension."
+   },
+   {
+    "term": "catenary",
+    "gloss": "The natural curve a hanging cable forms under its own weight."
+   },
+   {
+    "term": "Inflatable structures",
+    "gloss": "Enclosures supported by internal air pressure."
+   }
+  ],
+  "61": [
+   {
+    "term": "dead load",
+    "gloss": "Permanent weight of the building's own structure and components."
+   },
+   {
+    "term": "live loads",
+    "gloss": "Variable loads from occupants, furniture, and movable contents."
+   },
+   {
+    "term": "combustibility",
+    "gloss": "A material's tendency to burn, affecting its fire rating."
+   }
+  ]
+ }
 }

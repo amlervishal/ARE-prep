@@ -351,5 +351,677 @@
    "answer": 1,
    "explanation": "AIA Document G802, Amendment to the Professional Services Agreement, adds POE services to the original agreement, so the statute of limitations begins on the date of substantial completion rather than the later POE date. G704 is the certificate of substantial completion, B211 is commissioning services, and G706 is the contractor's affidavit of payment of debts."
   }
- ]
+ ],
+ "notes": {
+  "0": [
+   {
+    "term": "Preconstruction Activities",
+    "gloss": "Pre-bid work like cost control, bidding, and selecting the contractor before construction begins."
+   },
+   {
+    "term": "Construction Administration",
+    "gloss": "The architect's services during construction: observing work, reviewing submittals, certifying payments, and handling changes."
+   },
+   {
+    "term": "Project Closeout",
+    "gloss": "Final phase covering substantial completion, punch lists, final payment, and project follow-up."
+   },
+   {
+    "term": "project delivery method",
+    "gloss": "How owner, designer, and builder are contractually organized to deliver a project (e.g., design-bid-build, design-build)."
+   },
+   {
+    "term": "AIA documents",
+    "gloss": "Standardized contracts and forms published by the American Institute of Architects for owner, architect, and contractor relationships."
+   }
+  ],
+  "1": [
+   {
+    "term": "Design-bid-build",
+    "gloss": "Traditional method where design is fully completed, then bid out, then built under separate owner-architect and owner-contractor contracts."
+   },
+   {
+    "term": "Construction manager as adviser",
+    "gloss": "A construction manager hired as a consultant to advise the owner without taking on construction risk."
+   },
+   {
+    "term": "Construction manager as constructor",
+    "gloss": "A construction manager who also builds the project, often under a guaranteed maximum price."
+   },
+   {
+    "term": "Design-build",
+    "gloss": "A single entity contracts with the owner to provide both design and construction."
+   },
+   {
+    "term": "Integrated project delivery",
+    "gloss": "A collaborative method binding owner, architect, and contractor in one multi-party agreement sharing risk and reward."
+   }
+  ],
+  "2": [
+   {
+    "term": "AIA B101",
+    "gloss": "The standard AIA owner-architect agreement defining the architect's scope and services."
+   }
+  ],
+  "3": [
+   {
+    "term": "Competitive bidding",
+    "gloss": "Selecting a contractor by inviting multiple bids, typically awarding to the lowest responsible bidder."
+   },
+   {
+    "term": "Negotiation",
+    "gloss": "Selecting a contractor by negotiating price and terms directly rather than soliciting competing bids."
+   }
+  ],
+  "4": [
+   {
+    "term": "prequalified",
+    "gloss": "Bidders screened and approved in advance for qualifications, experience, and financial capacity before being allowed to bid."
+   }
+  ],
+  "5": [
+   {
+    "term": "advertisement for bids",
+    "gloss": "A public notice (used on public projects) announcing a project and inviting contractors to submit bids."
+   },
+   {
+    "term": "invitation to bid",
+    "gloss": "A direct invitation sent to selected contractors to submit bids on a private project."
+   }
+  ],
+  "6": [
+   {
+    "term": "deposit",
+    "gloss": "A refundable sum bidders pay to obtain a set of bid documents, returned when documents are returned."
+   },
+   {
+    "term": "substitutions",
+    "gloss": "Proposed alternative products or materials a bidder offers in place of those specified."
+   }
+  ],
+  "7": [
+   {
+    "term": "addendum",
+    "gloss": "A written change or clarification to the bidding documents issued to all bidders before bids are due."
+   },
+   {
+    "term": "pre-bid conference",
+    "gloss": "A meeting before bids are due where bidders ask questions and review the project and documents."
+   }
+  ],
+  "8": [
+   {
+    "term": "AIA A701, Instructions to Bidders",
+    "gloss": "The AIA document setting the rules and procedures bidders must follow when preparing and submitting bids."
+   },
+   {
+    "term": "bid log",
+    "gloss": "A record listing each bid received, used to track and compare submissions at the bid opening."
+   }
+  ],
+  "9": [
+   {
+    "term": "not part of the contract documents",
+    "gloss": "Bidding documents (ads, instructions, bid forms) guide bidding but do not become part of the signed construction contract."
+   }
+  ],
+  "10": [
+   {
+    "term": "Bidder's representations:",
+    "gloss": "By bidding, the contractor affirms it read the documents, visited the site, and bid on the work shown."
+   },
+   {
+    "term": "AIA A305, Contractor's Qualification Statement",
+    "gloss": "A form contractors complete detailing experience, finances, and references to demonstrate qualifications."
+   },
+   {
+    "term": "Performance and payment bonds:",
+    "gloss": "Surety bonds guaranteeing the contractor completes the work and pays subcontractors and suppliers."
+   }
+  ],
+  "11": [
+   {
+    "term": "bid form",
+    "gloss": "The standardized form a bidder fills out to submit its price and required information."
+   },
+   {
+    "term": "Bid security",
+    "gloss": "A guarantee (bond or check) ensuring a bidder will sign the contract if awarded; forfeited if it backs out."
+   },
+   {
+    "term": "bid bond",
+    "gloss": "A surety bond serving as bid security, guaranteeing the bidder will enter the contract if selected."
+   },
+   {
+    "term": "performance bond",
+    "gloss": "A surety bond guaranteeing the contractor will complete the project per the contract."
+   },
+   {
+    "term": "labor and material payment bond",
+    "gloss": "A surety bond guaranteeing subcontractors and suppliers will be paid by the contractor."
+   }
+  ],
+  "12": [
+   {
+    "term": "CM-as-adviser",
+    "gloss": "Delivery method where a construction manager advises the owner as a consultant, not building the project."
+   },
+   {
+    "term": "AIA B132",
+    "gloss": "The owner-architect agreement for construction-manager-as-adviser projects."
+   },
+   {
+    "term": "AIA A132",
+    "gloss": "The owner-contractor agreement for construction-manager-as-adviser projects."
+   },
+   {
+    "term": "AIA A232, General Conditions, CMa Edition",
+    "gloss": "The general conditions of the contract tailored for construction-manager-as-adviser delivery."
+   },
+   {
+    "term": "outline specifications",
+    "gloss": "Abbreviated, preliminary specs describing major systems and materials before full specifications are written."
+   },
+   {
+    "term": "no guaranteed maximum price",
+    "gloss": "Under CMa, the construction manager only advises and does not commit to a capped project cost."
+   }
+  ],
+  "13": [
+   {
+    "term": "AIA B133",
+    "gloss": "The owner-architect agreement used for construction-manager-as-constructor projects."
+   },
+   {
+    "term": "AIA A201",
+    "gloss": "The general conditions of the contract for construction, defining roles, rights, and duties of all parties."
+   },
+   {
+    "term": "cost of the work plus a fee",
+    "gloss": "Payment method reimbursing the contractor's actual costs plus an agreed fee for overhead and profit."
+   },
+   {
+    "term": "guaranteed maximum price (GMP)",
+    "gloss": "A contract cap the contractor commits to; costs above it are the contractor's responsibility."
+   },
+   {
+    "term": "AIA A133",
+    "gloss": "The owner-contractor agreement for CMc projects using cost-plus-fee with a guaranteed maximum price."
+   }
+  ],
+  "14": [
+   {
+    "term": "exhibit",
+    "gloss": "An attachment to the design-build agreement defining the owner's program and project requirements."
+   }
+  ],
+  "15": [
+   {
+    "term": "transitional forms",
+    "gloss": "IPD documents that ease teams into integrated delivery using more familiar contract structures."
+   },
+   {
+    "term": "multi-party agreements",
+    "gloss": "A single contract signed jointly by owner, architect, and contractor rather than separate two-party contracts."
+   },
+   {
+    "term": "single purpose entity",
+    "gloss": "A separate legal entity formed by the project participants specifically to deliver one IPD project."
+   },
+   {
+    "term": "AIA B195",
+    "gloss": "The owner-architect agreement used for integrated project delivery."
+   },
+   {
+    "term": "AIA A295, General Conditions for IPD",
+    "gloss": "The general conditions governing integrated project delivery contracts."
+   },
+   {
+    "term": "agency review",
+    "gloss": "Review of construction documents by code or permitting authorities having jurisdiction."
+   },
+   {
+    "term": "buyout",
+    "gloss": "Procuring and committing subcontractors and suppliers to contracts at agreed prices."
+   }
+  ],
+  "16": [
+   {
+    "term": "AIA A305, Contractor's Qualification Statement",
+    "gloss": "A form detailing a contractor's experience, finances, and references used to evaluate qualifications."
+   }
+  ],
+  "17": [
+   {
+    "term": "estimate",
+    "gloss": "The architect's projection of probable construction cost, which is a forecast, not a guarantee."
+   }
+  ],
+  "19": [
+   {
+    "term": "alternate",
+    "gloss": "A separately priced option letting the owner add or subtract scope based on bid results."
+   },
+   {
+    "term": "add alternate",
+    "gloss": "An alternate that adds scope and cost if the owner accepts it."
+   },
+   {
+    "term": "deduct alternate",
+    "gloss": "An alternate that removes scope and reduces cost if the owner accepts it."
+   },
+   {
+    "term": "Unit prices",
+    "gloss": "Per-unit costs (e.g., per cubic yard) used to price quantities not precisely known at bid time."
+   },
+   {
+    "term": "allowance",
+    "gloss": "A sum included in the contract for items not yet fully selected, reconciled later by change order."
+   },
+   {
+    "term": "change order",
+    "gloss": "A written agreement among owner, architect, and contractor adjusting scope, cost, or time."
+   }
+  ],
+  "20": [
+   {
+    "term": "Value engineering (VE)",
+    "gloss": "A systematic review of design to reduce cost or improve value while maintaining required function."
+   },
+   {
+    "term": "AIA B204",
+    "gloss": "An AIA scope document defining value-analysis (value engineering) services as an additional service."
+   }
+  ],
+  "21": [
+   {
+    "term": "AIA B101",
+    "gloss": "The standard owner-architect agreement defining the architect's construction-phase services."
+   },
+   {
+    "term": "AIA A201",
+    "gloss": "The general conditions of the contract for construction governing the parties' roles during the work."
+   },
+   {
+    "term": "CM as adviser (B132 / A232):",
+    "gloss": "Delivery where the CM advises the owner; uses B132 owner-architect and A232 general conditions."
+   },
+   {
+    "term": "initial decision maker",
+    "gloss": "The person (usually the architect) who first rules on claims and disputes before mediation."
+   },
+   {
+    "term": "CM as constructor (B133 with A201):",
+    "gloss": "Delivery where the CM builds the project; uses B133 owner-architect with the A201 general conditions."
+   },
+   {
+    "term": "AIA A133",
+    "gloss": "The owner-contractor agreement for CMc using cost-plus-fee with a guaranteed maximum price."
+   },
+   {
+    "term": "Design-build (B143):",
+    "gloss": "The agreement between architect and design-builder defining the architect's services in design-build delivery."
+   }
+  ],
+  "22": [
+   {
+    "term": "preconstruction conference",
+    "gloss": "A kickoff meeting before construction starts to set procedures, communication, and expectations."
+   },
+   {
+    "term": "Project meetings",
+    "gloss": "Regular progress meetings during construction to coordinate work, schedule, and outstanding issues."
+   }
+  ],
+  "23": [
+   {
+    "term": "field report",
+    "gloss": "The architect's written record of observations made during a site visit."
+   },
+   {
+    "term": "AIA G711, Architect's Field Report",
+    "gloss": "The AIA form used to document the architect's site-visit observations."
+   }
+  ],
+  "25": [
+   {
+    "term": "contractor is solely responsible for job-site safety",
+    "gloss": "Site safety and construction means and methods are the contractor's responsibility, not the architect's."
+   }
+  ],
+  "26": [
+   {
+    "term": "IBC",
+    "gloss": "The International Building Code, the model code that establishes special-inspection requirements."
+   },
+   {
+    "term": "special inspections",
+    "gloss": "Code-required inspections of specific work (e.g., welding, concrete) by qualified inspectors during construction."
+   },
+   {
+    "term": "Statement of Special Inspections",
+    "gloss": "A document listing the special inspections and tests required for the project."
+   },
+   {
+    "term": "independent special inspection firm — not the contractor",
+    "gloss": "Special inspections are performed by an independent firm hired separately, never by the contractor."
+   }
+  ],
+  "27": [
+   {
+    "term": "AIA B101 SP",
+    "gloss": "The sustainable-projects edition of the owner-architect agreement, adding green-project responsibilities."
+   },
+   {
+    "term": "AIA A201 SP",
+    "gloss": "The sustainable-projects edition of the general conditions for green building projects."
+   },
+   {
+    "term": "sustainability plan",
+    "gloss": "A document defining the project's sustainability goals, measures, and the parties responsible for them."
+   }
+  ],
+  "28": [
+   {
+    "term": "directed acceleration",
+    "gloss": "The owner formally orders the contractor to speed up the work, typically with added compensation."
+   },
+   {
+    "term": "voluntary acceleration",
+    "gloss": "The contractor speeds up the work on its own initiative, generally at its own expense."
+   },
+   {
+    "term": "constructive acceleration",
+    "gloss": "The owner refuses a justified time extension, effectively forcing the contractor to accelerate to meet the original date."
+   }
+  ],
+  "29": [
+   {
+    "term": "minor changes in the work",
+    "gloss": "Small changes not affecting cost or time, which the architect may order without owner approval."
+   },
+   {
+    "term": "construction change directives",
+    "gloss": "An owner-and-architect order to change the work before price or time is agreed, used when there's no agreement."
+   },
+   {
+    "term": "change orders",
+    "gloss": "Written modifications to the contract signed by owner, architect, and contractor adjusting scope, cost, or time."
+   }
+  ],
+  "30": [
+   {
+    "term": "minor change",
+    "gloss": "A change consistent with the contract that does not affect contract sum or time."
+   },
+   {
+    "term": "AIA G710, Architect's Supplemental Instructions (ASI)",
+    "gloss": "The form the architect uses to order minor changes that involve no cost or time impact."
+   }
+  ],
+  "31": [
+   {
+    "term": "construction change directive (CCD)",
+    "gloss": "An order signed by owner and architect changing the work when cost or time isn't yet agreed."
+   },
+   {
+    "term": "AIA G714",
+    "gloss": "The AIA form used to issue a construction change directive."
+   },
+   {
+    "term": "unilaterally",
+    "gloss": "Issued by owner and architect without the contractor's agreement, unlike a change order."
+   },
+   {
+    "term": "interim determination",
+    "gloss": "The architect's provisional ruling on the cost or time adjustment for a CCD pending final agreement."
+   }
+  ],
+  "32": [
+   {
+    "term": "change order",
+    "gloss": "A written change to the contract signed by owner, architect, and contractor adjusting scope, cost, or time."
+   }
+  ],
+  "33": [
+   {
+    "term": "AIA G716, Request for Information (RFI)",
+    "gloss": "The form a contractor uses to ask the architect to clarify the contract documents."
+   },
+   {
+    "term": "G710 (ASI)",
+    "gloss": "The Architect's Supplemental Instructions form for ordering minor changes with no cost or time impact."
+   },
+   {
+    "term": "G714 (CCD)",
+    "gloss": "The construction change directive form used by owner and architect to direct changes before agreement."
+   }
+  ],
+  "34": [
+   {
+    "term": "submittals",
+    "gloss": "Items the contractor submits (shop drawings, samples, product data) for the architect to review for conformance with design intent."
+   },
+   {
+    "term": "shop drawings",
+    "gloss": "Detailed drawings prepared by the contractor or fabricator showing how items will be made and installed."
+   },
+   {
+    "term": "samples",
+    "gloss": "Physical examples of materials or finishes submitted to confirm appearance and quality."
+   },
+   {
+    "term": "product data",
+    "gloss": "Manufacturer literature and specifications submitted to show a product meets requirements."
+   },
+   {
+    "term": "cut sheets",
+    "gloss": "Manufacturer data sheets describing a specific product's characteristics and performance."
+   },
+   {
+    "term": "submittal schedule",
+    "gloss": "The contractor's timetable for when submittals will be provided for review."
+   },
+   {
+    "term": "action submittals",
+    "gloss": "Submittals requiring the architect's review and approval before work proceeds."
+   },
+   {
+    "term": "informational submittals",
+    "gloss": "Submittals provided for record only, not requiring architect approval."
+   },
+   {
+    "term": "submittal log",
+    "gloss": "A tracking record of submittals received, reviewed, and returned with their status."
+   }
+  ],
+  "36": [
+   {
+    "term": "schedule of values",
+    "gloss": "A breakdown allocating the contract sum among work items, used to evaluate payment applications."
+   },
+   {
+    "term": "earned value management",
+    "gloss": "A method comparing planned and completed work value to gauge progress and cost performance."
+   },
+   {
+    "term": "retainage",
+    "gloss": "A portion of each payment withheld until completion to ensure the contractor finishes the work."
+   }
+  ],
+  "37": [
+   {
+    "term": "final certificate for payment",
+    "gloss": "The architect's certification that the work is complete and the contractor is due final payment."
+   },
+   {
+    "term": "affidavit",
+    "gloss": "A sworn statement from the contractor confirming debts and liens are settled."
+   },
+   {
+    "term": "consent of surety",
+    "gloss": "The surety's written agreement allowing final payment without releasing its bond obligations."
+   },
+   {
+    "term": "AIA G707",
+    "gloss": "The Consent of Surety to Final Payment form."
+   }
+  ],
+  "38": [
+   {
+    "term": "AIA G711",
+    "gloss": "The Architect's Field Report form, used to document observed nonconforming work."
+   }
+  ],
+  "40": [
+   {
+    "term": "certificate of substantial completion",
+    "gloss": "The document certifying the work is sufficiently complete for the owner to occupy or use it."
+   },
+   {
+    "term": "as-built drawings",
+    "gloss": "Drawings updated to show the project as actually constructed, including field changes."
+   }
+  ],
+  "41": [
+   {
+    "term": "claim",
+    "gloss": "A demand or assertion by a party seeking adjustment of contract sum, time, or other relief."
+   },
+   {
+    "term": "initial decision maker (IDM)",
+    "gloss": "The party (usually the architect) who renders the first ruling on a claim before mediation."
+   },
+   {
+    "term": "mediation and binding dispute resolution",
+    "gloss": "Required dispute steps: nonbinding mediation first, then arbitration or litigation if unresolved."
+   },
+   {
+    "term": "condition precedent",
+    "gloss": "A required step (like mediation) that must occur before another action (like arbitration) can proceed."
+   },
+   {
+    "term": "claims for concealed or unknown conditions",
+    "gloss": "Claims arising from hidden or unexpected site conditions differing from those indicated."
+   }
+  ],
+  "42": [
+   {
+    "term": "Mediation is not legally binding; arbitration is.",
+    "gloss": "Mediation produces a voluntary settlement, while arbitration yields a binding, enforceable decision."
+   },
+   {
+    "term": "Arbitration",
+    "gloss": "A binding dispute-resolution process where a neutral arbitrator decides the outcome instead of a court."
+   }
+  ],
+  "44": [
+   {
+    "term": "date of substantial completion",
+    "gloss": "The date the work is complete enough for the owner to occupy or use it, starting warranties and other periods."
+   },
+   {
+    "term": "statute of limitations",
+    "gloss": "The legal time limit within which claims related to the project must be filed."
+   },
+   {
+    "term": "liquidated damages",
+    "gloss": "A predetermined daily amount the contractor owes for completing the project late."
+   },
+   {
+    "term": "punch list",
+    "gloss": "A list of incomplete or deficient items the contractor must correct before final completion."
+   },
+   {
+    "term": "certificate of substantial completion",
+    "gloss": "The document certifying the work is sufficiently complete for the owner to use the project."
+   },
+   {
+    "term": "AIA G704",
+    "gloss": "The Certificate of Substantial Completion form."
+   },
+   {
+    "term": "final inspection",
+    "gloss": "The architect's inspection confirming the work is complete and ready for final payment."
+   },
+   {
+    "term": "attic stock",
+    "gloss": "Extra materials (e.g., tiles, paint) left with the owner for future repairs and maintenance."
+   },
+   {
+    "term": "final certificate for payment",
+    "gloss": "The architect's certification that work is complete and final payment is due."
+   },
+   {
+    "term": "certificate of occupancy",
+    "gloss": "The authority's approval that a building meets code and is safe to occupy."
+   }
+  ],
+  "45": [
+   {
+    "term": "Building commissioning",
+    "gloss": "A quality process verifying that building systems are installed and perform as the owner intended."
+   },
+   {
+    "term": "testing, adjusting, and balancing (TAB)",
+    "gloss": "Tuning HVAC and other systems so airflow and water flow match design requirements."
+   }
+  ],
+  "46": [
+   {
+    "term": "owner's project requirements (OPR)",
+    "gloss": "A document stating the owner's goals and performance expectations that guide commissioning."
+   },
+   {
+    "term": "basis of design (BOD)",
+    "gloss": "The design team's documentation of the concepts and assumptions used to meet the owner's requirements."
+   },
+   {
+    "term": "commissioning plan",
+    "gloss": "The document outlining the commissioning scope, schedule, responsibilities, and procedures."
+   },
+   {
+    "term": "performance and functional testing",
+    "gloss": "Testing systems under operating conditions to confirm they perform as designed."
+   },
+   {
+    "term": "commissioning report",
+    "gloss": "The final document summarizing commissioning results, findings, and outstanding issues."
+   }
+  ],
+  "47": [
+   {
+    "term": "commissioning provider (CxP)",
+    "gloss": "The independent agent who leads the commissioning process to verify system performance."
+   },
+   {
+    "term": "independent, third-party agent",
+    "gloss": "The commissioning provider is an impartial party, separate from the design and construction teams."
+   }
+  ],
+  "48": [
+   {
+    "term": "AIA B101",
+    "gloss": "The owner-architect agreement, which defines follow-up services and warranty-period review duties."
+   },
+   {
+    "term": "within one year of substantial completion",
+    "gloss": "The architect's one-time warranty-period site review occurs within a year after substantial completion."
+   }
+  ],
+  "49": [
+   {
+    "term": "post-occupancy evaluation (POE)",
+    "gloss": "A structured assessment of how well a building performs and serves users after occupancy."
+   },
+   {
+    "term": "AIA G802, Amendment to the Professional Services Agreement",
+    "gloss": "The form used to add services, such as a POE, to the architect's contract."
+   },
+   {
+    "term": "evidence-based design",
+    "gloss": "Designing based on credible research and measured outcomes from existing buildings."
+   }
+  ]
+ }
 }

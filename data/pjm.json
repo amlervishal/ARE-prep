@@ -367,5 +367,553 @@
    "answer": 1,
    "explanation": "The bottom-up approach (building up from individual tasks and billing rates) is more accurate than the top-down method, but usually both are used and the results compared; agreement gives confidence the estimate is sound."
   }
- ]
+ ],
+ "notes": {
+  "0": [
+   {
+    "term": "partnering",
+    "gloss": "Alternative to a single PM where architect, owner, contractor, and vendors all share decision-making."
+   }
+  ],
+  "1": [
+   {
+    "term": "project management software",
+    "gloss": "Tools that project and track time, fees, consultant costs, scheduling, invoices, and project documentation."
+   }
+  ],
+  "2": [
+   {
+    "term": "overall team",
+    "gloss": "Everyone producing the job—architect, consultants, owner, and possibly CM, contractor, and subs."
+   },
+   {
+    "term": "in-house team",
+    "gloss": "The staff assembled within the architect's own office to do the design work."
+   }
+  ],
+  "3": [
+   {
+    "term": "bar chart, or Gantt chart",
+    "gloss": "Simple schedule listing tasks vertically with horizontal bars spanning each task's start-to-end dates."
+   },
+   {
+    "term": "dependency",
+    "gloss": "A relationship where one task must finish before another can begin."
+   },
+   {
+    "term": "critical path method (CPM)",
+    "gloss": "Network schedule showing tasks, durations, sequence, and earliest/latest start and finish times."
+   },
+   {
+    "term": "dummies",
+    "gloss": "Dashed CPM arrows with no duration that give each activity a unique start and end number."
+   },
+   {
+    "term": "critical path",
+    "gloss": "The chain of tasks that must each finish on time or the whole project is delayed."
+   },
+   {
+    "term": "noncritical task",
+    "gloss": "A task that can start later or run longer without delaying final completion."
+   },
+   {
+    "term": "float",
+    "gloss": "Maximum time a noncritical task can slip or stretch before it delays the project."
+   }
+  ],
+  "4": [
+   {
+    "term": "work plan",
+    "gloss": "Detailed schedule breaking the project into tasks and assigning staff and resources to each."
+   },
+   {
+    "term": "fee projection",
+    "gloss": "The work plan viewed as a budget showing how the fee is spent over time."
+   },
+   {
+    "term": "scope of services",
+    "gloss": "Exactly what the architect is legally required to provide, taken from the owner-architect agreement."
+   },
+   {
+    "term": "milestones",
+    "gloss": "Progress markers such as a key meeting, phase completion, deliverable approval, or agency approval."
+   }
+  ],
+  "5": [
+   {
+    "term": "top-down approach",
+    "gloss": "Estimating the total fee first, then allocating portions down to phases and tasks."
+   },
+   {
+    "term": "bottom-up approach",
+    "gloss": "Estimating hours and cost task by task, then summing to a total fee."
+   }
+  ],
+  "6": [
+   {
+    "term": "direct labor",
+    "gloss": "The portion of the fee paying staff who work directly on the project."
+   }
+  ],
+  "8": [
+   {
+    "term": "full-wall schedule",
+    "gloss": "Low-tech wall of movable start/finish cards letting the whole team build the schedule together."
+   }
+  ],
+  "9": [
+   {
+    "term": "project monitoring chart",
+    "gloss": "Tool comparing actual hours or fees spent against the budgeted figures to flag overruns."
+   }
+  ],
+  "10": [
+   {
+    "term": "project perfection syndrome",
+    "gloss": "Tendency to keep refining a design past required quality, eroding profit for little real gain."
+   }
+  ],
+  "14": [
+   {
+    "term": "American Institute of Architects (AIA)",
+    "gloss": "Professional body whose standardized, consensus-based contract documents are the industry norm and ARE basis."
+   }
+  ],
+  "15": [
+   {
+    "term": "basic services",
+    "gloss": "The five traditional design-bid-build phases the architect provides under B101."
+   },
+   {
+    "term": "additional services",
+    "gloss": "Work beyond basic services—programming, BIM, LEED certification, etc.—for extra compensation."
+   }
+  ],
+  "16": [
+   {
+    "term": "AIA Document G612, Owner's Instructions to the Architect",
+    "gloss": "Form the architect uses to gather the owner's initial project information and assumptions."
+   }
+  ],
+  "17": [
+   {
+    "term": "standard of care",
+    "gloss": "Duty to perform with the skill and care ordinarily provided by architects in similar circumstances."
+   }
+  ],
+  "18": [
+   {
+    "term": "cost of the work",
+    "gloss": "Construction cost of labor, materials, and overhead/profit—excluding fees, land, and financing."
+   },
+   {
+    "term": "five options",
+    "gloss": "Owner's choices when the low bid exceeds budget: increase, rebid, terminate, revise scope, or other."
+   }
+  ],
+  "20": [
+   {
+    "term": "Instruments of service",
+    "gloss": "Drawings, specs, and other documents owned by the architect, who licenses the owner to use them."
+   },
+   {
+    "term": "waive consequential damages",
+    "gloss": "Both parties give up indirect-loss claims, limiting recovery to damages directly from a breach."
+   },
+   {
+    "term": "waiver of rights",
+    "gloss": "Waiver of subrogation barring suits over losses that project property insurance already covers."
+   },
+   {
+    "term": "right to photograph",
+    "gloss": "Architect's right to photograph the finished project and use images for promotion, absent confidentiality."
+   },
+   {
+    "term": "termination",
+    "gloss": "Ending the agreement; either party may do so for cause, or the owner for convenience."
+   }
+  ],
+  "21": [
+   {
+    "term": "mediation must be tried first",
+    "gloss": "Disputes go first to a neutral mediator before any binding arbitration or litigation."
+   },
+   {
+    "term": "Arbitration",
+    "gloss": "Binding process where construction-experienced arbiters hear both sides and render a decision under AAA rules."
+   },
+   {
+    "term": "initial decision maker (IDM)",
+    "gloss": "Person named to make initial decisions on claims; usually the architect."
+   }
+  ],
+  "22": [
+   {
+    "term": "Stipulated sum (fixed fee).",
+    "gloss": "Architect paid a fixed amount for a defined set of services."
+   },
+   {
+    "term": "Cost plus fee.",
+    "gloss": "Architect paid actual expenses plus a reasonable fee for profit."
+   },
+   {
+    "term": "multiple of direct personnel expense",
+    "gloss": "Salary times a personnel factor, then a multiplier for overhead and profit."
+   },
+   {
+    "term": "multiple of direct salary expense",
+    "gloss": "Net multiplier method applying a larger multiplier to salary to also cover benefits."
+   },
+   {
+    "term": "Percentage of construction cost.",
+    "gloss": "Fee set as a fixed percentage of the project's construction cost."
+   },
+   {
+    "term": "Unit cost.",
+    "gloss": "Fee based on a defined unit like square footage or per house; good for repetitive work."
+   }
+  ],
+  "23": [
+   {
+    "term": "AIA Document B101 SP",
+    "gloss": "Owner-architect agreement tailored for a sustainably designed and constructed project."
+   },
+   {
+    "term": "sustainable objective",
+    "gloss": "Owner's sustainability goal, such as LEED certification or improved energy efficiency."
+   },
+   {
+    "term": "sustainability workshop",
+    "gloss": "Early team meeting to confirm the objective and discuss sustainable measures and budget effects."
+   },
+   {
+    "term": "sustainable measures",
+    "gloss": "Specific design, construction, or operation requirements needed to achieve the sustainable objective."
+   },
+   {
+    "term": "sustainability plan",
+    "gloss": "Contract document listing the objective, measures, responsibilities, reviews, testing, and required documentation."
+   },
+   {
+    "term": "Sustainability certification",
+    "gloss": "Rating issued by a certifying authority such as the body that issues LEED."
+   }
+  ],
+  "24": [
+   {
+    "term": "contract documents",
+    "gloss": "Agreement, conditions, drawings, specs, addenda, and modifications—but not the contractor's bid form."
+   },
+   {
+    "term": "date of commencement and substantial completion",
+    "gloss": "Start of work and the milestone from which contract time is measured."
+   },
+   {
+    "term": "Substantial completion",
+    "gloss": "Stage when work is complete enough for the owner to occupy or use it as intended."
+   },
+   {
+    "term": "liquidated damages",
+    "gloss": "Preset daily amount the contractor pays the owner for late completion, reflecting real expected losses."
+   },
+   {
+    "term": "bonus provision",
+    "gloss": "Clause rewarding the contractor for early completion based on the owner's realistic savings."
+   },
+   {
+    "term": "penalty",
+    "gloss": "Late-completion charge on top of liquidated damages; unenforceable unless paired with a bonus."
+   }
+  ],
+  "25": [
+   {
+    "term": "progress payments",
+    "gloss": "Periodic owner payments based on the contractor's applications for completed work."
+   },
+   {
+    "term": "final payment",
+    "gloss": "Payment of the remaining unpaid balance after the work is complete."
+   },
+   {
+    "term": "schedule of values",
+    "gloss": "Contractor's breakdown allocating the total contract sum among portions of the work."
+   },
+   {
+    "term": "retainage",
+    "gloss": "Percentage of each payment, usually 10%, withheld until final completion."
+   }
+  ],
+  "27": [
+   {
+    "term": "stipulated sum",
+    "gloss": "Fixed price for the work shown in the documents; always used in competitive bidding."
+   },
+   {
+    "term": "guaranteed maximum price (GMP)",
+    "gloss": "Capped price: owner keeps savings below it, contractor absorbs costs above it."
+   },
+   {
+    "term": "Cost-plus-fee",
+    "gloss": "Contractor paid actual costs plus a fixed fee; flexible but final cost is uncertain."
+   },
+   {
+    "term": "unit prices",
+    "gloss": "Price per measure of material, used to check costs and value change orders."
+   }
+  ],
+  "29": [
+   {
+    "term": "contract documents",
+    "gloss": "Agreement, conditions, drawings, specs, addenda, and modifications—but not the bidding documents."
+   },
+   {
+    "term": "work",
+    "gloss": "The contractor's obligation to provide the improvements—the whole project or only a part."
+   },
+   {
+    "term": "project",
+    "gloss": "The total undertaking, which may also include the owner's or other contractors' work."
+   },
+   {
+    "term": "instruments of service",
+    "gloss": "Drawings and specs owned by the architect and consultants who created them."
+   },
+   {
+    "term": "mechanic's lien",
+    "gloss": "Claim against property to secure payment owed for labor or materials supplied."
+   }
+  ],
+  "30": [
+   {
+    "term": "substitutions",
+    "gloss": "Material swaps allowed only with owner consent, after architect review, and by change order."
+   },
+   {
+    "term": "warranty",
+    "gloss": "Contractor's promise that materials and workmanship are good quality, defect-free, and conforming."
+   },
+   {
+    "term": "concealed or unknown conditions",
+    "gloss": "Hidden site conditions materially different than indicated; reported within 21 days for an equitable adjustment."
+   },
+   {
+    "term": "construction schedule",
+    "gloss": "Timeline the contractor must prepare and maintain for performing the work."
+   },
+   {
+    "term": "record documents",
+    "gloss": "Marked-up drawings kept on site showing as-built conditions."
+   },
+   {
+    "term": "submittals",
+    "gloss": "Shop drawings, product data, and samples showing how the contractor will realize the design intent."
+   },
+   {
+    "term": "design delegation",
+    "gloss": "Owner-allocated design tasks the contractor performs, often via a retained engineer (e.g., shoring)."
+   },
+   {
+    "term": "indemnify",
+    "gloss": "Contractor's duty to protect owner and architect from claims arising out of its negligent work."
+   }
+  ],
+  "32": [
+   {
+    "term": "change order",
+    "gloss": "Written change signed by owner, contractor, and architect stating the cost and time effect."
+   },
+   {
+    "term": "construction change directive",
+    "gloss": "Owner-and-architect order directing the contractor to proceed before cost or time is agreed."
+   },
+   {
+    "term": "minor change in the work",
+    "gloss": "Change the architect may order alone in writing that affects neither cost nor time."
+   }
+  ],
+  "33": [
+   {
+    "term": "contract time",
+    "gloss": "Period from the starting date to substantial completion, including authorized adjustments."
+   },
+   {
+    "term": "mechanic's lien",
+    "gloss": "Claim against the owner's property used to secure payment of a construction debt."
+   }
+  ],
+  "34": [
+   {
+    "term": "hazardous materials",
+    "gloss": "Asbestos, PCBs, and similar; contractor stops work and notifies owner, who handles removal."
+   },
+   {
+    "term": "additional insured",
+    "gloss": "Owner, architect, and consultants added to the contractor's policy for its negligence claims."
+   },
+   {
+    "term": "property insurance",
+    "gloss": "All-risk policy covering the full value of the work against fire, theft, and other perils."
+   },
+   {
+    "term": "surety bond",
+    "gloss": "Three-party guarantee protecting the owner against the contractor's default."
+   },
+   {
+    "term": "surety",
+    "gloss": "The bonding company that answers for the principal's default."
+   },
+   {
+    "term": "obligee",
+    "gloss": "The owner protected by the surety bond."
+   },
+   {
+    "term": "principal",
+    "gloss": "The contractor whose performance the bond guarantees."
+   }
+  ],
+  "35": [
+   {
+    "term": "claim",
+    "gloss": "A party's written assertion that it is owed payment or other relief under the contract."
+   },
+   {
+    "term": "direct damages",
+    "gloss": "Losses flowing straight from a breach, such as repairing defective or finishing unfinished work."
+   },
+   {
+    "term": "consequential (indirect) damages",
+    "gloss": "Losses from a breach's downstream effects—lost use, income, or profit—waived by both parties."
+   }
+  ],
+  "36": [
+   {
+    "term": "AIA Document A201 SP",
+    "gloss": "General conditions modified for a sustainable project, coordinated with B101 SP and related forms."
+   },
+   {
+    "term": "construction waste management",
+    "gloss": "Contractor's duty to recycle, reuse, or properly remove and dispose of construction waste."
+   }
+  ],
+  "37": [
+   {
+    "term": "supplementary conditions",
+    "gloss": "Separate document modifying A201 for project-specific terms instead of editing A201 directly."
+   },
+   {
+    "term": "AIA Document A503, Guide for Supplementary Conditions",
+    "gloss": "AIA guide providing model language for drafting supplementary conditions."
+   },
+   {
+    "term": "Division 01 (General Requirements)",
+    "gloss": "Specification division holding administrative and procedural requirements for the project."
+   },
+   {
+    "term": "Special conditions",
+    "gloss": "Provisions wholly unique to one project or site, always in a separate attached document."
+   }
+  ],
+  "38": [
+   {
+    "term": "independent contractor",
+    "gloss": "Status of the consultant, responsible for its portion under the same standard of care."
+   },
+   {
+    "term": "primary consultant",
+    "gloss": "The architect, who is liable to the owner for the consultant's work."
+   },
+   {
+    "term": "AIA Document C401 SP",
+    "gloss": "Sustainable version of the architect-consultant agreement using A201 SP definitions."
+   }
+  ],
+  "39": [
+   {
+    "term": "ConsensusDocs",
+    "gloss": "Contract forms by construction-industry groups offering a more balanced alternative to AIA documents."
+   }
+  ],
+  "41": [
+   {
+    "term": "work plan",
+    "gloss": "The project schedule and fee budget the PM monitors actual time and fees against."
+   }
+  ],
+  "42": [
+   {
+    "term": "Scope creep",
+    "gloss": "Uncontrolled additions to the original services in the owner-architect agreement."
+   }
+  ],
+  "43": [
+   {
+    "term": "parameter method",
+    "gloss": "Budgeting technique adjusting materials, products, and systems decisions to meet the construction budget."
+   }
+  ],
+  "45": [
+   {
+    "term": "Quality control (QC)",
+    "gloss": "The process and checking that ensure project work meets required standards."
+   }
+  ],
+  "46": [
+   {
+    "term": "ISO 9000",
+    "gloss": "International quality-management standards a very formal QC program may follow."
+   }
+  ],
+  "47": [
+   {
+    "term": "building code checklist",
+    "gloss": "Checklist used to verify the design complies with applicable code requirements."
+   },
+   {
+    "term": "AIA Document D200, Project Checklist",
+    "gloss": "AIA checklist of tasks across all project phases used for quality control."
+   },
+   {
+    "term": "Quality circles",
+    "gloss": "Voluntary group of six to ten coworkers meeting weekly to solve problems."
+   }
+  ],
+  "48": [
+   {
+    "term": "Corporate knowledge",
+    "gloss": "A firm's accumulated experience captured for reuse, such as standard details and master specs."
+   },
+   {
+    "term": "Standard details",
+    "gloss": "Pre-developed, reusable detail drawings that improve consistency and quality."
+   },
+   {
+    "term": "Master specifications",
+    "gloss": "Firm-wide template specifications edited down for each project."
+   },
+   {
+    "term": "continual improvement",
+    "gloss": "Ongoing refinement of processes and knowledge as a quality goal."
+   }
+  ],
+  "49": [
+   {
+    "term": "Contemporaneous documentation",
+    "gloss": "Recording communications and decisions as they happen—calls, emails, journal entries—not on standard forms."
+   },
+   {
+    "term": "hearsay",
+    "gloss": "Out-of-court statement generally inadmissible as evidence unless an exception applies."
+   },
+   {
+    "term": "business records exception",
+    "gloss": "Rule admitting records made routinely at or near the event in the normal course of business."
+   }
+  ],
+  "50": [
+   {
+    "term": "single source of control",
+    "gloss": "One person, ideally the PM, in charge of document production and coordination throughout the project."
+   }
+  ]
+ }
 }

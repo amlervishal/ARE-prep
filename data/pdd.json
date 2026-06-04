@@ -391,5 +391,1585 @@
    "answer": 1,
    "explanation": "Deduct alternates remove scope to lower cost when a bid exceeds the budget; add alternates are used to add scope when the bid comes in under budget."
   }
- ]
+ ],
+ "notes": {
+  "1": [
+   {
+    "term": "all-air or air-water system",
+    "gloss": "HVAC systems that distribute conditioning entirely by ducted air, or by a mix of ducted air and piped water."
+   },
+   {
+    "term": "all-water system",
+    "gloss": "HVAC that pipes hot/chilled water to local units (e.g. fan-coils), needing the least equipment-room space."
+   }
+  ],
+  "2": [
+   {
+    "term": "air handling unit (AHU)",
+    "gloss": "Central box with fans, coils, and filters that conditions and moves air through the duct system."
+   },
+   {
+    "term": "static head",
+    "gloss": "Resistance the fan must overcome to push air through ducts, filters, and fittings."
+   }
+  ],
+  "3": [
+   {
+    "term": "plenum",
+    "gloss": "Enclosed air-distribution space, often above a ceiling, used to supply or return air."
+   },
+   {
+    "term": "chases",
+    "gloss": "Vertical or horizontal hollow spaces built into construction to route ducts, pipes, or conduit."
+   },
+   {
+    "term": "Mixing boxes",
+    "gloss": "Terminal devices that blend hot and cold air streams to deliver a desired supply temperature."
+   },
+   {
+    "term": "terminal reheat system",
+    "gloss": "Cools all air centrally, then reheats it at each zone to meet that zone's needs (energy-intensive)."
+   },
+   {
+    "term": "dual-duct system",
+    "gloss": "Runs separate hot and cold ducts and blends them at each zone's mixing box."
+   },
+   {
+    "term": "variable air volume (VAV) system",
+    "gloss": "Holds supply-air temperature constant and varies airflow volume to control each zone."
+   },
+   {
+    "term": "access flooring",
+    "gloss": "Raised floor on pedestals creating a plenum below for air, power, and data distribution."
+   }
+  ],
+  "4": [
+   {
+    "term": "return air space",
+    "gloss": "Ceiling or floor cavity used as a path to return air to the air handler."
+   },
+   {
+    "term": "plenum-rated",
+    "gloss": "Materials with low smoke/flame spread, required for items placed in air-handling plenums."
+   }
+  ],
+  "5": [
+   {
+    "term": "static head",
+    "gloss": "Water pressure produced by vertical height of the water column, lost as water rises."
+   },
+   {
+    "term": "1 psi ≈ 2.3 ft of head",
+    "gloss": "Conversion: every 2.3 vertical feet of water column equals about one psi of pressure."
+   }
+  ],
+  "6": [
+   {
+    "term": "upfeed system",
+    "gloss": "Water distribution where street/pump pressure pushes water up to fixtures from below."
+   },
+   {
+    "term": "downfeed system",
+    "gloss": "Water is pumped to a rooftop tank, then gravity-fed down to fixtures."
+   },
+   {
+    "term": "tankless (direct upfeed pumping) system",
+    "gloss": "Pumps supply pressurized water directly to fixtures without a storage or gravity tank."
+   }
+  ],
+  "7": [
+   {
+    "term": "Type K",
+    "gloss": "Thickest-wall copper tubing, used for severe or underground/high-pressure service."
+   },
+   {
+    "term": "Type L",
+    "gloss": "Medium-wall copper tubing, common for interior water supply lines."
+   },
+   {
+    "term": "Type M",
+    "gloss": "Thinnest-wall copper tubing, used for lighter-duty residential supply."
+   },
+   {
+    "term": "ABS",
+    "gloss": "Acrylonitrile butadiene styrene; rigid black plastic pipe used for drain, waste, and vent."
+   },
+   {
+    "term": "PE",
+    "gloss": "Polyethylene; flexible plastic pipe used for cold water and underground service."
+   },
+   {
+    "term": "CPVC",
+    "gloss": "Chlorinated PVC; plastic pipe rated for hot as well as cold water supply."
+   },
+   {
+    "term": "PEX",
+    "gloss": "Cross-linked polyethylene; flexible tubing widely used for hot and cold water supply."
+   },
+   {
+    "term": "gate valve",
+    "gloss": "Valve for fully on/off service; not meant for throttling flow."
+   },
+   {
+    "term": "globe valve",
+    "gloss": "Valve designed to throttle and regulate flow, at the cost of higher pressure loss."
+   },
+   {
+    "term": "check valve",
+    "gloss": "Allows flow in one direction only, preventing backflow."
+   },
+   {
+    "term": "Air chambers and shock absorbers",
+    "gloss": "Devices that cushion pressure surges to prevent water hammer in pipes."
+   },
+   {
+    "term": "Pressure reducers",
+    "gloss": "Valves that lower incoming supply pressure to a safe working level."
+   },
+   {
+    "term": "pressure relief valves",
+    "gloss": "Safety valves that vent to prevent dangerous overpressure, especially on water heaters."
+   },
+   {
+    "term": "flow restrictors",
+    "gloss": "Fittings that limit fixture flow rate to conserve water."
+   }
+  ],
+  "8": [
+   {
+    "term": "demand load",
+    "gloss": "Estimated peak simultaneous water demand used to size supply piping."
+   },
+   {
+    "term": "water supply fixture units (wsfu)",
+    "gloss": "Standardized values assigned to fixtures to estimate probable combined water demand."
+   },
+   {
+    "term": "equivalent lengths",
+    "gloss": "Length of straight pipe that produces the same friction loss as a fitting or valve."
+   }
+  ],
+  "9": [
+   {
+    "term": "tensiometer",
+    "gloss": "Instrument measuring soil moisture tension, used to schedule irrigation."
+   },
+   {
+    "term": "two-pipe circulating system",
+    "gloss": "Hot-water layout with supply and return loops to keep hot water instantly available."
+   },
+   {
+    "term": "recovery rate",
+    "gloss": "How quickly a water heater reheats its supply after a draw of hot water."
+   },
+   {
+    "term": "direct",
+    "gloss": "Water heater in which the heat source directly warms the potable water."
+   },
+   {
+    "term": "indirect",
+    "gloss": "Water heater that transfers heat to potable water through a separate heated medium."
+   }
+  ],
+  "10": [
+   {
+    "term": "Sanitary drainage",
+    "gloss": "System carrying wastewater and sewage away from fixtures to the sewer."
+   },
+   {
+    "term": "storm drainage",
+    "gloss": "Separate system that collects and carries away rainwater runoff."
+   },
+   {
+    "term": "blackwater",
+    "gloss": "Wastewater containing sewage from toilets, requiring full treatment."
+   },
+   {
+    "term": "graywater",
+    "gloss": "Wastewater from sinks, showers, and laundry that may be reused for irrigation/flushing."
+   },
+   {
+    "term": "Traps",
+    "gloss": "Curved pipe sections holding water to block sewer gases from entering rooms."
+   },
+   {
+    "term": "Air gaps",
+    "gloss": "Vertical open space between a faucet and flood rim that prevents backflow contamination."
+   },
+   {
+    "term": "Vents",
+    "gloss": "Pipes admitting air to the drainage system to protect trap seals and ease flow."
+   },
+   {
+    "term": "vacuum breaker",
+    "gloss": "Device preventing back-siphonage of contaminated water into the supply."
+   },
+   {
+    "term": "soil stack",
+    "gloss": "Vertical drain pipe carrying discharge that includes human waste."
+   },
+   {
+    "term": "waste stack",
+    "gloss": "Vertical drain pipe carrying liquid waste without human sewage."
+   },
+   {
+    "term": "stack vent",
+    "gloss": "Extension of a soil/waste stack above the highest fixture, open to air."
+   },
+   {
+    "term": "vent stack",
+    "gloss": "Vertical vent pipe serving the drainage stack to balance system air pressure."
+   },
+   {
+    "term": "house (building) drain",
+    "gloss": "Lowest horizontal drain inside the building that collects all stacks."
+   },
+   {
+    "term": "house (building) sewer",
+    "gloss": "Drain piping from the building wall to the public sewer or septic system."
+   },
+   {
+    "term": "Cleanouts",
+    "gloss": "Accessible capped openings that allow drain lines to be cleared of blockages."
+   },
+   {
+    "term": "backflow preventers",
+    "gloss": "Assemblies stopping contaminated water from reversing into the potable supply."
+   },
+   {
+    "term": "sump pit and pump",
+    "gloss": "Below-grade basin and pump that lift wastewater up to the gravity drain or sewer."
+   },
+   {
+    "term": "interceptors",
+    "gloss": "Devices that trap grease, oil, or solids before they enter the sewer."
+   },
+   {
+    "term": "drainage fixture units (dfu)",
+    "gloss": "Standardized values assigned to fixtures to size drainage piping for probable load."
+   }
+  ],
+  "11": [
+   {
+    "term": "island fixture venting",
+    "gloss": "Special vent loop for fixtures, like island sinks, that lack an adjacent wall to vent through."
+   },
+   {
+    "term": "air admittance valve (AAV)",
+    "gloss": "One-way valve that lets air into a drain to vent it without a roof penetration."
+   },
+   {
+    "term": "wet columns",
+    "gloss": "Building columns adjacent to plumbing chases, used to stack fixtures economically."
+   },
+   {
+    "term": "chase wall",
+    "gloss": "Thickened wall built to conceal and house plumbing pipes and vents."
+   },
+   {
+    "term": "sink and toilet carriers",
+    "gloss": "Concealed support frames that hang wall-mounted fixtures and carry their loads."
+   }
+  ],
+  "12": [
+   {
+    "term": "septic tank",
+    "gloss": "Underground tank that settles and partially digests sewage where no public sewer exists."
+   },
+   {
+    "term": "effluent",
+    "gloss": "Liquid wastewater discharged from a septic tank to the disposal field."
+   },
+   {
+    "term": "leaching field",
+    "gloss": "Buried perforated piping that disperses septic effluent into the soil."
+   },
+   {
+    "term": "percolation test",
+    "gloss": "Field test measuring how fast soil absorbs water, sizing the leaching field."
+   },
+   {
+    "term": "Waste stabilization ponds (WSP)",
+    "gloss": "Engineered ponds that treat wastewater naturally using sunlight, bacteria, and algae."
+   },
+   {
+    "term": "advanced integrated wastewater pond system (AIWPS)",
+    "gloss": "Multi-stage pond treatment using layered biological processes for wastewater."
+   },
+   {
+    "term": "retention pond",
+    "gloss": "Basin that permanently holds stormwater to control runoff and improve water quality."
+   },
+   {
+    "term": "projected (horizontal) area",
+    "gloss": "Flat plan footprint of a roof or surface used to calculate rainwater runoff."
+   }
+  ],
+  "13": [
+   {
+    "term": "Compartmentation",
+    "gloss": "Dividing a building with fire-rated assemblies to confine fire and smoke to one area."
+   }
+  ],
+  "14": [
+   {
+    "term": "stack effect",
+    "gloss": "Vertical air movement in tall buildings driven by temperature differences, spreading smoke."
+   },
+   {
+    "term": "passive system",
+    "gloss": "Smoke control relying on fixed barriers and compartmentation rather than fans."
+   },
+   {
+    "term": "active system",
+    "gloss": "Smoke control using powered fans and dampers to pressurize or exhaust smoke."
+   },
+   {
+    "term": "curtain board (draft stop)",
+    "gloss": "Ceiling-hung barrier that limits horizontal smoke spread and channels it to vents."
+   },
+   {
+    "term": "fusible link",
+    "gloss": "Heat-sensitive metal connector that melts to release dampers, doors, or vents in a fire."
+   },
+   {
+    "term": "high-rise",
+    "gloss": "Building with an occupied floor above the height firefighting from grade can reach (typically 75 ft)."
+   }
+  ],
+  "15": [
+   {
+    "term": "Wet pipe",
+    "gloss": "Sprinkler system with water always in the pipes for immediate discharge."
+   },
+   {
+    "term": "Dry pipe",
+    "gloss": "Sprinkler system holding pressurized air until a head opens, used where freezing is a risk."
+   },
+   {
+    "term": "Pre-action",
+    "gloss": "Sprinkler system requiring a separate detection event before water enters the pipes."
+   },
+   {
+    "term": "Deluge",
+    "gloss": "Open-head sprinkler system that floods an area at once when triggered."
+   },
+   {
+    "term": "NFPA 13",
+    "gloss": "The standard governing the design and installation of sprinkler systems."
+   },
+   {
+    "term": "siamese connection (splitter)",
+    "gloss": "Exterior fitting letting the fire department pump water into the standpipe or sprinkler system."
+   },
+   {
+    "term": "upright, sidewall, and pendant",
+    "gloss": "Sprinkler head orientations: facing up, out from a wall, or down from the ceiling."
+   },
+   {
+    "term": "ESFR (early-suppression fast-response)",
+    "gloss": "High-volume sprinkler heads designed to suppress, not just control, high-challenge fires."
+   }
+  ],
+  "16": [
+   {
+    "term": "Class I",
+    "gloss": "Standpipe system providing 2½-inch hose connections for fire department use only."
+   },
+   {
+    "term": "Class II",
+    "gloss": "Standpipe system with 1½-inch hose for occupant use during early fire stages."
+   },
+   {
+    "term": "Class III",
+    "gloss": "Standpipe system combining both fire department and occupant hose connections."
+   },
+   {
+    "term": "A",
+    "gloss": "Extinguisher/fire class for ordinary combustibles like wood, paper, and cloth."
+   },
+   {
+    "term": "B",
+    "gloss": "Extinguisher/fire class for flammable liquids and gases."
+   },
+   {
+    "term": "C",
+    "gloss": "Extinguisher/fire class for energized electrical equipment."
+   },
+   {
+    "term": "D",
+    "gloss": "Extinguisher/fire class for combustible metals."
+   },
+   {
+    "term": "Halons",
+    "gloss": "Clean-agent fire suppressants, now restricted, that smother fire without water damage."
+   },
+   {
+    "term": "Intumescent materials",
+    "gloss": "Coatings that swell when heated to form an insulating char protecting structure."
+   }
+  ],
+  "17": [
+   {
+    "term": "Task-ambient lighting",
+    "gloss": "Strategy combining low general illumination with focused light at work surfaces."
+   },
+   {
+    "term": "candlepower distribution curve",
+    "gloss": "Polar diagram showing how a luminaire spreads light intensity in each direction."
+   },
+   {
+    "term": "torchère",
+    "gloss": "Floor lamp that directs light upward for indirect, reflected illumination."
+   }
+  ],
+  "18": [
+   {
+    "term": "spectral energy distribution (SED)",
+    "gloss": "Plot of a light source's energy output across each wavelength of the spectrum."
+   },
+   {
+    "term": "Color temperature",
+    "gloss": "Warmth or coolness of a light source's color, measured in kelvins."
+   },
+   {
+    "term": "color rendering index (CRI)",
+    "gloss": "0-100 scale of how accurately a light source reveals object colors versus daylight."
+   },
+   {
+    "term": "E = I / d²",
+    "gloss": "Inverse-square law: illuminance equals intensity divided by distance squared."
+   },
+   {
+    "term": "zonal cavity method",
+    "gloss": "Calculation procedure estimating average illuminance from room geometry and fixture data."
+   },
+   {
+    "term": "coefficient of utilization (CU)",
+    "gloss": "Fraction of a luminaire's light that actually reaches the work plane."
+   },
+   {
+    "term": "light loss factor (LLF)",
+    "gloss": "Multiplier accounting for dirt and lamp aging that reduce light output over time."
+   },
+   {
+    "term": "luminaire efficacy rating (LER)",
+    "gloss": "Measure of a fixture's light output per watt consumed."
+   }
+  ],
+  "19": [
+   {
+    "term": "IECC",
+    "gloss": "International Energy Conservation Code; model code setting building energy efficiency requirements."
+   },
+   {
+    "term": "ANSI/ASHRAE/IESNA Standard 90.1",
+    "gloss": "Energy standard for commercial buildings, including lighting power limits."
+   },
+   {
+    "term": "building area method",
+    "gloss": "Lighting power compliance approach assigning one allowance per whole building type."
+   },
+   {
+    "term": "lighting power density (LPD)",
+    "gloss": "Allowed installed lighting wattage per square foot of floor area."
+   },
+   {
+    "term": "space-by-space method",
+    "gloss": "Lighting compliance approach setting a separate power allowance for each room type."
+   },
+   {
+    "term": "energy cost budget method",
+    "gloss": "Whole-building compliance path comparing total energy cost to a baseline budget."
+   },
+   {
+    "term": "lighting power allowance (LPA)",
+    "gloss": "Maximum total lighting wattage permitted for a space or building."
+   },
+   {
+    "term": "Emergency lighting",
+    "gloss": "Battery- or generator-backed lighting that activates on power loss for safe egress."
+   },
+   {
+    "term": "Self-luminous",
+    "gloss": "Exit sign that glows on its own without external power, e.g. tritium-based."
+   },
+   {
+    "term": "photoluminescent",
+    "gloss": "Exit sign material that absorbs ambient light and glows when power fails."
+   },
+   {
+    "term": "Group R-1",
+    "gloss": "Occupancy classification for transient residential uses like hotels and motels."
+   }
+  ],
+  "20": [
+   {
+    "term": "terminal (equipment) room",
+    "gloss": "Dedicated space housing telecom and signal equipment and cable terminations."
+   },
+   {
+    "term": "building automation system (BAS)",
+    "gloss": "Networked controls that monitor and manage HVAC, lighting, and other building systems."
+   },
+   {
+    "term": "intrusion detection",
+    "gloss": "Security sensors that signal unauthorized entry into a space."
+   },
+   {
+    "term": "access control",
+    "gloss": "Systems regulating who may enter areas, via cards, codes, or biometrics."
+   },
+   {
+    "term": "Fire detection",
+    "gloss": "Sensors that identify smoke, heat, or flame and trigger alarms."
+   },
+   {
+    "term": "ionization",
+    "gloss": "Smoke detector type quick to sense fast-flaming fires via charged-air disruption."
+   },
+   {
+    "term": "gas-sensing",
+    "gloss": "Detector responding to combustion gases rather than visible smoke."
+   },
+   {
+    "term": "flame detectors",
+    "gloss": "Sensors detecting the infrared or ultraviolet light emitted by flames."
+   },
+   {
+    "term": "rise-of-temperature detectors",
+    "gloss": "Heat detectors triggered by a rapid rate of temperature increase."
+   }
+  ],
+  "21": [
+   {
+    "term": "background masking",
+    "gloss": "Adding low-level sound to cover distracting noise and improve speech privacy."
+   },
+   {
+    "term": "panel resonators (bass traps)",
+    "gloss": "Flexible panels that absorb low-frequency sound by vibrating in sympathy."
+   },
+   {
+    "term": "cavity (Helmholtz) resonators",
+    "gloss": "Tuned air chambers that absorb sound at specific frequencies."
+   },
+   {
+    "term": "STC",
+    "gloss": "Sound Transmission Class; single-number rating of an assembly's airborne sound isolation."
+   },
+   {
+    "term": "Flanking paths",
+    "gloss": "Indirect routes by which sound bypasses a barrier through adjoining structure."
+   },
+   {
+    "term": "articulation class (AC)",
+    "gloss": "Rating of a ceiling or partition's effectiveness at attenuating speech between spaces."
+   },
+   {
+    "term": "articulation index (AI)",
+    "gloss": "Measure of how intelligible speech is in a given acoustic environment."
+   },
+   {
+    "term": "speech interference level (SIL)",
+    "gloss": "Average background-noise level that hampers understanding of speech."
+   },
+   {
+    "term": "signal-to-noise ratio",
+    "gloss": "Comparison of desired sound level to background noise level."
+   },
+   {
+    "term": "impact insulation class (IIC)",
+    "gloss": "Single-number rating of a floor-ceiling assembly's resistance to impact noise."
+   },
+   {
+    "term": "reflection",
+    "gloss": "Sound bouncing off a surface, as light reflects off a mirror."
+   },
+   {
+    "term": "diffusion",
+    "gloss": "Even scattering of sound across a space for balanced acoustics."
+   },
+   {
+    "term": "diffraction",
+    "gloss": "Bending of sound waves around edges and obstacles."
+   },
+   {
+    "term": "echo",
+    "gloss": "Distinct delayed sound reflection perceived separately from the original."
+   },
+   {
+    "term": "flutter echoes",
+    "gloss": "Rapid repeating echoes bouncing between parallel hard surfaces."
+   }
+  ],
+  "22": [
+   {
+    "term": "Dead loads",
+    "gloss": "Permanent, fixed weight of the building's own structure and components."
+   },
+   {
+    "term": "Live loads",
+    "gloss": "Transient loads from occupants, furniture, and movable contents."
+   },
+   {
+    "term": "ASCE/SEI 7",
+    "gloss": "The standard defining minimum design loads for buildings and other structures."
+   }
+  ],
+  "23": [
+   {
+    "term": "live load element factor KLL",
+    "gloss": "Multiplier defining the tributary area used in live-load reduction calculations."
+   },
+   {
+    "term": "Load combinations",
+    "gloss": "Code formulas combining factored loads to find the worst-case design demand."
+   }
+  ],
+  "24": [
+   {
+    "term": "drift",
+    "gloss": "Lateral horizontal displacement of a building under wind or seismic load."
+   },
+   {
+    "term": "Dynamic loads",
+    "gloss": "Loads that vary with time, such as vibration, impact, or wind gusts."
+   },
+   {
+    "term": "impact loads",
+    "gloss": "Sudden forces from moving objects, applied as a multiple of static load."
+   },
+   {
+    "term": "resonant load",
+    "gloss": "Amplified load when a force's frequency matches the structure's natural frequency."
+   },
+   {
+    "term": "tuned dynamic damper",
+    "gloss": "A mass device that counteracts building sway by oscillating out of phase."
+   },
+   {
+    "term": "Temperature loads",
+    "gloss": "Stresses from thermal expansion and contraction of restrained materials."
+   },
+   {
+    "term": "Soil loads",
+    "gloss": "Lateral earth pressure that soil exerts against below-grade walls."
+   },
+   {
+    "term": "Water (hydrostatic) load",
+    "gloss": "Pressure from groundwater pushing against foundations and walls."
+   }
+  ],
+  "25": [
+   {
+    "term": "Statics",
+    "gloss": "Branch of mechanics analyzing forces on bodies that remain at rest (in equilibrium)."
+   },
+   {
+    "term": "principle of transmissibility",
+    "gloss": "A force may be applied anywhere along its line of action with the same effect on a rigid body."
+   },
+   {
+    "term": "Stress",
+    "gloss": "Internal force per unit area within a loaded material."
+   },
+   {
+    "term": "tension",
+    "gloss": "Stress that stretches or pulls a material apart."
+   },
+   {
+    "term": "compression",
+    "gloss": "Stress that pushes or squeezes a material together."
+   },
+   {
+    "term": "shear",
+    "gloss": "Stress from forces sliding parallel surfaces past one another."
+   },
+   {
+    "term": "Thermal stress",
+    "gloss": "Stress arising when temperature change is resisted, preventing free expansion."
+   },
+   {
+    "term": "Strain",
+    "gloss": "Deformation of a material per unit length under stress."
+   },
+   {
+    "term": "Hooke's law",
+    "gloss": "Within the elastic range, stress is proportional to strain."
+   },
+   {
+    "term": "elastic limit",
+    "gloss": "Maximum stress a material can take and still return to its original shape."
+   },
+   {
+    "term": "yield point",
+    "gloss": "Stress at which a material begins to deform permanently."
+   },
+   {
+    "term": "ultimate strength",
+    "gloss": "Maximum stress a material can withstand before failure."
+   },
+   {
+    "term": "modulus of elasticity (E)",
+    "gloss": "Measure of a material's stiffness; the ratio of stress to strain."
+   },
+   {
+    "term": "moment",
+    "gloss": "Tendency of a force to rotate a body, equal to force times distance."
+   },
+   {
+    "term": "centroid",
+    "gloss": "Geometric center of a cross-section's area."
+   },
+   {
+    "term": "moment of inertia",
+    "gloss": "Geometric property describing a section's resistance to bending."
+   },
+   {
+    "term": "section modulus",
+    "gloss": "Section property relating bending moment to bending stress; moment of inertia over distance to extreme fiber."
+   },
+   {
+    "term": "radius of gyration",
+    "gloss": "Section property describing how area is distributed about an axis, used in buckling checks."
+   },
+   {
+    "term": "free-body diagrams",
+    "gloss": "Sketch isolating a body and showing all forces acting on it."
+   }
+  ],
+  "26": [
+   {
+    "term": "neutral axis",
+    "gloss": "Line in a bending member where stress is zero, separating tension from compression."
+   },
+   {
+    "term": "theory of bending",
+    "gloss": "Relationship linking bending moment, section properties, and resulting fiber stresses."
+   },
+   {
+    "term": "section modulus S = I/c",
+    "gloss": "Moment of inertia divided by distance to the extreme fiber, used to size beams for bending."
+   },
+   {
+    "term": "AISC Steel Construction Manual",
+    "gloss": "Authoritative reference of steel shape data and design procedures."
+   },
+   {
+    "term": "Deflection",
+    "gloss": "Amount a member bends or sags under load."
+   },
+   {
+    "term": "statically indeterminate",
+    "gloss": "Structure whose reactions can't be found by equilibrium equations alone."
+   },
+   {
+    "term": "Shear diagrams",
+    "gloss": "Graph of internal shear force along a member's length."
+   },
+   {
+    "term": "Moment diagrams",
+    "gloss": "Graph of internal bending moment along a member's length."
+   },
+   {
+    "term": "inflection point",
+    "gloss": "Location where bending moment is zero and curvature reverses."
+   },
+   {
+    "term": "buckling",
+    "gloss": "Sudden sideways failure of a slender compression member under load."
+   },
+   {
+    "term": "least radius of gyration",
+    "gloss": "The smallest radius of gyration of a column, governing its buckling direction."
+   },
+   {
+    "term": "slenderness ratio",
+    "gloss": "Ratio of column effective length to radius of gyration, predicting buckling tendency."
+   },
+   {
+    "term": "Euler's equation",
+    "gloss": "Formula giving the critical buckling load of a slender column."
+   },
+   {
+    "term": "End conditions",
+    "gloss": "How a column is fixed, pinned, or free at its ends, affecting effective length."
+   },
+   {
+    "term": "Eccentric loads",
+    "gloss": "Loads applied off the member's centroid, producing combined axial and bending stress."
+   }
+  ],
+  "27": [
+   {
+    "term": "truss",
+    "gloss": "Triangulated framework carrying loads primarily through axial tension and compression."
+   },
+   {
+    "term": "depth-to-span ratios",
+    "gloss": "Rule of thumb relating a truss's depth to its span for efficient design."
+   },
+   {
+    "term": "purlins",
+    "gloss": "Horizontal members spanning between trusses to support roof decking."
+   },
+   {
+    "term": "panel points",
+    "gloss": "Joints where truss members meet and loads should be applied."
+   },
+   {
+    "term": "net area",
+    "gloss": "Cross-sectional area remaining after deducting bolt holes, used in tension design."
+   },
+   {
+    "term": "gage lines",
+    "gloss": "Standard bolt-hole spacing lines along a member's length."
+   },
+   {
+    "term": "method of joints",
+    "gloss": "Truss analysis solving equilibrium at each joint to find member forces."
+   },
+   {
+    "term": "method of sections",
+    "gloss": "Truss analysis cutting through members to solve forces in selected members directly."
+   },
+   {
+    "term": "graphic method",
+    "gloss": "Graphical (Maxwell diagram) technique for finding truss member forces."
+   }
+  ],
+  "28": [
+   {
+    "term": "spread footings",
+    "gloss": "Shallow footings that spread column or wall loads over the soil."
+   },
+   {
+    "term": "wall footing",
+    "gloss": "Continuous footing distributing a wall's load along its length."
+   },
+   {
+    "term": "independent column footing",
+    "gloss": "Isolated pad footing carrying a single column."
+   },
+   {
+    "term": "combined footing",
+    "gloss": "One footing supporting two or more columns, often near a property line."
+   },
+   {
+    "term": "strap (cantilever) footing",
+    "gloss": "Two footings joined by a beam to balance an eccentric edge column load."
+   },
+   {
+    "term": "mat/raft foundation",
+    "gloss": "Single large slab supporting all columns where soil is weak or loads heavy."
+   },
+   {
+    "term": "end bearing",
+    "gloss": "Pile that carries load by resting its tip on firm strata."
+   },
+   {
+    "term": "skin friction",
+    "gloss": "Pile that carries load through friction along its sides with the soil."
+   },
+   {
+    "term": "caissons / piers",
+    "gloss": "Large-diameter drilled shafts that transfer load to deep bearing strata."
+   },
+   {
+    "term": "belled",
+    "gloss": "Caisson with an enlarged base to spread load over more soil."
+   },
+   {
+    "term": "pile caps",
+    "gloss": "Concrete blocks tying a group of piles together to support a column."
+   },
+   {
+    "term": "grade beam",
+    "gloss": "Beam spanning between piles or piers to support walls at grade."
+   },
+   {
+    "term": "carton forms",
+    "gloss": "Void-creating cardboard forms placed under grade beams to allow soil expansion."
+   },
+   {
+    "term": "punching (two-way) shear",
+    "gloss": "Failure mode where a column punches through a footing, checked at d/2 from the column."
+   },
+   {
+    "term": "flexural (one-way) shear",
+    "gloss": "Beam-like shear failure across a footing, checked at distance d from the column."
+   },
+   {
+    "term": "Retaining walls",
+    "gloss": "Walls built to hold back soil and resist lateral earth pressure."
+   },
+   {
+    "term": "gravity wall",
+    "gloss": "Retaining wall resisting earth pressure mainly by its own mass."
+   },
+   {
+    "term": "cantilever wall",
+    "gloss": "Reinforced retaining wall using a footing and stem acting as a cantilever."
+   },
+   {
+    "term": "counterfort wall",
+    "gloss": "Retaining wall with rear buttresses tying the stem to the footing for tall heights."
+   }
+  ],
+  "29": [
+   {
+    "term": "angle of load to grain",
+    "gloss": "Direction of force relative to wood grain, which affects allowable bearing strength."
+   },
+   {
+    "term": "Hankinson formula",
+    "gloss": "Equation giving wood's bearing strength when load is at an angle to the grain."
+   },
+   {
+    "term": "Timber connectors",
+    "gloss": "Metal devices like split rings that increase joint capacity in wood."
+   },
+   {
+    "term": "split rings",
+    "gloss": "Metal rings set in matching grooves to transfer shear between wood members."
+   },
+   {
+    "term": "shear plates",
+    "gloss": "Flush metal connectors transferring load between wood and steel or wood members."
+   },
+   {
+    "term": "bearing-type",
+    "gloss": "Bolted steel connection where bolts bear directly against hole walls to transfer load."
+   },
+   {
+    "term": "slip-critical",
+    "gloss": "Bolted connection relying on clamping friction to prevent any slip."
+   },
+   {
+    "term": "A307",
+    "gloss": "Common low-strength carbon-steel bolt grade for ordinary connections."
+   },
+   {
+    "term": "A325",
+    "gloss": "High-strength structural bolt grade widely used in steel framing."
+   },
+   {
+    "term": "A490",
+    "gloss": "Higher-strength structural bolt grade than A325 for heavy connections."
+   },
+   {
+    "term": "net section",
+    "gloss": "Member cross-section minus bolt holes, governing tension capacity."
+   },
+   {
+    "term": "Welds",
+    "gloss": "Joints fusing steel members together with molten metal."
+   },
+   {
+    "term": "E60",
+    "gloss": "Welding electrode classification with 60 ksi tensile strength."
+   },
+   {
+    "term": "E70",
+    "gloss": "Welding electrode classification with 70 ksi tensile strength."
+   },
+   {
+    "term": "fillet weld",
+    "gloss": "Triangular weld joining two surfaces meeting at an angle, common in steel."
+   },
+   {
+    "term": "throat = 0.707 × leg",
+    "gloss": "Effective fillet-weld thickness equals 0.707 times its leg dimension."
+   },
+   {
+    "term": "dowels",
+    "gloss": "Steel bars extending across joints to transfer load between concrete elements."
+   },
+   {
+    "term": "shear connectors (headed anchor studs)",
+    "gloss": "Studs welded to steel beams to bond them with concrete for composite action."
+   }
+  ],
+  "30": [
+   {
+    "term": "f'c",
+    "gloss": "Specified 28-day compressive strength of concrete."
+   },
+   {
+    "term": "ponding",
+    "gloss": "Progressive roof deflection that traps rainwater, adding load and worsening sag."
+   },
+   {
+    "term": "Fireproofing",
+    "gloss": "Protective material applied to structure to delay strength loss in a fire."
+   },
+   {
+    "term": "Type IV (heavy timber)",
+    "gloss": "Construction type using large solid-wood members that resist fire by slow charring."
+   }
+  ],
+  "31": [
+   {
+    "term": "nominal",
+    "gloss": "A lumber member's named size before milling, larger than its actual dimensions."
+   },
+   {
+    "term": "dressed",
+    "gloss": "The actual finished size of lumber after planing."
+   },
+   {
+    "term": "graded",
+    "gloss": "Lumber sorted by strength and quality classifications."
+   },
+   {
+    "term": "beams and stringers",
+    "gloss": "Large rectangular timbers loaded on the narrow face, primarily for bending."
+   },
+   {
+    "term": "posts and timbers",
+    "gloss": "Roughly square large timbers used mainly as columns."
+   },
+   {
+    "term": "Cr",
+    "gloss": "Repetitive-member factor increasing allowable bending stress for closely spaced members."
+   },
+   {
+    "term": "CM",
+    "gloss": "Wet-service factor reducing wood design values for high-moisture conditions."
+   },
+   {
+    "term": "Cfu",
+    "gloss": "Flat-use factor adjusting bending values when a member is loaded on its wide face."
+   },
+   {
+    "term": "CF",
+    "gloss": "Size factor adjusting allowable stress for larger lumber dimensions."
+   },
+   {
+    "term": "fiber saturation point",
+    "gloss": "Moisture level where wood cell walls are saturated but cavities are empty, about 30%."
+   },
+   {
+    "term": "Glulam (glued-laminated)",
+    "gloss": "Engineered timber made of layered wood laminations bonded with adhesive."
+   },
+   {
+    "term": "Planking",
+    "gloss": "Thick solid-wood decking spanning between beams to form floors or roofs."
+   }
+  ],
+  "32": [
+   {
+    "term": "ASTM A992",
+    "gloss": "Standard steel grade for wide-flange shapes, yielding at 50 ksi."
+   },
+   {
+    "term": "wide-flange (W)",
+    "gloss": "I-shaped steel section with wide parallel flanges, the most common structural shape."
+   },
+   {
+    "term": "American standard beams (S)",
+    "gloss": "I-shaped steel section with narrower, sloped flanges."
+   },
+   {
+    "term": "channels (C)",
+    "gloss": "C-shaped steel section often used for framing and bracing."
+   },
+   {
+    "term": "structural tees (WT/ST)",
+    "gloss": "T-shaped sections cut from wide-flange or standard beams."
+   },
+   {
+    "term": "angles (L)",
+    "gloss": "L-shaped steel sections used for bracing and connections."
+   },
+   {
+    "term": "ASD",
+    "gloss": "Allowable Stress Design; method keeping stresses within a fraction of capacity."
+   },
+   {
+    "term": "LRFD",
+    "gloss": "Load and Resistance Factor Design; method using factored loads and resistances."
+   },
+   {
+    "term": "lateral support",
+    "gloss": "Bracing of a beam's compression flange to prevent it from buckling sideways."
+   },
+   {
+    "term": "compact or noncompact",
+    "gloss": "Classification of a steel section by whether its elements buckle locally before yielding."
+   },
+   {
+    "term": "Built-up sections",
+    "gloss": "Members fabricated by joining plates or shapes for greater capacity."
+   },
+   {
+    "term": "plate girders",
+    "gloss": "Deep built-up beams made of welded plates for long spans or heavy loads."
+   },
+   {
+    "term": "Open-web steel joists",
+    "gloss": "Lightweight prefabricated truss-like members for floor and roof framing."
+   }
+  ],
+  "33": [
+   {
+    "term": "water-cement ratio",
+    "gloss": "Ratio of water to cement that largely controls concrete strength and durability."
+   },
+   {
+    "term": "f'c",
+    "gloss": "Specified 28-day compressive strength of concrete."
+   },
+   {
+    "term": "Admixtures",
+    "gloss": "Chemicals added to concrete to modify properties like set time or workability."
+   },
+   {
+    "term": "under-reinforced",
+    "gloss": "Concrete design where steel yields before concrete crushes, giving ductile warning."
+   },
+   {
+    "term": "slump test",
+    "gloss": "Field test of fresh concrete's consistency by measuring how far it sags."
+   },
+   {
+    "term": "cylinder test",
+    "gloss": "Lab test crushing cast concrete cylinders to verify compressive strength."
+   },
+   {
+    "term": "core cylinder test",
+    "gloss": "Test on a cylinder drilled from hardened in-place concrete to check strength."
+   },
+   {
+    "term": "load factors",
+    "gloss": "Multipliers increasing service loads to account for uncertainty in design."
+   },
+   {
+    "term": "strength reduction factor φ",
+    "gloss": "Factor reducing nominal capacity to account for material and construction variability."
+   },
+   {
+    "term": "Whitney stress block",
+    "gloss": "Simplified rectangular stress distribution used to design concrete beams in bending."
+   },
+   {
+    "term": "Continuity",
+    "gloss": "Members spanning multiple supports as one unit, reducing moments and deflection."
+   },
+   {
+    "term": "T-beams",
+    "gloss": "Concrete beams cast monolithically with the slab, forming a T cross-section."
+   },
+   {
+    "term": "One-way slabs",
+    "gloss": "Slabs that bend and carry load in a single direction between supports."
+   },
+   {
+    "term": "two-way slabs",
+    "gloss": "Slabs supported on all sides that carry load in two directions."
+   },
+   {
+    "term": "tied",
+    "gloss": "Concrete column with individual lateral ties confining the vertical bars."
+   },
+   {
+    "term": "spiral",
+    "gloss": "Concrete column with continuous helical reinforcement, more ductile than tied."
+   },
+   {
+    "term": "Prestressed concrete",
+    "gloss": "Concrete pre-compressed with tensioned steel to offset tensile loads."
+   },
+   {
+    "term": "pretensioning",
+    "gloss": "Prestressing in which steel is tensioned before concrete is cast around it."
+   },
+   {
+    "term": "post-tensioning",
+    "gloss": "Prestressing in which tendons are tensioned after concrete hardens."
+   }
+  ],
+  "34": [
+   {
+    "term": "load-bearing",
+    "gloss": "Wall that carries vertical structural loads in addition to its own weight."
+   },
+   {
+    "term": "non-load-bearing",
+    "gloss": "Wall that carries only its own weight, not building loads."
+   },
+   {
+    "term": "curtain wall",
+    "gloss": "Non-load-bearing exterior wall hung on the structural frame."
+   },
+   {
+    "term": "wythes",
+    "gloss": "Individual continuous vertical layers of masonry units in a wall."
+   },
+   {
+    "term": "veneered",
+    "gloss": "Wall with a masonry facing attached to a separate structural backing."
+   },
+   {
+    "term": "bond beam",
+    "gloss": "Reinforced horizontal course in masonry that ties the wall together."
+   },
+   {
+    "term": "low-lift",
+    "gloss": "Grouting method filling masonry in short lifts as the wall is built."
+   },
+   {
+    "term": "high-lift",
+    "gloss": "Grouting method filling tall masonry sections in one or few pours after building."
+   },
+   {
+    "term": "arch action",
+    "gloss": "Tendency of masonry over an opening to span like an arch, redistributing load."
+   },
+   {
+    "term": "Platform framing",
+    "gloss": "Wood framing where each story is built as a platform for the next."
+   },
+   {
+    "term": "balloon framing",
+    "gloss": "Older wood framing with studs running continuously full building height."
+   },
+   {
+    "term": "building envelope",
+    "gloss": "The exterior shell separating conditioned interior from the outdoors."
+   },
+   {
+    "term": "through-building expansion joints",
+    "gloss": "Joints splitting the entire structure to accommodate movement."
+   },
+   {
+    "term": "through-wall expansion joints",
+    "gloss": "Joints in the wall accommodating thermal and moisture movement."
+   },
+   {
+    "term": "construction joints",
+    "gloss": "Planned stopping points between concrete or masonry placements."
+   }
+  ],
+  "35": [
+   {
+    "term": "suction (negative pressure)",
+    "gloss": "Outward wind pressure pulling on leeward walls and roofs."
+   },
+   {
+    "term": "Drift",
+    "gloss": "Lateral sway of a building under wind load."
+   },
+   {
+    "term": "Resonant/oscillating loads",
+    "gloss": "Vibratory wind loads that can build up when matching the building's natural frequency."
+   },
+   {
+    "term": "three-second peak gust",
+    "gloss": "Basis for design wind speed: peak gust averaged over three seconds."
+   },
+   {
+    "term": "gradient height",
+    "gloss": "Altitude above which terrain no longer slows wind speed."
+   },
+   {
+    "term": "Lateral force distribution",
+    "gloss": "How horizontal loads are shared among a building's resisting elements."
+   },
+   {
+    "term": "diaphragms",
+    "gloss": "Floor or roof planes that carry lateral loads to vertical resisting elements."
+   },
+   {
+    "term": "shear walls",
+    "gloss": "Rigid walls resisting in-plane lateral forces from wind or earthquake."
+   },
+   {
+    "term": "bents",
+    "gloss": "Rigid frames in one plane that resist lateral loads."
+   },
+   {
+    "term": "chords",
+    "gloss": "Edge members of a diaphragm that resist tension and compression from bending."
+   },
+   {
+    "term": "moment-resisting frame",
+    "gloss": "Frame resisting lateral loads through rigid beam-column joints."
+   },
+   {
+    "term": "knee bracing",
+    "gloss": "Diagonal braces at beam-column corners that stiffen the frame."
+   },
+   {
+    "term": "X-brace and K-brace (chevron)",
+    "gloss": "Diagonal bracing patterns that resist lateral loads in steel frames."
+   },
+   {
+    "term": "portal frame",
+    "gloss": "Simple rigid frame of two columns and a beam resisting lateral load."
+   },
+   {
+    "term": "framed tube",
+    "gloss": "Tall-building system using closely spaced perimeter columns acting as a tube."
+   },
+   {
+    "term": "trussed tube",
+    "gloss": "Framed tube stiffened with large diagonal bracing on the exterior."
+   }
+  ],
+  "36": [
+   {
+    "term": "equivalent lateral force",
+    "gloss": "Seismic analysis that represents earthquake effects as static horizontal forces."
+   },
+   {
+    "term": "dynamic analysis",
+    "gloss": "Seismic analysis modeling a structure's actual vibration response over time."
+   },
+   {
+    "term": "hypocenter",
+    "gloss": "Underground point where an earthquake rupture originates."
+   },
+   {
+    "term": "epicenter",
+    "gloss": "Point on the ground surface directly above an earthquake's hypocenter."
+   },
+   {
+    "term": "Richter scale",
+    "gloss": "Logarithmic scale measuring an earthquake's energy magnitude."
+   },
+   {
+    "term": "modified Mercalli intensity scale",
+    "gloss": "Scale rating earthquake severity by observed shaking and damage."
+   },
+   {
+    "term": "strong motion accelerographs",
+    "gloss": "Instruments recording ground acceleration during strong earthquakes."
+   },
+   {
+    "term": "natural period",
+    "gloss": "Time a structure takes to complete one full cycle of free vibration."
+   },
+   {
+    "term": "Ductility",
+    "gloss": "Ability of a structure to deform substantially without fracturing, absorbing seismic energy."
+   },
+   {
+    "term": "bearing wall system",
+    "gloss": "Seismic system where walls carry both gravity and lateral loads."
+   },
+   {
+    "term": "building frame system",
+    "gloss": "Seismic system with a frame for gravity and separate shear walls or braces for lateral loads."
+   },
+   {
+    "term": "dual system",
+    "gloss": "Seismic system combining moment frames with shear walls or braced frames."
+   },
+   {
+    "term": "center of rigidity",
+    "gloss": "Point through which lateral load causes no twisting of the structure."
+   },
+   {
+    "term": "accidental torsion",
+    "gloss": "Code-required added twisting allowance for uncertainty in mass location."
+   },
+   {
+    "term": "reentrant corners",
+    "gloss": "Inside corners in irregular plans that concentrate seismic stresses."
+   },
+   {
+    "term": "discontinuous shear wall",
+    "gloss": "Shear wall that stops short of the foundation, creating a weak point."
+   },
+   {
+    "term": "soft story",
+    "gloss": "Floor much less stiff than those above, vulnerable in earthquakes."
+   },
+   {
+    "term": "overturning moment",
+    "gloss": "Tendency of lateral force to tip a building about its base."
+   }
+  ],
+  "37": [
+   {
+    "term": "benchmark",
+    "gloss": "Fixed reference point of known elevation used to set building heights."
+   },
+   {
+    "term": "datum",
+    "gloss": "Established reference level from which elevations and measurements are taken."
+   },
+   {
+    "term": "survey control points",
+    "gloss": "Surveyed markers of known position used to lay out the project."
+   },
+   {
+    "term": "reflected ceiling plans",
+    "gloss": "Drawings showing the ceiling as if mirrored on the floor, for lights and fixtures."
+   },
+   {
+    "term": "home run",
+    "gloss": "Electrical circuit wiring running directly from a device back to the panel."
+   },
+   {
+    "term": "IECC",
+    "gloss": "International Energy Conservation Code governing building energy performance."
+   }
+  ],
+  "38": [
+   {
+    "term": "weep holes",
+    "gloss": "Small openings letting trapped water drain out of a wall cavity."
+   },
+   {
+    "term": "heat bridges",
+    "gloss": "Conductive paths through insulation that lose heat and risk condensation."
+   }
+  ],
+  "39": [
+   {
+    "term": "United States National CAD Standard (NCS)",
+    "gloss": "National standard unifying CAD drawing organization, layering, and graphics."
+   },
+   {
+    "term": "Uniform Drawing System (UDS)",
+    "gloss": "Component of the NCS standardizing sheet organization and drawing conventions."
+   },
+   {
+    "term": "National BIM Standard—United States (NBIMS-US)",
+    "gloss": "Standard guiding building information modeling practices and data exchange."
+   },
+   {
+    "term": "title block",
+    "gloss": "Bordered area on each sheet listing project, sheet, and firm information."
+   },
+   {
+    "term": "revisions column",
+    "gloss": "Area on a sheet logging dated changes made after issue."
+   },
+   {
+    "term": "key plan",
+    "gloss": "Small overall diagram showing which portion a detailed sheet covers."
+   },
+   {
+    "term": "keynote",
+    "gloss": "Coded note referencing a standardized item description on the drawings."
+   },
+   {
+    "term": "additional service",
+    "gloss": "Work beyond the basic scope of an architect's contract, separately compensated."
+   },
+   {
+    "term": "AIA Document B101",
+    "gloss": "Standard owner-architect agreement defining services and responsibilities."
+   }
+  ],
+  "40": [
+   {
+    "term": "project manual",
+    "gloss": "Bound volume containing bidding requirements, contract forms, conditions, and specifications."
+   },
+   {
+    "term": "bidding requirements",
+    "gloss": "Instructions and forms governing how contractors submit bids."
+   },
+   {
+    "term": "general and supplementary conditions",
+    "gloss": "Contract provisions defining rights, duties, and procedures of the parties."
+   },
+   {
+    "term": "technical specifications",
+    "gloss": "Written requirements for materials, products, and workmanship."
+   },
+   {
+    "term": "Master specifications",
+    "gloss": "Standardized template specifications edited for each project."
+   },
+   {
+    "term": "prescriptive (closed)",
+    "gloss": "Specification dictating exact products and methods, limiting contractor choice."
+   },
+   {
+    "term": "performance (open)",
+    "gloss": "Specification stating required results, leaving the means to the contractor."
+   },
+   {
+    "term": "proprietary",
+    "gloss": "Prescriptive spec naming specific manufacturers or products."
+   },
+   {
+    "term": "base bid with alternates",
+    "gloss": "Bid on a defined scope plus priced options to add or remove work."
+   },
+   {
+    "term": "descriptive",
+    "gloss": "Performance spec describing required properties without naming products."
+   },
+   {
+    "term": "reference standard",
+    "gloss": "Spec citing an industry standard to define required quality."
+   },
+   {
+    "term": "MasterFormat",
+    "gloss": "CSI system organizing specifications into numbered divisions by work result."
+   },
+   {
+    "term": "SectionFormat",
+    "gloss": "CSI structure organizing each spec section into General, Products, and Execution."
+   },
+   {
+    "term": "safety data sheets (SDS)",
+    "gloss": "Documents detailing the hazards and handling of chemical products."
+   }
+  ],
+  "41": [
+   {
+    "term": "accessibility review",
+    "gloss": "Check of the design against disabled-access requirements."
+   },
+   {
+    "term": "ICC/ANSI A117.1",
+    "gloss": "Standard specifying accessible and usable building design requirements."
+   },
+   {
+    "term": "line-item methods",
+    "gloss": "Cost estimating by pricing each individual component of the work."
+   },
+   {
+    "term": "UniFormat",
+    "gloss": "System organizing cost estimates by building systems and assemblies."
+   },
+   {
+    "term": "design-bid-build",
+    "gloss": "Delivery method where design is completed, then bid, then built sequentially."
+   },
+   {
+    "term": "construction manager (CM)",
+    "gloss": "Firm advising on or managing construction, sometimes holding the trade contracts."
+   },
+   {
+    "term": "guaranteed maximum price",
+    "gloss": "Contract capping the owner's cost, with the contractor absorbing overruns."
+   },
+   {
+    "term": "integrated project delivery (IPD)",
+    "gloss": "Delivery method binding owner, architect, and builder in a shared-risk agreement."
+   },
+   {
+    "term": "contingency",
+    "gloss": "Money set aside in a budget to cover unforeseen costs."
+   },
+   {
+    "term": "value engineering",
+    "gloss": "Systematic review to cut cost while preserving required function and quality."
+   },
+   {
+    "term": "add/deduct alternates",
+    "gloss": "Priced options letting the owner add or remove scope to meet budget."
+   }
+  ]
+ }
 }
