@@ -227,6 +227,22 @@ figure img { display: block; width: 100%; height: auto;
   border: 1.5px solid var(--border); border-radius: 14px; }
 figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; font-style: italic; }
 
+/* Study figures: don't upscale small scanned crops; center; stack multi-part */
+.study figure {
+  margin: 20px 0 24px; text-align: center;
+}
+.study figure .figwrap { display: block; }
+.study figure img {
+  display: block; margin: 0 auto; width: auto; max-width: min(100%, 640px); height: auto;
+  background: var(--panel); border: 1.5px solid var(--border); border-radius: 12px;
+}
+.study figure img + img { margin-top: 10px; }
+.study figcaption {
+  font-family: var(--mono); font-size: 11.5px; letter-spacing: 0.02em;
+  color: var(--muted); margin-top: 10px; font-style: normal; text-align: center;
+}
+.study figcaption .fnum { color: var(--clay); text-transform: uppercase; letter-spacing: 0.06em; }
+
 .reset-btn {
   font-family: var(--sans); font-size: 14px;
   background: var(--panel); color: var(--ink);
