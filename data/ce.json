@@ -1,0 +1,355 @@
+{
+ "code": "CE",
+ "slug": "ce",
+ "title": "Construction & Evaluation",
+ "lede": "This division covers the architect's role from bidding and contractor selection through construction administration, payment certification, project closeout, commissioning, and post-occupancy evaluation.",
+ "study": "<h3>Project Delivery and Preconstruction Roles</h3>\n<p>The architect's preconstruction duties vary by delivery method. Know how each shifts responsibility for cost estimating and bidding.</p>\n<ul>\n<li><strong>Design-bid-build (DBB):</strong> Architect designs, documents, estimates cost, and assists with bidding. Governed by AIA B101 + A201. Architect's preconstruction work is mainly the bidding process.</li>\n<li><strong>CM as Adviser:</strong> AIA B132 (owner-architect), A132 (owner-contractor), A232 (general conditions). CM does cost estimating and scheduling; <strong>architect does NOT provide cost estimates</strong>. Multiple prime contractors allowed; no guaranteed maximum price (GMP); bidding or negotiation sets final cost.</li>\n<li><strong>CM as Constructor:</strong> AIA B133, used with A201. CM acts as the contractor. Basis of payment is cost-of-work-plus-fee, with or without a GMP. Architect assists owner in reviewing the CM's GMP/control estimate but is not responsible for finding errors in it.</li>\n<li><strong>Design-Build:</strong> AIA B143 (design-builder-architect). Services selected from a list; architect may provide design only, or also procurement/CA. Design-builder paid by stipulated sum, cost-plus-fee, or cost-plus-fee with GMP.</li>\n<li><strong>Integrated Project Delivery (IPD):</strong> AIA B195/A295 (transitional forms), multi-party agreements, or single-purpose entity. <strong>Architect's preconstruction role is the most limited</strong> because prime/major subs and vendors are already selected and priced. Preconstruction = agency review (AHJ code check) + buyout.</li>\n</ul>\n\n<h3>Bidding Procedures (DBB)</h3>\n<ul>\n<li><strong>Prequalification:</strong> Based on financial qualifications, personnel, experience, references, firm size, bonding capability. Public-work prequalification usually based on financial assets and firm size.</li>\n<li><strong>Advertisement for bids</strong> = open bidding; <strong>invitation to bid</strong> = prequalified bidders. Advertising usually required for public work.</li>\n<li><strong>Addendum:</strong> Written/graphic document issued by architect during bidding that modifies the bidding documents. Per A701, issued <strong>no later than 4 days (text also says four-to-five) prior to bid opening</strong>.</li>\n<li><strong>Substitution requests:</strong> Submit at least <strong>10 days</strong> before bid opening; bidder must prove merit; approval issued by addendum. No substitutions after contract award.</li>\n<li><strong>Interpretation requests:</strong> Bidder must submit written request to architect at least <strong>7 days</strong> before bid date.</li>\n<li><strong>Bid opening:</strong> Public work generally opened/read publicly. Late bids returned unopened. Architect prepares a bid log; should NOT announce apparent low bidder at opening. Award decision typically in 7-10 days, sent to all bidders.</li>\n<li><strong>Withdrawal:</strong> If a bidder shows a clerical/math error after opening, the bid may be withdrawn; next lowest bid is accepted.</li>\n</ul>\n\n<h3>Bidding Documents vs Contract Documents</h3>\n<ul>\n<li>Bidding documents are bound in the project manual but are <strong>NOT part of the contract documents</strong>. Includes advertisement/invitation, instructions to bidders (A701), bid forms, bid security, performance/payment bonds.</li>\n<li><strong>Bid security:</strong> Ensures the winner signs the contract; certified check, cashier's check, or bid bond; usually about <strong>5%</strong> of bid/estimated cost.</li>\n<li><strong>Performance bond:</strong> Surety guarantees project completion if contractor defaults. Mandatory on public work; advisable on private. Cost paid by owner (in construction price).</li>\n<li><strong>Labor and material payment bond:</strong> Protects owner from liens/claims by subs and suppliers if contractor defaults; used alongside the performance bond.</li>\n<li><strong>A305 Contractor's Qualification Statement:</strong> Sworn, notarized statement of contractor capabilities, submitted post-bid by low bidder.</li>\n</ul>\n\n<h3>Cost-Control Tools</h3>\n<ul>\n<li><strong>Alternate:</strong> Price for a variation from the base bid. <strong>Add alternate</strong> increases the bid; <strong>deduct alternate</strong> reduces it. Rarely lowers total cost much.</li>\n<li><strong>Unit price:</strong> Set cost per quantity (e.g., per sq ft of paving) when total quantity is unknown. Credit for deleted work usually less than the add price.</li>\n<li><strong>Allowance:</strong> Money set by architect for an item whose exact cost is unknown at bid; contractor adds handling/install/overhead/profit; reconciled by change order.</li>\n<li><strong>Value engineering (VE):</strong> Best used early; an additional service if owner hires a VE consultant (B204).</li>\n</ul>\n\n<h3>Construction Administration</h3>\n<ul>\n<li><strong>Communication channels (A201):</strong> Owner and contractor communicate <strong>through the architect</strong>; contractor-to-consultant through architect; architect-to-subs/suppliers through the contractor.</li>\n<li><strong>Site visits:</strong> Architect visits \"at intervals appropriate to the stage of the contractor's operations\" (no fixed interval in B101). Not responsible for means/methods or jobsite safety.</li>\n<li><strong>Field report:</strong> AIA G711. Copies to contractor and owner.</li>\n<li><strong>Uncovering work:</strong> If covered contrary to architect's request, contractor pays to uncover. If architect requests uncovering of properly-covered work and it conforms, <strong>owner pays (by change order)</strong>; if it doesn't conform, contractor pays (unless owner/separate contractor caused it).</li>\n<li><strong>Safety:</strong> Contractor is solely responsible. Architect reports violations in writing but must NOT suggest corrections (avoids assuming liability).</li>\n<li><strong>Field tests/inspections:</strong> Contractor arranges and pays for tests required by documents/law; gives architect timely notice. Additional tests beyond documents require written owner authorization, and owner pays. <strong>Special inspections (IBC):</strong> Architect prepares Statement of Special Inspections; owner engages an independent firm (not the contractor) and pays.</li>\n</ul>\n\n<h3>Changes in the Work</h3>\n<ul>\n<li><strong>Minor change (G710 ASI):</strong> No change in contract sum/time, consistent with documents; architect issues without owner/contractor approval.</li>\n<li><strong>Construction change directive (G714 CCD):</strong> Architect + owner sign (contractor need not); used when owner/contractor can't agree on price/time. Cost basis: lump sum, agreed unit prices, fixed/percentage fee, or architect's determination.</li>\n<li><strong>Change order:</strong> Signed by owner, architect, AND contractor. RFI = AIA G716.</li>\n</ul>\n\n<h3>Submittals and Payment</h3>\n<ul>\n<li><strong>Submittals</strong> (shop drawings, samples, product data) are NOT contract documents. GC reviews/coordinates before sending to architect. Architect reviews only for conformance to design intent; not responsible for dimensions/quantities/fabrication. Markings: approved / approved with changes / revise and resubmit / rejected. Action submittals need approval; informational submittals don't.</li>\n<li><strong>Applications for payment:</strong> Submitted notarized at least <strong>10 days</strong> before payment date; based on schedule of values. <strong>Retainage</strong> ~10% withheld. Architect certifies progress/quality, may withhold for defective work, liens, etc.</li>\n<li><strong>Final payment:</strong> After punch list and final inspection, architect issues final certificate; retainage released. Contractor submits affidavit of debts paid (G706), consent of surety (G707), insurance certificate (30 days' notice of cancellation), warranties, as-builts, certificate of occupancy.</li>\n</ul>\n\n<h3>Closeout, Commissioning, POE</h3>\n<ul>\n<li><strong>Substantial completion (G704):</strong> Work sufficiently complete for owner to occupy/use. Starts warranties, statute of limitations, liquidated-damages timing. Punch list created/maintained by the <strong>architect</strong>.</li>\n<li><strong>Claims:</strong> Written notice within <strong>21 days</strong>; go to the Initial Decision Maker (IDM, usually architect). IDM acts within 10 days. Mediation is a condition precedent to arbitration/litigation; mediation non-binding, arbitration binding (no appeal).</li>\n<li><strong>Commissioning:</strong> Verifies systems perform as designed; expands TAB. OPR → BOD documents. Best done by independent third-party agent (CxP). Energy-system commissioning is a LEED prerequisite. AIA B211.</li>\n<li><strong>POE:</strong> Review typically 3-6 months after occupancy; NOT a standard service; usually done at architect's expense for the firm's benefit. Use G802 to add it (keeps statute of limitations on substantial-completion date).</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "Addendum",
+   "def": "A written or graphic document issued by the architect during bidding that modifies or interprets the bidding documents; per A701 it must be issued no later than 4-5 days before bid opening."
+  },
+  {
+   "term": "Bid security",
+   "def": "A certified check, cashier's check, or bid bond (usually ~5% of the bid) ensuring the successful bidder will enter into the contract; forfeited to cover the gap to the next bidder if the winner backs out."
+  },
+  {
+   "term": "Performance bond",
+   "def": "A surety's guarantee that the project will be completed if the contractor defaults; mandatory on public work, cost paid by the owner within the construction price."
+  },
+  {
+   "term": "Labor and material payment bond",
+   "def": "A surety bond protecting the owner against liens and claims by subcontractors and suppliers if the contractor defaults on paying them."
+  },
+  {
+   "term": "Add vs deduct alternate",
+   "def": "An alternate is a price for a variation from the base bid; an add alternate increases the base bid, a deduct alternate reduces it."
+  },
+  {
+   "term": "Allowance",
+   "def": "A set amount of money established by the architect for an item whose exact cost is unknown at bid time; the contractor adds handling, installation, overhead, and profit, with reconciliation by change order."
+  },
+  {
+   "term": "Unit price",
+   "def": "A set cost per quantity of work (e.g., per square foot) used to price changes when the full quantity is unknown at bidding; deletion credits are usually less than addition costs."
+  },
+  {
+   "term": "Construction change directive (CCD, G714)",
+   "def": "A written order signed by the architect and owner (not necessarily the contractor) directing a change before agreement on cost/time; used when owner and contractor cannot agree."
+  },
+  {
+   "term": "Minor change in the work (G710 ASI)",
+   "def": "A change with no effect on contract sum or time and consistent with the documents, which the architect may order without owner or contractor approval."
+  },
+  {
+   "term": "Retainage",
+   "def": "A portion (typically about 10%) withheld from each progress payment to give the owner leverage to ensure completion and cover potential lien claims; released at or near completion."
+  },
+  {
+   "term": "Substantial completion (G704)",
+   "def": "The point at which work is sufficiently complete for the owner to occupy or use it for its intended purpose; triggers warranties, the statute of limitations, and liquidated-damages timing."
+  },
+  {
+   "term": "Initial Decision Maker (IDM)",
+   "def": "The party (usually the architect, unless a third party is named) who first reviews owner/contractor claims; claims must be filed within 21 days and the IDM acts within 10 days of receipt."
+  },
+  {
+   "term": "Building commissioning",
+   "def": "The process of verifying and documenting that building systems perform as designed; expands on testing-adjusting-balancing, ideally run by an independent third-party CxP, and is a LEED prerequisite for energy systems."
+  },
+  {
+   "term": "Post-occupancy evaluation (POE)",
+   "def": "A review of a completed building typically 3-6 months after occupancy; not a standard service, usually performed at the architect's expense for the firm's benefit; G802 can add it to the agreement."
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "With which kind of project delivery method are the architect's duties and responsibilities during preconstruction most limited?",
+   "options": [
+    "construction manager as adviser",
+    "design-bid-build",
+    "design-build",
+    "integrated project delivery"
+   ],
+   "answer": 3,
+   "explanation": "When the integrated project delivery method is used, the architect's responsibilities are more limited than in the other three methods because the bidding or negotiation for large portions of the work has already been done. The architect is still responsible for working with permitting agencies to ensure code compliance, answering questions from subcontractors and vendors bidding for relatively small portions of the work, and reviewing prefabrication studies."
+  },
+  {
+   "source": "manual",
+   "q": "In addition to making a base bid for a project as specified, each contractor is asked to state how much less his or her bid will be if eight large twin windows shown in the plans and elevations are replaced with smaller casement windows. This is an example of the use of",
+   "options": [
+    "add alternates",
+    "allowances",
+    "deduct alternates",
+    "reduction"
+   ],
+   "answer": 2,
+   "explanation": "A request that the contractor supply, in addition to a base bid on the project as specified, a price for some variation, such as a change in materials or in some component of construction, is called an alternate. When the alternate will lead to a reduction in the bid, it is a deduct alternate."
+  },
+  {
+   "source": "manual",
+   "q": "During construction, the architect is obligated to visit the site to keep the client informed about the progress and quality of the work. According to the basic provisions of AIA Document B101, these visits must occur",
+   "options": [
+    "every week",
+    "every two weeks",
+    "as appropriate to the stage of the contractor's operations",
+    "only if they have been written into the agreement as additional services"
+   ],
+   "answer": 2,
+   "explanation": "Site visits are part of the basic services of contract administration, but no specific time interval for them is given in the contract. AIA Document B101 states that the architect shall visit the site at intervals appropriate to the stage of the contractor's operations or as agreed by the owner and architect."
+  },
+  {
+   "source": "manual",
+   "q": "An architect suspects that blocking has been installed in the wrong location and asks that a portion of the work be uncovered. When the drywall is removed, the blocking is found to be in the correct location. Who is responsible for paying for the removal and replacement of the portion of the wall?",
+   "options": [
+    "architect",
+    "owner",
+    "contractor",
+    "architect and owner should split the cost"
+   ],
+   "answer": 1,
+   "explanation": "The owner is responsible for paying for uncovering and rebuilding the wall. Presumably, the architect requested that the drywall be removed because there was a reason to suspect that the construction was in error and the architect was protecting the owner's interests. If the blocking had been in the wrong location, the contractor would be responsible for the cost of uncovering and repairing the work."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following is the contractor NOT solely responsible for?",
+   "options": [
+    "field reports to the owner",
+    "selection of subcontractors",
+    "scaffolding",
+    "reviewing claims of subcontractors"
+   ],
+   "answer": 0,
+   "explanation": "Field reports are the responsibility of the architect. Scaffolding is part of the means of construction, which is the contractor's responsibility. Selection of subcontractors is subject to the approval of both the architect and the owner. If a subcontractor makes a claim to the contractor, the contractor in turn makes a claim to the owner that is reviewed by the architect."
+  },
+  {
+   "source": "manual",
+   "q": "A pressure test on plumbing supply piping required by the specifications reveals a leak in the system. According to AIA Document A201, the responsibility for fixing the leak and paying for a follow-up test rests with the",
+   "options": [
+    "owner",
+    "contractor",
+    "plumbing subcontractor",
+    "owner and contractor jointly"
+   ],
+   "answer": 1,
+   "explanation": "AIA Document A201, Sec. 13.5.3, requires the contractor to be responsible for all costs made necessary by failures, including costs of repeated tests."
+  },
+  {
+   "source": "manual",
+   "q": "The punch list is created and maintained by the",
+   "options": [
+    "architect",
+    "authority having jurisdiction",
+    "contractor",
+    "owner"
+   ],
+   "answer": 0,
+   "explanation": "The punch list is a list of items still needing completion. It is created and maintained by the architect."
+  },
+  {
+   "source": "manual",
+   "q": "In most cases, the person responsible for coordinating the process of commissioning a large building should be",
+   "options": [
+    "the architect",
+    "the constructor",
+    "the owner",
+    "a third-party agent"
+   ],
+   "answer": 3,
+   "explanation": "Commissioning a large building can be a complicated process, and in most cases it should be done by an independent, third-party agent."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following statements about post-occupancy evaluations (POEs) is true?",
+   "options": [
+    "typically made three to six months after occupancy",
+    "a standard part of an architect's services",
+    "typically paid for by the client",
+    "performed for the benefit of the client, not the architect"
+   ],
+   "answer": 0,
+   "explanation": "A post-occupancy evaluation is a review of a completed project, typically made three to six months after occupancy. However, it is not a standard part of an architect's services. It is most often performed at the architect's expense for the benefit of the architectural firm."
+  },
+  {
+   "source": "extra",
+   "q": "Under the design-bid-build delivery method, which document establishes the general conditions of the contract between the owner and contractor?",
+   "options": [
+    "AIA Document B101",
+    "AIA Document A201",
+    "AIA Document A305",
+    "AIA Document A701"
+   ],
+   "answer": 1,
+   "explanation": "AIA Document A201, General Conditions of the Contract for Construction, establishes the contractual relationships and responsibilities of the parties. B101 is the owner-architect agreement, A305 is the contractor's qualification statement, and A701 is the instructions to bidders."
+  },
+  {
+   "source": "extra",
+   "q": "A bidder wishes to propose a substitution for a specified product. According to AIA Document A701, the request for approval of the substitution must be submitted at least",
+   "options": [
+    "4 days prior to bid opening",
+    "7 days prior to bid opening",
+    "10 days prior to bid opening",
+    "21 days prior to bid opening"
+   ],
+   "answer": 2,
+   "explanation": "A bidder must submit a request for approval of a proposed substitution at least 10 days prior to the bid opening date, with complete backup information proving the substitution's merit. (Addenda must be issued no later than 4 days before opening, and interpretation requests must be made at least 7 days before the bid date.)"
+  },
+  {
+   "source": "extra",
+   "q": "During construction, the contract sum and time are NOT being modified and the change is consistent with the contract documents. Which instrument should the architect use?",
+   "options": [
+    "change order signed by all three parties",
+    "construction change directive",
+    "minor change in the work (architect's supplemental instructions)",
+    "addendum"
+   ],
+   "answer": 2,
+   "explanation": "When a change does not modify the contract sum or time and is consistent with the contract documents, the architect may issue a minor change in the work, using AIA Document G710 (ASI), without the approval of the owner or contractor."
+  },
+  {
+   "source": "extra",
+   "q": "On a project requiring IBC special inspections, who is responsible for engaging the independent special inspection firm and paying for the inspections?",
+   "options": [
+    "the contractor, who arranges and pays as with ordinary required tests",
+    "the owner (or architect as owner's agent), who engages a qualified independent firm and pays",
+    "the architect, who must perform the inspections personally",
+    "the code official, who selects and pays the inspector"
+   ],
+   "answer": 1,
+   "explanation": "The IBC requires the architect to develop a Statement of Special Inspections for the code official's approval, but the owner (or the architect as the owner's agent) must engage a qualified, independent special inspection firm (not the contractor) and pay for the services."
+  },
+  {
+   "source": "extra",
+   "q": "What is the typical amount of retainage withheld from a contractor's progress payments?",
+   "options": [
+    "about 5% of the application amount",
+    "about 10% of the total contract sum",
+    "about 15% of materials stored",
+    "about 25% until substantial completion"
+   ],
+   "answer": 1,
+   "explanation": "Retainage is usually about 10% of the total contract sum, withheld from each application to give the owner leverage to ensure completion and to help satisfy lien claims. It may be reduced as the project nears completion."
+  },
+  {
+   "source": "extra",
+   "q": "Under AIA Document A201, communications between the contractor and the architect's design consultants should normally pass through the",
+   "options": [
+    "owner",
+    "architect",
+    "contractor's project manager",
+    "construction manager"
+   ],
+   "answer": 1,
+   "explanation": "During construction administration, the owner and contractor communicate through the architect, and communications between the contractor and the design consultants should also go through the architect. Communications between the architect and subcontractors/suppliers go through the contractor."
+  },
+  {
+   "source": "extra",
+   "q": "A contractor wants to file a claim for a concealed subsurface condition discovered during excavation. According to the General Conditions, the claim must be made within",
+   "options": [
+    "7 days from first discovery",
+    "10 days from first discovery",
+    "21 days from first discovery",
+    "30 days from first discovery"
+   ],
+   "answer": 2,
+   "explanation": "Claims, including those for concealed or unknown conditions, must be made within 21 days from first discovery (or from when the claimant first recognized the problem)."
+  },
+  {
+   "source": "extra",
+   "q": "Which statement best distinguishes the CM as adviser from the CM as constructor delivery method?",
+   "options": [
+    "The CM as adviser sets a guaranteed maximum price; the CM as constructor does not",
+    "The CM as adviser may use multiple prime contractors and sets no GMP; bidding or negotiation determines the final cost",
+    "Under CM as adviser the architect provides cost estimates; under CM as constructor the CM does",
+    "Both methods prohibit competitive bidding"
+   ],
+   "answer": 1,
+   "explanation": "With the CM as adviser, multiple prime contractors may be used, there is no guaranteed maximum price set by the CM, and bidding or negotiation is used to set the final cost. The CM as constructor essentially serves as the contractor and may provide a GMP. In both, the architect does not provide cost estimates."
+  },
+  {
+   "source": "extra",
+   "q": "An architect observes an obvious safety violation on the jobsite. What is the architect's proper course of action?",
+   "options": [
+    "Direct the contractor on how to correct the violation immediately",
+    "Notify both the contractor and owner in writing but not suggest how to correct it",
+    "Stop the work and notify the building official",
+    "Take no action because safety is solely the contractor's concern"
+   ],
+   "answer": 1,
+   "explanation": "The contractor is solely responsible for jobsite safety. The architect should call obvious violations to the attention of the contractor and owner and follow up in writing, but should not suggest how to correct them, because doing so could create legal liability for the architect."
+  },
+  {
+   "source": "extra",
+   "q": "A contractor installs a vinyl wall fabric from a different manufacturer than specified, but it is essentially the same color, weight, and performance. The architect finds it acceptable. What must still happen?",
+   "options": [
+    "The work must be removed and replaced at the contractor's expense",
+    "The deviation must be noted on the field report, and the owner may request a credit if the product is less expensive",
+    "A change order must increase the contract sum",
+    "The architect must reject the work because it does not match the specification"
+   ],
+   "answer": 1,
+   "explanation": "The architect may accept nonconforming work with the owner's approval, but the deviation must still be noted on the field report. If the installed product is less expensive than specified, the owner may request a credit; if more expensive due to the contractor's error or an unapproved substitution, the contractor bears the cost."
+  },
+  {
+   "source": "extra",
+   "q": "Under the General Conditions, which dispute-resolution step is a condition precedent to arbitration or litigation?",
+   "options": [
+    "the initial decision maker's ruling",
+    "mediation",
+    "a formal jobsite meeting",
+    "direct negotiation between attorneys"
+   ],
+   "answer": 1,
+   "explanation": "After the IDM's decision, mediation is a condition precedent to binding dispute resolution such as arbitration or litigation. Mediation is non-binding; arbitration is binding and cannot be appealed."
+  },
+  {
+   "source": "extra",
+   "q": "The owner's project requirements (OPR) developed during commissioning are translated into which document during design?",
+   "options": [
+    "commissioning plan",
+    "basis of design (BOD)",
+    "commissioning report",
+    "construction checklist"
+   ],
+   "answer": 1,
+   "explanation": "The OPR is a summary of critical planning requirements and owner expectations; it is developed into a basis of design (BOD) document during design, which explains technically how the OPR have been satisfied for systems selection, integration, and sequence of operations."
+  },
+  {
+   "source": "extra",
+   "q": "Before issuing the final certificate for payment, the architect must receive an insurance certificate showing that required insurance will not be canceled or allowed to expire without at least how many days' written notice to the owner?",
+   "options": [
+    "10 days",
+    "21 days",
+    "30 days",
+    "60 days"
+   ],
+   "answer": 2,
+   "explanation": "The contractor must furnish a certificate showing that insurance required to remain in force after final payment will not be canceled or allowed to expire without at least 30 days' written notice to the owner."
+  },
+  {
+   "source": "extra",
+   "q": "When a construction change directive involves a cost adjustment and the contractor disagrees with the architect's proposed basis, how is the adjustment determined?",
+   "options": [
+    "The owner unilaterally sets the price",
+    "The architect determines it based on reasonable expenditures for labor and materials plus related costs and profit",
+    "The contractor's stated price governs automatically",
+    "The change is voided until a change order is signed"
+   ],
+   "answer": 1,
+   "explanation": "If the contractor disagrees with the architect's proposed basis, the architect determines the appropriate adjustment based on reasonable expenditures for additional labor and materials and savings from deleted work, including benefits, equipment rental, bonds/insurance, field supervision, permit fees, and reasonable contractor profit."
+  },
+  {
+   "source": "extra",
+   "q": "Which document is used to add a post-occupancy evaluation to an existing agreement so that the statute of limitations still begins at substantial completion?",
+   "options": [
+    "AIA Document G704",
+    "AIA Document G802",
+    "AIA Document B211",
+    "AIA Document G706"
+   ],
+   "answer": 1,
+   "explanation": "AIA Document G802, Amendment to the Professional Services Agreement, adds POE services to the original agreement, so the statute of limitations begins on the date of substantial completion rather than the later POE date. G704 is the certificate of substantial completion, B211 is commissioning services, and G706 is the contractor's affidavit of payment of debts."
+  }
+ ]
+}

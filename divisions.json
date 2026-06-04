@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "pcm",
+    "code": "PcM",
+    "title": "Practice Management",
+    "blurb": "Running an architecture practice — business structure, finances, HR, risk, and professional/ethical standards.",
+    "manual_count": 9,
+    "extra_count": 16
+  },
+  {
+    "slug": "pjm",
+    "code": "PjM",
+    "title": "Project Management",
+    "blurb": "Managing a project from agreement to closeout — contracts, teams, schedules, quality control, and communication.",
+    "manual_count": 9,
+    "extra_count": 15
+  },
+  {
+    "slug": "ce",
+    "code": "CE",
+    "title": "Construction & Evaluation",
+    "blurb": "Bidding and negotiation, the construction phase, contract administration, and post-occupancy evaluation.",
+    "manual_count": 9,
+    "extra_count": 15
+  },
+  {
+    "slug": "pa",
+    "code": "PA",
+    "title": "Programming & Analysis",
+    "blurb": "Project criteria, site and building analysis, codes and zoning, and programming a project's needs.",
+    "manual_count": 17,
+    "extra_count": 15
+  },
+  {
+    "slug": "ppd",
+    "code": "PPD",
+    "title": "Project Planning & Design",
+    "blurb": "Schematic design — building systems, materials, environmental and code requirements, and design integration.",
+    "manual_count": 22,
+    "extra_count": 15
+  },
+  {
+    "slug": "pdd",
+    "code": "PDD",
+    "title": "Project Development & Documentation",
+    "blurb": "Developing the design into construction documents — detailing, systems integration, materials, and specifications.",
+    "manual_count": 7,
+    "extra_count": 20
+  }
+]

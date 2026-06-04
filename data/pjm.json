@@ -1,0 +1,371 @@
+{
+ "code": "PjM",
+ "slug": "pjm",
+ "title": "Project Management",
+ "lede": "This division covers how an architect plans, schedules, staffs, monitors, and executes a project, plus the AIA contract documents that define the legal relationships and responsibilities among owner, architect, contractor, and consultants.",
+ "study": "<h3>Project Management Role &amp; Team</h3>\n<p>The <strong>project manager (PM)</strong> coordinates all tasks from start to finish: planning, scheduling, monitoring, coordinating/directing, documenting, closing out, and following up. The PM is the central link between principals and the project team and the contact for governmental/regulatory agencies.</p>\n<ul>\n<li><strong>Partnering</strong> is an alternative to single-PM control: owner, architect, contractor, and vendors all share in decision-making — better communication but harder day-to-day management.</li>\n<li>Two teams exist: the <strong>overall team</strong> (architect, consultants, owner, possibly CM/contractor/subs) and the <strong>in-house team</strong> assembled in the architect's office.</li>\n<li>Consultant selection factors: <strong>past working relationships (most important)</strong>, needed expertise, staff availability, fee proposal (usually not deciding factors).</li>\n<li>Team-assembly factors: project type/complexity, size, staff availability, experience levels, billing rates, personalities.</li>\n</ul>\n\n<h3>Scheduling Tools</h3>\n<ul>\n<li><strong>Bar / Gantt chart</strong>: simpler and more common; tasks listed chronologically on the vertical axis, time on horizontal; horizontal bars per task; arrows show <strong>dependencies</strong>. Good for any project size.</li>\n<li><strong>Critical Path Method (CPM)</strong>: used more for construction. Shows task sequence, duration, earliest/latest start and finish. <strong>Critical path</strong> = sequence of critical tasks that must start/finish on time or the whole project slips. <strong>Float</strong> = max time a noncritical task can be delayed/extended without delaying overall completion. <strong>Dummies</strong> (dashed arrows) show dependencies, have no duration, give each activity a unique start/end number.</li>\n</ul>\n\n<h3>Work Plan &amp; Fees</h3>\n<p>A <strong>work plan</strong> (a.k.a. <strong>fee projection</strong>) breaks the project into tasks, assigns staff/resources, and allocates time and fees. It includes scope of services, task breakdown, dependencies, milestones, staffing, time/fee allocation, and consultant work.</p>\n<ul>\n<li><strong>Top-down</strong>: estimate total fee (rules of thumb + historical data), subtract profit/overhead/consultants/expenses/contingency to find direct-labor fee, then allocate by phase percentage.</li>\n<li>Traditional design-bid-build phase split of project budget: <strong>SD 15%, DD 20%, CD 40%, bidding 5%, CA 20%</strong>.</li>\n<li>Consultants' fees example ≈ <strong>35%</strong> of total fee for some building types.</li>\n<li><strong>Bottom-up</strong>: list tasks, estimate hours, assign staff billing rates; <strong>more accurate</strong>. Usually both are done and compared.</li>\n<li><strong>Project perfection syndrome</strong>: chasing quality beyond contractual/office standards; e.g., going from 80% to 90% takes half again the time used to reach 80%. PM must decide if extra time/fee is justified.</li>\n</ul>\n\n<h3>Compensation Methods (Architect)</h3>\n<ul>\n<li><strong>Stipulated sum (fixed fee)</strong> — usually paid monthly by % completion of the five phases.</li>\n<li><strong>Cost plus fee</strong> — actual expenses + profit; variations: multiple of direct personnel expense, multiple of direct salary (net multiplier), hourly billing rates (multiplier built in).</li>\n<li><strong>Percentage of construction cost</strong>; <strong>unit cost</strong> (per sq ft, per house — good for repetition).</li>\n<li><strong>Reimbursable expenses</strong> (separate from fee): postage, reproductions, travel, project-specific communication, project websites, project insurance, renderings, models.</li>\n</ul>\n\n<h3>AIA Owner-Architect Agreement (B101)</h3>\n<ul>\n<li><strong>Basic services</strong> = the five phases (SD, DD, CD, bidding/negotiation, CA). <strong>Additional services</strong> (extra compensation) = programming, BIM, LEED certification, post-occupancy evaluation, etc.</li>\n<li><strong>Standard of care</strong>: skill/care ordinarily provided by architects in similar locations/circumstances.</li>\n<li>If low bid exceeds budget, owner has five options: increase budget, rebid/renegotiate, terminate, revise scope/quality, or another mutually acceptable alternative. If owner revises, <strong>architect modifies documents without additional compensation</strong> (Sec. 6.7).</li>\n<li><strong>Instruments of service</strong> owned by architect/consultants; owner gets a license to use them. <strong>Waiver of consequential damages</strong>. Architect not responsible for hazardous materials.</li>\n<li>Causes of action: not more than <strong>10 years</strong> after substantial completion. <strong>Termination</strong>: 7 days' written notice (incl. owner's termination for convenience).</li>\n<li>Dispute resolution: <strong>mediation first</strong> (AAA rules); no binding proceeding before <strong>60 days</strong> from mediation request; then arbitration/litigation as specified.</li>\n</ul>\n\n<h3>AIA Owner-Contractor Agreement (A101) &amp; General Conditions (A201)</h3>\n<ul>\n<li><strong>Contract documents</strong>: agreement, conditions (general/supplementary/special), drawings, specifications, addenda issued before execution, modifications after execution. <strong>NOT</strong> included: bidding documents, contractor's bid form, the program.</li>\n<li><strong>Substantial completion</strong>: work sufficiently complete that owner can occupy/use for intended purpose.</li>\n<li><strong>Liquidated damages</strong>: per-day fee for lateness; must reflect realistic losses. A <strong>penalty</strong> clause needs a matching <strong>bonus</strong> or it's unenforceable.</li>\n<li><strong>Progress payments</strong> based on <strong>schedule of values</strong>; <strong>retainage</strong> usually <strong>10%</strong> held until completion. Stored materials need written proof/secure insured location.</li>\n<li><strong>Changes</strong>: <strong>change order</strong> (owner+contractor+architect sign); <strong>construction change directive</strong> (owner+architect only, contractor may disagree); <strong>minor change</strong> (architect alone, no cost/time impact).</li>\n<li>Architect: visits site regularly (not continuous/exhaustive), rejects nonconforming work, <strong>does not control means/methods or safety</strong>, cannot stop the work (notifies owner+contractor instead). Aesthetic decisions are final.</li>\n<li><strong>Claims</strong>: written notice within <strong>21 days</strong> of event/discovery to other party and IDM; IDM acts within <strong>10 days</strong>. Concealed conditions: notify within <strong>21 days</strong>. Contractor may terminate if work stops >30 days, or delayed 120 days in any 365.</li>\n<li><strong>Mechanic's lien</strong>: claim against property for unpaid debt; owner protected via lien waivers/affidavits before final payment.</li>\n<li><strong>IDM</strong> = initial decision maker (usually the architect).</li>\n</ul>\n\n<h3>Project Execution &amp; Quality Control</h3>\n<ul>\n<li>Monitor fees/time with the work plan; compare weekly timesheets (record in <strong>15-minute increments</strong>) to budget. <strong>Scope creep</strong> = uncontrolled additions to agreed services; require written approval and additional compensation.</li>\n<li><strong>QC goals</strong>: meet client expectations, provide standard of care, reduce risk/liability. Two methods: <strong>process</strong> (do it right first time) and <strong>checking</strong> (verify before delivery).</li>\n<li>Techniques: programming, checklists, process-based systems (BIM clash detection), quality management meetings, staffing, <strong>quality circles</strong> (6–10 voluntary members, weekly ~1 hr, same work group), corporate knowledge, standard details, master specs.</li>\n<li><strong>Contemporaneous documentation</strong> recorded at/shortly after the event; the <strong>business records exception</strong> keeps it from being excluded as <strong>hearsay</strong>.</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "Project Manager (PM)",
+   "def": "The person who coordinates all project tasks from start to finish — planning, scheduling, monitoring, documenting, closeout, and follow-up — and serves as the central link among principals, team, client, and agencies."
+  },
+  {
+   "term": "Partnering",
+   "def": "A project management method in which stakeholders (architect, owner, contractor, vendors) share in decision-making and responsibility, improving communication but complicating day-to-day management."
+  },
+  {
+   "term": "Bar (Gantt) Chart",
+   "def": "The simpler, more common scheduling tool: tasks listed chronologically on the vertical axis, time on the horizontal, with horizontal bars per task and arrows showing dependencies."
+  },
+  {
+   "term": "Critical Path Method (CPM)",
+   "def": "A scheduling tool (used mostly for construction) showing task sequence, durations, and earliest/latest start and finish times; the critical path is the chain of tasks that must stay on time or the whole project slips."
+  },
+  {
+   "term": "Float",
+   "def": "The maximum time a noncritical task can be delayed or extended before it delays overall project completion."
+  },
+  {
+   "term": "Work Plan / Fee Projection",
+   "def": "A detailed schedule that breaks the project into tasks, assigns staff and resources, and allocates time and fees to each task and phase."
+  },
+  {
+   "term": "Project Perfection Syndrome",
+   "def": "The tendency to keep refining a project beyond contractual and office quality standards, where each increment of quality requires disproportionately more time and fee."
+  },
+  {
+   "term": "Standard of Care",
+   "def": "The level of professional skill and care ordinarily provided by architects practicing in similar locations under similar circumstances, as required by AIA B101 Article 2."
+  },
+  {
+   "term": "Instruments of Service",
+   "def": "Drawings, specifications, and other documents whose authors/owners are the architect and consultants; the owner receives only a license to use them for the project."
+  },
+  {
+   "term": "Substantial Completion",
+   "def": "The stage at which the work (or a designated portion) is sufficiently complete that the owner can occupy or use it for its intended purpose per the contract documents."
+  },
+  {
+   "term": "Liquidated Damages",
+   "def": "Pre-agreed per-day fees the contractor pays the owner for late completion; must represent reasonable expected losses, and a penalty clause requires a matching bonus to be enforceable."
+  },
+  {
+   "term": "Retainage",
+   "def": "A percentage of each progress payment (usually 10%) withheld from the contractor until final completion of the work."
+  },
+  {
+   "term": "Construction Change Directive (CCD)",
+   "def": "A change instrument requiring agreement only between owner and architect; it orders the contractor to proceed even without agreement on cost/time, later finalized by a change order."
+  },
+  {
+   "term": "Initial Decision Maker (IDM)",
+   "def": "The person named in the agreement (usually the architect) to render initial decisions on claims and certify termination before disputes proceed to mediation."
+  },
+  {
+   "term": "Mechanic's Lien",
+   "def": "A claim against an owner's property to satisfy an unpaid debt to an architect, contractor, or supplier; the property cannot be sold or transferred until the lien is cleared or bonded."
+  },
+  {
+   "term": "Quality Circle",
+   "def": "A voluntary group of 6–10 employees from the same work group that meets about weekly for an hour to identify and solve quality/problem areas."
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "A project manager has been assigned to the construction of a new office building using the design-build project delivery method. The site has been fully designed by a landscape architect except for utilities. The contractor determines that the building systems will use design-build subcontractors. Which team members must the project manager include as consultants and staff to complete the project? (Choose the four that apply.)",
+   "options": [
+    "specification writer",
+    "fire protection engineer",
+    "in-house project designer",
+    "mechanical, electrical, and plumbing engineers",
+    "civil engineer",
+    "structural engineer"
+   ],
+   "answer": 0,
+   "explanation": "Building systems (mechanical, electrical, plumbing, and fire protection) will be handled by the design-build subcontractors. The PM still needs consultants or in-house staff to design the building and write specifications, plus structural and civil engineering. The answer is (A), (C), (E), and (F)."
+  },
+  {
+   "source": "manual",
+   "q": "Using the Gantt chart from Fig. 4.2, determine which of the following project phases will require the longest time to complete.",
+   "options": [
+    "specifications",
+    "design development",
+    "construction documents",
+    "schematic design"
+   ],
+   "answer": 2,
+   "explanation": "Schematic design, design development (including approval), and specifications each require four weeks. The construction document phase (including approval) is scheduled to be completed in ten weeks. The answer is (C)."
+  },
+  {
+   "source": "manual",
+   "q": "The construction administrator has returned from a visit to the construction site to review the project progress with the contractor's superintendent. While on site, the construction administrator and the superintendent note that metal conduit material stored on site by the electrical subcontractor is located in an unsecured and unsafe area. How should the administrator respond?",
+   "options": [
+    "Call the electrical subcontractor.",
+    "Include this observation in a written memo or report.",
+    "Stop the work and call the owner immediately.",
+    "Assist the superintendent in moving the conduit to a safe location."
+   ],
+   "answer": 1,
+   "explanation": "The construction administrator, as an agent of the owner, has limited authority to take direct action on site but does have authority to record the observation and send the report to the owner and contractor. The report could become an important document if a dispute arose. The answer is (B)."
+  },
+  {
+   "source": "manual",
+   "q": "On a large, privately funded project, the lowest bid is 15% higher than the owner's original budget. Under the provisions of AIA Document B101, the owner elects to revise the project scope and quality to reduce the cost. In this case the architect must",
+   "options": [
+    "proceed to reduce the project scope and quality on a time and materials basis",
+    "develop an addendum to the owner-architect agreement for additional services",
+    "work with the owner to revise the project with additional compensation",
+    "modify the contract documents as necessary, without additional compensation, to comply with the budget"
+   ],
+   "answer": 3,
+   "explanation": "Section 6.7 of AIA Document B101 requires that the architect shall, without additional compensation, modify the documents for which the architect is responsible as necessary to comply with the budget. The answer is (D)."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following are standard elements of the contract documents? (Choose the four that apply.)",
+   "options": [
+    "addendum",
+    "change order",
+    "contractor's bid",
+    "program",
+    "special supplementary conditions",
+    "written amendment signed by owner and contractor"
+   ],
+   "answer": 0,
+   "explanation": "The contractor's bid form, like other bidding documents, is not part of the contract documents unless specifically stated. The bid amount is incorporated into the agreement, but the bid form is not. The program is used to create the contract documents but is not part of them. The answer is (A), (B), (E), and (F)."
+  },
+  {
+   "source": "manual",
+   "q": "The architect has received an Application and Certification for Payment (progress payment) from the contractor. Included in the application within the schedule of values for the electrical work is a request for $10,000 for stored materials. What step should the architect take next?",
+   "options": [
+    "Certify the payment request as it has been submitted and increase the retainage to 15%.",
+    "Reject the payment request.",
+    "Require the contractor to submit written proof of quantity, type of material, delivery date and documentation of the location of the stored material. Include this documentation with the payment request.",
+    "Delete the stored material from the request and subtract $10,000 minus retainage."
+   ],
+   "answer": 2,
+   "explanation": "The architect can certify, reject, or revise the amount of a payment request but cannot revise retainage without the owner's permission. Stored materials must be in a secure location covered by the contractor's insurance so the owner is not at risk if they are lost or damaged. The answer is (C)."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following project management activities would most likely ensure that construction documents are completed on schedule and within budget?",
+   "options": [
+    "documenting all meetings and correspondence",
+    "establishing time and fee projections",
+    "monitoring timesheets",
+    "setting milestones"
+   ],
+   "answer": 2,
+   "explanation": "Monitoring the progress of a job is critical to ensuring the original schedule and fee projections are being met. Establishing projections and setting milestones are important, but actual work completion must be continually compared with the estimate by monitoring timesheets. The answer is (C)."
+  },
+  {
+   "source": "manual",
+   "q": "What are the basic goals of a quality control program? (Choose the three that apply.)",
+   "options": [
+    "meeting the community's expectations",
+    "meeting the client's expectations",
+    "providing the standard of care for professional practice",
+    "reducing risk and liability",
+    "designing an award-winning project",
+    "using the best employees for the project"
+   ],
+   "answer": 1,
+   "explanation": "Conforming with codes, regulations, and requirements is part of the standard of care. Designing to win awards is only a possible by-product. The goals are to reduce risk and liability while providing the client with the standard of care required to practice architecture. The answer is (B), (C), and (D)."
+  },
+  {
+   "source": "manual",
+   "q": "During which phase of a project should the project team review the code requirements or interact with officials having jurisdiction over the project? (Choose the four that apply.)",
+   "options": [
+    "at the end of the construction document phase",
+    "at the beginning of the schematic design phase",
+    "at the beginning of the programming phase",
+    "during a scope change in the project",
+    "before the end of the predesign phase",
+    "midway through construction"
+   ],
+   "answer": 0,
+   "explanation": "A predesign study should list applicable codes and regulations; in programming a site has not yet been chosen. As site design develops in schematic design, zoning/environmental/historic requirements are incorporated. Scope changes should trigger a code check, and at completion of the construction documents the project is submitted for review. The answer is (A), (B), (D), and (E)."
+  },
+  {
+   "source": "extra",
+   "q": "On a CPM schedule, a noncritical task has 5 days of float. If that task is delayed by 3 days, what is the effect on the overall project completion date?",
+   "options": [
+    "The project finishes 3 days late",
+    "The project finishes 3 days early",
+    "There is no effect on the completion date",
+    "The critical path shifts to that task immediately"
+   ],
+   "answer": 2,
+   "explanation": "Float is the maximum a noncritical task can be delayed without delaying the project. A 3-day delay is within the 5-day float, so the completion date is unaffected."
+  },
+  {
+   "source": "extra",
+   "q": "Using the traditional design-bid-build percentages cited in the manual, a project with a $200,000 working fee allocates what amount to the construction documents phase?",
+   "options": [
+    "$30,000",
+    "$40,000",
+    "$80,000",
+    "$100,000"
+   ],
+   "answer": 2,
+   "explanation": "The manual gives construction documentation as about 40% of the budget. 40% of $200,000 is $80,000."
+  },
+  {
+   "source": "extra",
+   "q": "Which change-in-the-work instrument can be issued by the architect alone, provided it does not affect contract sum or contract time?",
+   "options": [
+    "Change order",
+    "Construction change directive",
+    "Minor change in the work",
+    "Architect's supplemental instruction addendum"
+   ],
+   "answer": 2,
+   "explanation": "A minor change in the work can be ordered by the architect alone in writing, provided it is consistent with the contract documents and does not affect construction cost or time. A change order requires three signatures; a CCD requires owner and architect."
+  },
+  {
+   "source": "extra",
+   "q": "Under AIA Document A201, within how many days of the event giving rise to a claim (or its discovery) must a claim be initiated by written notice to the other party and the IDM?",
+   "options": [
+    "10 days",
+    "14 days",
+    "21 days",
+    "30 days"
+   ],
+   "answer": 2,
+   "explanation": "A claim must be initiated by written notice within 21 days of the event giving rise to it, or within 21 days after the claimant first discovers the condition, whichever is later."
+  },
+  {
+   "source": "extra",
+   "q": "During construction, the architect observes a serious safety violation on the job site. Under AIA Document A201, what is the architect's correct action?",
+   "options": [
+    "Immediately stop the work until the hazard is corrected",
+    "Direct the contractor's superintendent to fix it personally",
+    "Notify both the contractor and the owner",
+    "Issue a construction change directive to address the hazard"
+   ],
+   "answer": 2,
+   "explanation": "The architect does not control means, methods, or safety and has no authority to stop the work. The proper action is to notify both the contractor and the owner, since safety is the contractor's sole responsibility."
+  },
+  {
+   "source": "extra",
+   "q": "In AIA Document B101, which of the following is a BASIC service rather than an additional service?",
+   "options": [
+    "Programming",
+    "Building information modeling",
+    "Construction administration",
+    "Post-occupancy evaluation"
+   ],
+   "answer": 2,
+   "explanation": "Basic services are the five traditional phases: schematic design, design development, construction documents, bidding/negotiation, and construction administration. Programming, BIM, and post-occupancy evaluation are additional services."
+  },
+  {
+   "source": "extra",
+   "q": "A penalty clause is included in an owner-contractor agreement for late completion but no bonus provision is included. What is the most likely legal outcome?",
+   "options": [
+    "The penalty is fully enforceable as written",
+    "The penalty is likely unenforceable",
+    "The penalty automatically converts to liquidated damages",
+    "The contract is voided entirely"
+   ],
+   "answer": 1,
+   "explanation": "If a penalty clause is included, a matching bonus provision must also be included or the penalty is likely to be unenforceable in court."
+  },
+  {
+   "source": "extra",
+   "q": "Under the standard AIA progress-payment provisions, what percentage of each payment is typically withheld as retainage until final completion?",
+   "options": [
+    "5%",
+    "10%",
+    "15%",
+    "20%"
+   ],
+   "answer": 1,
+   "explanation": "Retainage is a percentage of each payment, usually 10%, withheld until final completion of the work."
+  },
+  {
+   "source": "extra",
+   "q": "Which document family is published by a consortium of construction-industry groups specifically to take a more balanced approach than the AIA documents, which were perceived as favoring the architect?",
+   "options": [
+    "DBIA documents",
+    "ConsensusDocs",
+    "EJCDC documents",
+    "ISO 9000 standards"
+   ],
+   "answer": 1,
+   "explanation": "ConsensusDocs were developed by a consortium of construction industry organizations to end a perceived bias in favor of the architect in the AIA documents and to balance the rights, obligations, and risks of the parties."
+  },
+  {
+   "source": "extra",
+   "q": "A client who approved a floor plan now asks the architect to develop a new alternative plan. This is an example of what, and what should the project manager do?",
+   "options": [
+    "Project perfection syndrome; the architect should refine the plan at no charge",
+    "Scope creep; the PM should request additional compensation citing the extra-services provision",
+    "A minor change; the architect should proceed without notice",
+    "A construction change directive; the architect should issue it to the contractor"
+   ],
+   "answer": 1,
+   "explanation": "Uncontrolled additions to the agreed services are scope creep. The PM, possibly with a firm principal, must request a fee increase citing the extra-work provisions in the owner-architect agreement and obtain authorization to proceed."
+  },
+  {
+   "source": "extra",
+   "q": "Which compensation method multiplies an employee's direct personnel expense by a factor that includes provisions for overhead and profit, such that a $30.00/hr direct expense at a 2.5 multiplier bills the client $75.00/hr?",
+   "options": [
+    "Stipulated sum",
+    "Multiple of direct personnel expense",
+    "Percentage of construction cost",
+    "Unit cost"
+   ],
+   "answer": 1,
+   "explanation": "In the multiple of direct personnel expense method, the direct personnel expense is multiplied by a factor covering overhead and profit. $30.00 x 2.5 = $75.00 per hour."
+  },
+  {
+   "source": "extra",
+   "q": "For contemporaneous project records to be admissible in court rather than excluded as hearsay, they must qualify under which exception?",
+   "options": [
+    "The standard of care exception",
+    "The business records (business entry) exception",
+    "The instruments of service exception",
+    "The waiver of subrogation exception"
+   ],
+   "answer": 1,
+   "explanation": "Project records can be considered hearsay unless they fall under the business records exception (business entry rule): made during the normal course of business, at or shortly after the event, and as a regular course of business."
+  },
+  {
+   "source": "extra",
+   "q": "When a dispute arises under AIA Document B101, what must occur before any binding dispute resolution can take place?",
+   "options": [
+    "Litigation must be filed within 10 years of substantial completion",
+    "Mediation must be attempted, with no binding proceeding before 60 days from the mediation request",
+    "Arbitration is automatically required under AAA rules",
+    "The IDM must render a final, non-appealable decision"
+   ],
+   "answer": 1,
+   "explanation": "Mediation must be tried first, and no binding dispute resolution proceeding may be held before at least 60 days from the date the mediation request was filed. The binding method (arbitration or litigation) is specified by the parties in the contract."
+  },
+  {
+   "source": "extra",
+   "q": "Which of the following is NOT part of the contract documents under AIA Document A201?",
+   "options": [
+    "The general and supplementary conditions",
+    "Addenda issued before the contract is executed",
+    "The bidding documents",
+    "Modifications issued after the contract is executed"
+   ],
+   "answer": 2,
+   "explanation": "Contract documents include the agreement, conditions, drawings, specifications, addenda issued before execution, and modifications issued after execution. Bidding documents (including the bid form) are not contract documents unless specifically stated."
+  },
+  {
+   "source": "extra",
+   "q": "Comparing the top-down and bottom-up fee-estimating approaches, which statement is correct?",
+   "options": [
+    "The top-down approach is more accurate and is the only one normally used",
+    "The bottom-up approach is more accurate, but usually both are used and compared",
+    "Both approaches always produce identical results",
+    "The bottom-up approach starts from a percentage of construction cost"
+   ],
+   "answer": 1,
+   "explanation": "The bottom-up approach (building up from individual tasks and billing rates) is more accurate than the top-down method, but usually both are used and the results compared; agreement gives confidence the estimate is sound."
+  }
+ ]
+}

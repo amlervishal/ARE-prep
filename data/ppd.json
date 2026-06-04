@@ -1,0 +1,511 @@
+{
+ "code": "PPD",
+ "slug": "ppd",
+ "title": "Project Planning &amp; Design",
+ "lede": "PPD tests how site conditions, building codes, environmental/passive-design strategies, structural and MEP systems, vertical transportation, accessibility, and material selection are integrated as a project moves from schematic design into design development.",
+ "study": "<h3>Site Work &amp; Drainage</h3>\n<ul>\n<li><strong>Surface drainage minimum slopes:</strong> paved surfaces practically need ~1.5% (theoretical min 0.5% on very smooth surfaces); underground piping min 0.3%; parking lots 1.5%–5% (use 2%–3%); landscaped areas slope at least 2% away from buildings; walk cross-slope ¼ in/ft, but an <strong>accessible</strong> route cross-slope is max 2% (¼ in/ft max running per ADA).</li>\n<li><strong>n-year storm:</strong> a 100-yr storm = 1% annual probability, 25-yr = 4%, 10-yr = 10%. Systems are commonly designed for 25-yr (or 10-yr) storms.</li>\n<li><strong>Building (sanitary) sewer slope:</strong> 0.5%–2.0%; smaller pipes need steeper slope. The connection must be above the invert of the main. Sewers/storm drains need manholes where direction changes or max 500 ft apart; storm and sanitary always separate.</li>\n<li><strong>Roads:</strong> max grade 15% short distance (10% or less preferred); transition slopes = half the max slope; crown cross-slope min ¼ in/ft; gutter edge 6 in high.</li>\n<li><strong>Parking:</strong> standard stall 9 ft × 19 ft, compact 7 ft 6 in × 15 ft; estimate ~400 ft²/car. Van-accessible access aisle 96 in wide, max 2% slope. 90° parking is most land-efficient; angled forces one-way and needs less aisle width.</li>\n<li><strong>Soil:</strong> bearing capacity highest for bedrock, then shale/slate. SPT uses a 140-lbf hammer dropping 30 in, N = blows to drive 12 in. Min ~4 borings (one per corner); test pits limited to ~10 ft. <strong>Expansive clays (bentonite)</strong> → use grade beams on piers with voids beneath. Proctor test sets compaction (90%–100% of optimum density; moisture within 2%–4% of optimum); fill placed in 8–12 in lifts.</li>\n<li><strong>Excavation/shoring:</strong> unshored slopes no steeper than repose or 1½:1 (H:V). Soldier beams + breast boards with tiebacks, or sheeting with wales and rakers. <strong>Underpinning</strong> supports existing foundations being extended/repaired.</li>\n</ul>\n\n<h3>Passive &amp; Alternative Energy</h3>\n<ul>\n<li><strong>Sun angles:</strong> earth's declination is 23.5°. Azimuth = compass orientation (degrees E/W of south); altitude = angle above horizon. Solstices ~Dec 21/Jun 21, equinoxes ~Mar 21/Sep 21. Solar south ≠ magnetic south (correct with magnetic declination).</li>\n<li><strong>Orientation/shape:</strong> elongate the long axis roughly east-west (≈15° east of south ideal). A cube has least surface area among practical shapes; two-story beats one-story for the same floor area in cold climates. <strong>External-load (skin-load) dominated</strong> buildings = houses/warehouses; <strong>internal-load dominated</strong> = offices/hospitals/schools.</li>\n<li><strong>Shading:</strong> south facades → horizontal overhangs/louvers; east/west → vertical louvers.</li>\n<li><strong>Passive solar:</strong> direct gain (south glass + high mass) captures ~4× the energy of an indirect-gain system with the same mass; Trombe wall = vented masonry thermal storage wall; water stores more heat than masonry; phase-change/eutectic salts melt ~70°F. Passive-solar glazing U-factor &lt; 0.35.</li>\n<li><strong>PV cells:</strong> crystalline (most common), polycrystalline (cheaper, less power), thin-film (~⅓ power, integrates into materials). Roof tilt = latitude for year-round; latitude +10°–15° for winter peak. 20-yr warranties typical.</li>\n<li><strong>Geothermal (GSHP):</strong> ~400 ft of pipe per 12,000 Btu/hr; cuts heating/cooling energy 20%–50%.</li>\n<li><strong>Air barriers:</strong> infiltration ≈ 25%–40% of heating/cooling loss. Vapor-permeable air barrier ≥ 5 perms; max air-barrier material leakage 0.004 cfm/ft² (assemblies 0.04; whole-building 0.4) at 0.30 in wg. Rainwater: 1 in rain ≈ 0.6 gal/ft²; multiply catchment × rainfall × ~0.75 for losses.</li>\n</ul>\n\n<h3>Codes, Zoning &amp; Egress</h3>\n<ul>\n<li><strong>Allowable area/height:</strong> based on occupancy + construction type + sprinklers; perimeter open space gives a frontage increase factor I<sub>f</sub>. Mixed (separated) occupancies: sum of (actual ÷ allowable) ratios per story ≤ 1.</li>\n<li><strong>Occupant load by table</strong> (IBC Table 1004.1.2): business 100 gross, mercantile 60 gross, classroom 20 net, assembly unconcentrated (tables/chairs, incl. dining) 15 net, kitchens 200 gross, parking 200 gross. Gross includes corridors/walls; net is only usable area.</li>\n<li><strong>Means of egress = exit access → exit → exit discharge</strong>, leading to a public way (clear width ≥ 10 ft). Exit access is unprotected (travel distance measured here); the exit is the protected, fire-rated portion. Two exits required when occupant load or common path exceeds Table 1006.2.1 limits.</li>\n<li><strong>Fire walls:</strong> 4-hr for H-1/H-2; 2-hr for F-2, S-2, R-3, R-4; 3-hr otherwise (2-hr allowed in Type II/V). They divide a structure into separate fire areas.</li>\n<li><strong>Zoning:</strong> FAR = gross floor area ÷ lot area; combined with setbacks and bulk-plane restrictions to shape the building envelope.</li>\n<li><strong>Sound (IBC):</strong> party walls/floors in residential STC 50 (45 field), floors IIC 50 (45 field).</li>\n</ul>\n\n<h3>Accessibility (2010 ADA / A117.1)</h3>\n<ul>\n<li>Clear floor space 30 × 48 in; turning circle 60 in dia (or T-turn). Accessible route min 36 in (32 in at a ≤24 in passage point); passing space 60×60 every 200 ft.</li>\n<li><strong>Ramps:</strong> max slope 1:12, max rise 30 in per run, min 36 in wide, landings ≥ 60 in (60 in square if turning). Route &gt; 1:20 (5%) becomes a ramp. Door clear width 32 in @ 90°; max opening force 5 lbf (interior). Grab bars 33–36 in AFF. High forward reach 48 in, low 15 in.</li>\n</ul>\n\n<h3>Vertical Transportation</h3>\n<ul>\n<li><strong>Hydraulic</strong> elevators: low-rise (2–6 stories, ~50 ft), slow (25–150 ft/min). <strong>Electric/traction</strong>: high-rise/high-speed (250–1800 ft/min); gearless (DC, high-speed) vs. geared (slow, 25–450 ft/min). Specify gearless traction for tall buildings.</li>\n<li>Hoistway: ≤3 floors → 1-hr enclosure; 4+ floors → 2-hr. Max 4 cars per hoistway. Escalators: 30° incline, 100 ft/min standard; nominal widths 32/40/48 in.</li>\n<li><strong>Stairs:</strong> max riser 7 in, min tread 11 in; min width 36 in (44 in if occupant load &gt; 50); max 12 ft between landings. 2R + T = 25 gives widest safe tread.</li>\n</ul>\n\n<h3>Acoustics &amp; Materials</h3>\n<ul>\n<li>Adding two equal sources differing by ≤? dB: use the decibel-add table; doubling sources adds 3 dB. Combined level of n equal sources = source + 10 log n. Transmission loss driven by mass (then stiffness); single number = STC. Doubling room absorption = only 3 dB reduction; aim for an absorption increase ~3× to be clearly noticeable.</li>\n<li><strong>Galvanic action:</strong> separate dissimilar metals with non-conductors (neoprene). <strong>Decay-resistant heartwood:</strong> cedar, redwood, cypress; spruce must be treated. <strong>Dampproofing</strong> = no hydrostatic pressure (above-grade rough walls → silicone); <strong>waterproofing</strong> resists hydrostatic pressure. Lowest perm rating = aluminum foil (≈0). Cork = high resilience flooring.</li>\n<li><strong>Budgeting:</strong> adjust costs between cities by ratio of cost indexes; LCCA discounts future costs to present value over a study period (distinct from LCA, an environmental assessment).</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "n-year storm",
+   "def": "A storm whose magnitude has a 1/n probability of being equaled or exceeded in any year; a 100-year storm = 1% annual probability. Drainage systems are commonly designed for 25-year storms."
+  },
+  {
+   "term": "Invert",
+   "def": "The lowest interior elevation of a sewer or drainage pipe. A building sewer must connect to the main above the main's invert to preserve free gravity flow."
+  },
+  {
+   "term": "Floor area ratio (FAR)",
+   "def": "The ratio of a building's gross floor area to the area of its lot. With FAR 1.0 on a 75,000 ft² lot, the maximum gross floor area is 75,000 ft²; the same FAR can yield different building forms depending on coverage."
+  },
+  {
+   "term": "Bulk plane restriction",
+   "def": "A zoning device defining an inclined imaginary plane rising from the lot line or street centerline; the building may not project beyond it, protecting light, air, and solar access for neighbors."
+  },
+  {
+   "term": "Means of egress",
+   "def": "A continuous, unobstructed path from any point in a building to a public way, consisting of three parts: the exit access, the exit (protected/fire-rated), and the exit discharge."
+  },
+  {
+   "term": "Occupant load factor",
+   "def": "The floor area (gross or net) presumed occupied by one person, taken from IBC Table 1004.1.2 (e.g., 100 gross for business, 15 net for unconcentrated assembly/dining)."
+  },
+  {
+   "term": "External-load dominated building",
+   "def": "A skin-load dominated building whose energy use is governed mainly by heat loss/gain through the envelope (houses, apartments, warehouses), as opposed to internal-load dominated buildings (offices, hospitals, schools)."
+  },
+  {
+   "term": "Trombe wall",
+   "def": "A vented masonry thermal storage wall placed directly behind south-facing glass that collects solar heat during the day and releases it (by convection and radiation) at night."
+  },
+  {
+   "term": "Azimuth / altitude",
+   "def": "The two angles describing the sun's position: azimuth is its compass orientation (degrees east or west of south), and altitude is its apparent angle above the horizon (0° horizon, 90° overhead)."
+  },
+  {
+   "term": "Air barrier",
+   "def": "The envelope component controlling air infiltration/exfiltration. Vapor-permeable barriers should be ≥5 perms; max material leakage is 0.004 cfm/ft² at 0.30 in wg (assemblies 0.04, whole-building 0.4)."
+  },
+  {
+   "term": "Standard penetration test (SPT)",
+   "def": "A borehole test of granular soil density: a 140-lbf hammer dropped 30 in drives a 2 in sampler, and N = the number of blows needed to advance it 12 in."
+  },
+  {
+   "term": "Sound transmission class (STC)",
+   "def": "A single-number rating of a barrier's transmission loss; higher is better. Transmission loss is governed chiefly by the barrier's mass and secondarily by stiffness."
+  },
+  {
+   "term": "Dampproofing vs. waterproofing",
+   "def": "Dampproofing controls moisture not under hydrostatic pressure (above/below grade coatings); waterproofing resists water under hydrostatic pressure, such as below the water table."
+  },
+  {
+   "term": "Life-cycle cost analysis (LCCA)",
+   "def": "A method totaling initial, financing, operation, maintenance, replacement, and disposal costs (minus residual value), all discounted to present value over a study period; distinct from life-cycle assessment (environmental impact)."
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "A small commercial building with a roof area of 10,000 ft² is located in an area that receives an annual rainfall of 20 in. 25% of the water is lost in evaporation, run-off, absorption, and impoundment. The amount of rainwater that can be collected in a year is most nearly",
+   "options": [
+    "9000 gal",
+    "15,000 gal",
+    "90,000 gal",
+    "150,000 gal"
+   ],
+   "answer": 2,
+   "explanation": "Total rainfall = catchment area × annual rainfall, then multiply by 0.75 (to account for the 25% loss) and convert to gallons (1 in of rain ≈ 0.6 gal/ft²). This yields approximately 90,000 gal."
+  },
+  {
+   "source": "manual",
+   "q": "An office building is being built with Type IIB construction and a sprinkler system. Each floor will have the same area. The allowable area factor increase has been determined to be 25%. What is the maximum allowable area for the building?",
+   "options": [
+    "300,000 ft²",
+    "370,000 ft²",
+    "460,000 ft²",
+    "550,000 ft²"
+   ],
+   "answer": 0,
+   "explanation": "For occupancy B, Type IIB, sprinklered, the max stories S = 4 and tabular allowable area factors are A_t = 69,000 ft² with NS = 23,000 ft². Calculating the allowable area gives ~299,000 ft² (about 300,000 ft²), and each individual floor (~74,750 ft²) is well under its own maximum."
+  },
+  {
+   "source": "manual",
+   "q": "A building has a 240 ft perimeter. 180 ft of the perimeter fronts an open space 20 ft wide. (The building could be a square 60 ft on a side.) Most nearly, the value of the factor I_f is",
+   "options": [
+    "0.1",
+    "0.2",
+    "0.3",
+    "0.4"
+   ],
+   "answer": 2,
+   "explanation": "Using the IBC frontage-increase equation (Eq. 14.3) with 180 ft of the 240 ft perimeter fronting a 20 ft open space gives a frontage increase factor I_f of approximately 0.3."
+  },
+  {
+   "source": "manual",
+   "q": "A building includes an office with a gross area of 3700 ft² and two training classrooms of 1200 ft² each. What is the occupant load for the entire building?",
+   "options": [
+    "92 occupants",
+    "120 occupants",
+    "157 occupants",
+    "206 occupants"
+   ],
+   "answer": 2,
+   "explanation": "Business areas use 100 ft²/occupant gross (3700/100 = 37), and classrooms use 20 ft²/occupant (2 × 1200/20 = 120). The total occupant load is 37 + 120 = 157 occupants."
+  },
+  {
+   "source": "manual",
+   "q": "What is the occupant load for a restaurant dining room that is 2500 ft² in area?",
+   "options": [
+    "167 occupants",
+    "184 occupants",
+    "202 occupants",
+    "222 occupants"
+   ],
+   "answer": 0,
+   "explanation": "Dining rooms fall under 'assembly without fixed seats, unconcentrated (tables and chairs)' with an occupant load factor of 15 ft²/occupant. 2500/15 = 166.67, or 167 occupants."
+  },
+  {
+   "source": "manual",
+   "q": "What is the approximate current in a 120 V circuit serving nine 150 W downlights?",
+   "options": [
+    "11 A",
+    "15 A",
+    "20 A",
+    "26 A"
+   ],
+   "answer": 0,
+   "explanation": "Total power = 9 × 150 W = 1350 W. With resistive (incandescent) loads the power factor is 1.0, so I = P/V = 1350/120 ≈ 11 A."
+  },
+  {
+   "source": "manual",
+   "q": "One office machine produces 70 dB of sound, and a second machine generates 76 dB. What is the combined sound intensity level of the two office machines?",
+   "options": [
+    "77 dB",
+    "95 dB",
+    "118 dB",
+    "146 dB"
+   ],
+   "answer": 0,
+   "explanation": "Decibels add logarithmically. From the decibel-addition table, when two sources differ by 6 dB, add about 1 dB to the higher level: 76 + 1 = 77 dB."
+  },
+  {
+   "source": "manual",
+   "q": "A room in an office contains eight machines, each of which produces 73 dB of sound. What is the overall sound level?",
+   "options": [
+    "78 dB",
+    "82 dB",
+    "87 dB",
+    "92 dB"
+   ],
+   "answer": 1,
+   "explanation": "For n equal sources, IL_total = IL_source + 10 log n = 73 + 10 log 8 = 73 + 9 = 82 dB."
+  },
+  {
+   "source": "manual",
+   "q": "A conference room and an office are separated by a common wall that is 13 ft long and 9 ft high, with an STC rating of 54. The total absorption of the office has been calculated to be 220 sabins. What is the total noise reduction from the conference room to the office?",
+   "options": [
+    "46 dB",
+    "57 dB",
+    "64 dB",
+    "72 dB"
+   ],
+   "answer": 1,
+   "explanation": "Using the noise-reduction equation (Eq. 19.7), NR depends on the barrier's transmission loss, the barrier area (13 × 9 = 117 ft²), and the receiving-room absorption (220 sabins). The result is approximately 57 dB."
+  },
+  {
+   "source": "manual",
+   "q": "A wall is 9 ft high and 15 ft long and contains a 7 ft by 3 ft door. The transmission loss of the wall alone is 54 dB. The transmission loss of the door with full perimeter seals is 29 dB. What is the combined transmission loss of the wall and door?",
+   "options": [
+    "25 dB",
+    "37 dB",
+    "56 dB",
+    "83 dB"
+   ],
+   "answer": 1,
+   "explanation": "Convert each transmission loss to a coefficient of transmission, area-weight them (wall and door areas), sum, and convert back. The composite transmission loss is dominated by the weaker door element, giving about 37 dB."
+  },
+  {
+   "source": "manual",
+   "q": "A room 15 ft by 20 ft with a 9 ft ceiling has a carpeted floor with a 44 oz carpet on pad (a = 0.40), gypsum board walls, and a gypsum board ceiling (a = 0.05). What will be the noise reduction achieved by directly attaching acoustical tile with an NRC of 0.70 to the ceiling?",
+   "options": [
+    "1.5 dB",
+    "3.4 dB",
+    "5.1 dB",
+    "11 dB"
+   ],
+   "answer": 1,
+   "explanation": "Compute the original total absorption, then the new absorption after replacing the 0.05 ceiling with a 0.70 acoustical tile ceiling, and apply NR = 10 log (A2/A1). The increase yields about 3.4 dB, a barely perceptible improvement."
+  },
+  {
+   "source": "manual",
+   "q": "What type of elevator should be specified for a 40-story office building?",
+   "options": [
+    "hydraulic",
+    "gearless traction",
+    "geared traction",
+    "electric"
+   ],
+   "answer": 1,
+   "explanation": "Hydraulic elevators are limited to low-rise buildings and are slow; geared traction is for slow speeds. A 40-story tower needs high speed and long travel, which calls for gearless traction (a high-speed electric type)."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following is NOT a standard nominal width for an escalator?",
+   "options": [
+    "32 in",
+    "40 in",
+    "48 in",
+    "54 in"
+   ],
+   "answer": 3,
+   "explanation": "Escalators are made in nominal widths of 32, 40, and 48 in (actual tread widths of 24, 32, and 40 in). 54 in is not a standard nominal width."
+  },
+  {
+   "source": "manual",
+   "q": "A soil investigation for a building site reveals that the soil type is sandy clay and that bentonite is present. Which of the following foundation types would be most appropriate?",
+   "options": [
+    "spread footings",
+    "mat foundation",
+    "belled piers",
+    "grade beam on piers"
+   ],
+   "answer": 3,
+   "explanation": "Bentonite is an expansive clay. Grade beams on piers transfer the building load to piers (often bearing on stable material below), and voids beneath the beams allow the soil to expand without heaving the foundation."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following statements is INCORRECT?",
+   "options": [
+    "A 1½% slope is suitable for rough paving.",
+    "Landscaped areas near buildings should have at least a 2% slope away from the structure.",
+    "A safe sidewalk slopes no more than 2%.",
+    "Roads in northern climates can safely have up to a 12% grade."
+   ],
+   "answer": 3,
+   "explanation": "Most roads should be kept under a 10% grade; in northern climates with snow and ice, gentle slopes are even more important. A 12% grade would be unsafe and difficult to drive, so that statement is incorrect."
+  },
+  {
+   "source": "manual",
+   "q": "Galvanic action can be avoided by",
+   "options": [
+    "using neoprene spacers",
+    "increasing the thickness of the materials",
+    "reducing contact with dripping water",
+    "all of the above"
+   ],
+   "answer": 0,
+   "explanation": "Dissimilar metals must be physically separated by a non-conducting material such as neoprene. Increasing thickness only delays deterioration, and even airborne moisture (not just dripping water) is enough to cause galvanic action, so the only reliable solution is neoprene spacers."
+  },
+  {
+   "source": "manual",
+   "q": "The stringers of prefabricated steel utility stairs are normally constructed of",
+   "options": [
+    "angle iron",
+    "channel sections",
+    "steel plate",
+    "tube sections"
+   ],
+   "answer": 1,
+   "explanation": "Although other forms can be used, prefabricated steel utility stair stringers are normally steel channel sections, with the flanges turned away from the stair and the treads and risers welded to the webs."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following woods must be treated for resistance to decay when used in an exterior application?",
+   "options": [
+    "cedar",
+    "spruce",
+    "redwood",
+    "cypress"
+   ],
+   "answer": 1,
+   "explanation": "The heartwood of cedar, redwood, and cypress is naturally decay resistant. Spruce is not, so it must be chemically (pressure) treated to resist rot when exposed to moisture."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following would be most appropriate for dampproofing an above-grade concrete wall with a moderately rough surface?",
+   "options": [
+    "cementitious coating",
+    "bituminous coating",
+    "synthetic rubber",
+    "silicone coating"
+   ],
+   "answer": 3,
+   "explanation": "Silicone coatings give the best coverage on rough above-grade walls because they can be sprayed, painted, or rolled on. For a below-grade wall the appropriate choice would instead be a cementitious or bituminous coating."
+  },
+  {
+   "source": "manual",
+   "q": "Which material has the lowest perm rating?",
+   "options": [
+    "10 mil (0.25 mm) polyethylene",
+    "gypsum wallboard",
+    "1 mil (0.025 mm) aluminum foil",
+    "exterior oil paint"
+   ],
+   "answer": 2,
+   "explanation": "The best vapor retarder has the lowest perm rating. Aluminum foil has a perm rating of essentially zero; polyethylene is next (~0.03), oil paint 1.6–3.0, and gypsum wallboard ~50 (the most permeable)."
+  },
+  {
+   "source": "manual",
+   "q": "Which of the following flooring types has the highest resilience?",
+   "options": [
+    "asphalt",
+    "cork",
+    "linoleum",
+    "vinyl composition"
+   ],
+   "answer": 1,
+   "explanation": "Cork is highly resilient (similar to rubber tile). Asphalt tile has the lowest resilience, while linoleum and vinyl composition tile have only low to moderate resilience."
+  },
+  {
+   "source": "manual",
+   "q": "The cost index in city A is 1257, and the cost index in city B is 1308. The expected construction cost for a building in city A is $1,250,000. What will be the approximate expected cost for the same building if constructed in city B?",
+   "options": [
+    "$1,100,000",
+    "$1,200,000",
+    "$1,300,000",
+    "$1,400,000"
+   ],
+   "answer": 2,
+   "explanation": "Costs scale with the ratio of cost indexes: $1,250,000 × (1308/1257) ≈ $1,300,000."
+  },
+  {
+   "source": "extra",
+   "q": "An accessible route changes elevation with a ramp. What is the maximum allowable running slope and maximum rise for a single ramp run under the 2010 ADA Standards?",
+   "options": [
+    "1:12 slope and 30 in maximum rise",
+    "1:20 slope and 30 in maximum rise",
+    "1:12 slope and 36 in maximum rise",
+    "1:8 slope and 6 in maximum rise"
+   ],
+   "answer": 0,
+   "explanation": "A ramp may not exceed a 1:12 slope, and any single run is limited to a 30 in rise before a level landing is required. A path steeper than 1:20 (5%) is classified as a ramp."
+  },
+  {
+   "source": "extra",
+   "q": "A separated mixed-occupancy story contains two occupancies. If occupancy 1 uses 0.35 of its allowable building area, what is the maximum fraction of its allowable area that occupancy 2 may use so the story still complies?",
+   "options": [
+    "0.35",
+    "0.50",
+    "0.65",
+    "1.00"
+   ],
+   "answer": 2,
+   "explanation": "For separated occupancies, the sum of the ratios of actual to allowable area in a story must not exceed 1.0. With occupancy 1 at 0.35, occupancy 2 may use at most 1.0 − 0.35 = 0.65."
+  },
+  {
+   "source": "extra",
+   "q": "For maximum year-round energy generation, how should a roof-mounted photovoltaic array be tilted relative to the building site's latitude?",
+   "options": [
+    "Equal to the latitude",
+    "10° to 15° less than the latitude",
+    "10° to 15° greater than the latitude",
+    "Always 45° regardless of latitude"
+   ],
+   "answer": 0,
+   "explanation": "Setting the PV tilt angle equal to the site latitude optimizes year-round generation. A tilt 10°–15° greater than latitude favors winter generation."
+  },
+  {
+   "source": "extra",
+   "q": "Which portion of the means of egress is where travel distance is measured and is generally NOT a protected path?",
+   "options": [
+    "The exit access",
+    "The exit",
+    "The exit discharge",
+    "The public way"
+   ],
+   "answer": 0,
+   "explanation": "The exit access is the portion leading to an exit; even fire-rated corridors are considered exit access and are where travel distance is measured. The exit itself is the protected, fire-rated portion, so travel distance ends once an exit is reached."
+  },
+  {
+   "source": "extra",
+   "q": "For energy conservation alone, which building characteristic generally reduces heating and cooling loads the most, all else equal?",
+   "options": [
+    "Maximizing the ratio of surface area to volume",
+    "Minimizing total exterior surface area for a given volume",
+    "Orienting the long axis north-south",
+    "Using a single-story rather than two-story form for the same floor area"
+   ],
+   "answer": 1,
+   "explanation": "Heating and cooling loads depend on the area of the envelope and its conductance, so minimizing surface area for a given volume reduces loads. Among practical shapes a cube is best, and a two-story building (closer to a cube) outperforms a one-story building of the same floor area."
+  },
+  {
+   "source": "extra",
+   "q": "A passive direct-gain system and an indirect-gain system use the same amount of thermal mass. Approximately how much more solar energy does the direct-gain system capture?",
+   "options": [
+    "About the same",
+    "About twice as much",
+    "About four times as much",
+    "About ten times as much"
+   ],
+   "answer": 2,
+   "explanation": "A direct-gain system, where mass is in direct sunlight, captures roughly four times as much energy as an indirect-gain system using the same mass, because the indirect system's mass is heated only by room air and reflected light."
+  },
+  {
+   "source": "extra",
+   "q": "A geothermal ground-source heat pump (GSHP) needs about how much buried pipe per 12,000 Btu/hr of heating or cooling capacity?",
+   "options": [
+    "About 100 ft",
+    "About 200 ft",
+    "About 400 ft",
+    "About 1000 ft"
+   ],
+   "answer": 2,
+   "explanation": "Roughly 400 ft of plastic pipe is required for every 12,000 Btu/hr of capacity. GSHPs can cut space heating/cooling energy by 20%–50%."
+  },
+  {
+   "source": "extra",
+   "q": "Doubling the amount of sound absorption in a room produces approximately what reduction in reverberant noise level?",
+   "options": [
+    "1 dB",
+    "3 dB",
+    "6 dB",
+    "10 dB"
+   ],
+   "answer": 1,
+   "explanation": "Each doubling of room absorption yields only about a 3 dB reduction. To achieve a clearly noticeable change (~5 dB), absorption typically must be increased about threefold."
+  },
+  {
+   "source": "extra",
+   "q": "Under the IBC, what minimum fire-resistance rating must a hoistway enclosure have when it connects four or more stories?",
+   "options": [
+    "1 hour",
+    "1½ hours",
+    "2 hours",
+    "3 hours"
+   ],
+   "answer": 2,
+   "explanation": "A hoistway connecting no more than three floors needs at least a 1-hour rating; one connecting four or more stories must be at least 2-hour rated, with door openings rated at least 1½ hours."
+  },
+  {
+   "source": "extra",
+   "q": "Which soil type generally provides the highest bearing capacity for foundations?",
+   "options": [
+    "Bedrock",
+    "Hardpan",
+    "Well-graded sand",
+    "Stiff clay"
+   ],
+   "answer": 0,
+   "explanation": "Bedrock, the solid rock forming the earth's crust, has the highest bearing capacity of all soil types, followed by shale and slate."
+  },
+  {
+   "source": "extra",
+   "q": "To convert an estimated construction cost from one city to another using published cost indexes, which relationship is used?",
+   "options": [
+    "Subtract the difference between the two indexes from the cost",
+    "Multiply the cost by the ratio of the destination index to the origin index",
+    "Add the average of the two indexes to the cost",
+    "Divide the cost by the sum of the two indexes"
+   ],
+   "answer": 1,
+   "explanation": "The ratio of expected costs equals the ratio of the cost indexes, so the new cost = original cost × (destination index ÷ origin index). Indexes also escalate past costs to the construction midpoint."
+  },
+  {
+   "source": "extra",
+   "q": "For optimal energy performance, a rectangular building in a temperate climate is generally best oriented with its long axis",
+   "options": [
+    "Approximately east-west, about 15° east of south",
+    "Due north-south",
+    "45° to the prevailing wind",
+    "Aligned with magnetic north"
+   ],
+   "answer": 0,
+   "explanation": "Studies recommend elongating the long dimension roughly east-west (ideal south face about 15° east of south) to capture winter solar gain on the south face while limiting intense east/west summer radiation."
+  },
+  {
+   "source": "extra",
+   "q": "What is the minimum clear floor space required to accommodate a single stationary wheelchair under the ADA Standards?",
+   "options": [
+    "24 in by 36 in",
+    "30 in by 48 in",
+    "36 in by 48 in",
+    "60 in by 60 in"
+   ],
+   "answer": 1,
+   "explanation": "A single stationary wheelchair requires a 30 in by 48 in clear floor space. A 60 in diameter circle is needed for a 180° turn."
+  },
+  {
+   "source": "extra",
+   "q": "Approximately what fraction of a building's heating and cooling energy is typically lost to air infiltration?",
+   "options": [
+    "5% to 10%",
+    "10% to 20%",
+    "25% to 40%",
+    "50% to 70%"
+   ],
+   "answer": 2,
+   "explanation": "Air that infiltrates rather than entering through ventilation must still be conditioned, and typically 25% to 40% of heating and cooling energy is lost to infiltration, which is why continuous air barriers are important."
+  },
+  {
+   "source": "extra",
+   "q": "A 25-year storm corresponds to what probability that a storm of at least that magnitude will occur in any given year?",
+   "options": [
+    "1%",
+    "4%",
+    "10%",
+    "25%"
+   ],
+   "answer": 1,
+   "explanation": "An n-year storm has a 1/n annual probability of being equaled or exceeded, so a 25-year storm has a 4% probability. (A 100-year storm = 1%, a 10-year storm = 10%.)"
+  }
+ ]
+}

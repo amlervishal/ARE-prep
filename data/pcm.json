@@ -1,0 +1,371 @@
+{
+ "code": "PcM",
+ "slug": "pcm",
+ "title": "Practice Management",
+ "lede": "PcM covers how an architectural firm is organized, financed, staffed, insured, and legally protected, and how it chooses and delivers services to clients.",
+ "study": "<h3>Business Organization</h3>\n<ul>\n<li><strong>Sole proprietorship</strong>: one owner; easiest to set up; owner has <strong>unlimited personal liability</strong>; income on personal taxes; dies with the owner.</li>\n<li><strong>General partnership</strong>: 2+ general partners share management, profits, risk; each is <strong>personally liable</strong> for the others' acts; income taxed at individual rates; dissolves if a partner withdraws.</li>\n<li><strong>Limited partnership</strong>: 1+ general partner + 1+ limited (investor) partner; limited partners have no management role and are liable only to their investment. Largely superseded by the LLC.</li>\n<li><strong>C corporation</strong>: legal entity separate from members; shareholders elect directors (broad policy, fiduciary duty) who elect officers (daily management). Shareholders liable only to amount invested; <strong>double taxation</strong> (corp profits + dividends); easy to raise capital; best for growth.</li>\n<li><strong>S corporation</strong>: passes income/losses to shareholders (avoids double tax); limited to small business corporations, <strong>max 100 shareholders</strong>, domestic.</li>\n<li><strong>Professional corporation</strong>: for architects, lawyers, etc.; malpractice liability generally limited to the responsible person.</li>\n<li><strong>LLC / LLP</strong>: combines partnership/sole-prop pass-through tax with corporate limited liability; investors = members, managers may be non-members; members pay self-employment tax; can elect S-corp tax treatment.</li>\n<li><strong>Joint venture</strong>: temporary association of firms for one project; taxed/treated like a partnership, not a separate legal entity. A <strong>teaming agreement</strong> (memorandum of understanding) precedes/markets the team. AIA <strong>C101</strong> is the Joint Venture Agreement.</li>\n</ul>\n<h3>Standard of Care</h3>\n<ul>\n<li>Level of skill/diligence a <strong>reasonably prudent architect</strong> would use in the same community, time frame, and similar facts/circumstances. Law requires reasonable care, not perfection.</li>\n<li>\"Same time frame\" = at time of design/build, not at time of dispute. Architect is responsible for the work of consultants (e.g., structural engineer).</li>\n<li>Avoid <strong>raising</strong> the standard of care via \"highest standards\" language, guarantees, or extra promises — can increase liability or make work uninsurable.</li>\n</ul>\n<h3>Office Organization</h3>\n<ul>\n<li><strong>Departmental (horizontal/flat)</strong>: staff grouped by function; efficient, economies of scale; inflexible, communication silos.</li>\n<li><strong>Studio (vertical/tall)</strong>: groups handle entire projects start to finish; close communication, synergy; pairs well with strong project manager.</li>\n<li>Corporations register with the state (corporate ID number); some states require a <strong>certificate of authorization (COA)</strong>.</li>\n</ul>\n<h3>Ethics — AIA Code of Ethics</h3>\n<ul>\n<li>Three tiers: <strong>Canons</strong> (broad principles) → <strong>Ethical Standards</strong> (goals to aspire to) → <strong>Rules of Conduct</strong> (mandatory; violation = discipline).</li>\n<li>Six canons: I General Obligations, II Public, III Client, IV Profession, V Colleagues, VI Environment.</li>\n<li>Sanctions: admonishment → censure → suspension → termination of membership. Now permitted: fee competition, truthful advertising, supplanting, design-build, free preliminary services (no deception).</li>\n</ul>\n<h3>Human Resources</h3>\n<ul>\n<li>Illegal to ask about age, birth date, marital status, national origin, race, maiden name. Anti-discrimination laws generally apply to firms with <strong>15+ employees</strong>.</li>\n<li><strong>Employment at will</strong>: no contract; either party may end anytime, but cannot fire for protected reasons.</li>\n<li><strong>Independent contractor</strong> (vs employee): IRS uses <strong>behavioral control, financial control, relationship</strong>; contractor sets own methods, provides own tools, gets no benefits, free to work for others.</li>\n<li><strong>Noncompete (restrictive covenant)</strong> can limit post-employment competition.</li>\n<li><strong>ESOP</strong>: employee stock ownership; vesting often 10%/yr over 10–15 yrs; for larger, stable firms.</li>\n<li>Forms: <strong>SS-4</strong> (EIN), <strong>W-4</strong> (withholding, from employee), <strong>W-2</strong> (wage statement, to employee by <strong>Jan 31</strong>), <strong>I-9</strong> (work eligibility, keep 3 yrs).</li>\n</ul>\n<h3>Employment Law Thresholds</h3>\n<ul>\n<li><strong>All employers</strong>: NLRA (Wagner Act), Equal Pay Act, FLSA (min wage/overtime), OSHA, HIPAA, ERISA, I-9.</li>\n<li><strong>15+ (and 20+)</strong>: Civil Rights Act 1991, ADEA (<strong>age 40+</strong>); <strong>COBRA requires 20+</strong> (continue group medical).</li>\n<li><strong>50+</strong>: FMLA — up to <strong>12 weeks unpaid leave</strong>.</li>\n</ul>\n<h3>Financial Management</h3>\n<ul>\n<li><strong>General ledger accounting</strong> (firm-wide) vs <strong>project cost accounting</strong> (revenue/expense/profit per project).</li>\n<li><strong>Cash</strong> vs <strong>accrual</strong> accounting (accrual = recognize when earned/incurred). <strong>Modified accrual</strong> (typical for firms) excludes earned-but-unbilled fees.</li>\n<li>Statements: <strong>profit & loss</strong> (income vs expenses), <strong>balance sheet</strong> (assets = liabilities + net worth/owner's equity), <strong>cash flow</strong>.</li>\n<li><strong>profit + expenses = revenue</strong> (target-profit mindset). Overhead = costs incurred whether or not revenue is generated.</li>\n<li><strong>Chargeable ratio / utilization rate</strong> = direct labor ÷ total labor. ~<strong>65% firm break-even</strong>; technical staff <strong>75–85%</strong>; principals lower.</li>\n<li>Ratios: <strong>current ratio</strong> (current assets/current liabilities; 1.5+ healthy, 1.0 min); <strong>quick ratio</strong> (most liquid only); <strong>overhead rate</strong> = indirect ÷ direct labor (1.30–1.50).</li>\n<li><strong>Aged accounts receivable</strong> identifies unpaid clients; invoice &gt;90 days = lending money interest-free. Retainer typically <strong>10–20%</strong>; prompt-pay discount 1–2%.</li>\n<li>Asset types: <strong>current</strong> (cash within a year), <strong>fixed</strong> (equipment, e.g., a plotter), other.</li>\n</ul>\n<h3>Legal Issues</h3>\n<ul>\n<li><strong>Agency</strong>: agent (architect) acts for principal (owner) with third party (contractor). Contractor = <strong>vendor</strong> (acts in own interest).</li>\n<li>Duty arises three ways: <strong>contract, legislation (codes/licensing), conduct (implied duties)</strong>.</li>\n<li><strong>Negligence</strong> requires: (1) duty exists, (2) duty breached, (3) breach caused the damage.</li>\n<li><strong>Statute of limitations</strong>: time limit to file (often from substantial completion; ~3–10 yrs). <strong>Statute of repose</strong>: shorter, runs from discovery, with an absolute outer cutoff.</li>\n<li>Defenses: <strong>betterment</strong>, privity/indemnification (A201). Copyright: building copyright since <strong>Dec 1, 1990</strong> (Architectural Works Copyright Protection Act); architect owns instruments of service (B101); register within 3 months of completion.</li>\n</ul>\n<h3>Insurance</h3>\n<ul>\n<li>B101 requires architect to carry professional liability, general liability, automobile, and <strong>workers' compensation</strong> (mandatory in all states).</li>\n<li><strong>Professional liability (E&amp;O / malpractice)</strong>: covers negligence/errors; excludes intentional acts, cost-estimate overruns, express warranties.</li>\n<li>Owner (per A201): liability + <strong>\"all-risk\" property insurance</strong> for full insurable value, plus boiler &amp; machinery.</li>\n</ul>\n<h3>Project Delivery Methods</h3>\n<ul>\n<li><strong>Design-bid-build (DBB)</strong>: linear; owner holds separate contracts with architect and contractor; fixed price before construction; can be adversarial; design must finish first.</li>\n<li><strong>CMa (adviser)</strong>: CM is owner's agent, no financial stake; three pricing options incl. stipulated sum. Uses B132/A132/A232/C132.</li>\n<li><strong>CMc (constructor / CM@Risk)</strong>: CM is the builder; only cost-plus-fee with/without <strong>GMP</strong> (no stipulated sum); GMP lets owner share savings. Uses B133/A133/A134.</li>\n<li><strong>Design-build (DB)</strong>: one entity for design + construction (AIA A141); owner takes on CA duties (submittals, rejecting work, G744 cert of substantial completion); owner provides performance criteria; less owner control.</li>\n<li><strong>Bridging</strong>: owner's criteria architect (AE) sets requirements, then DB firm builds; combines DB + competitive bidding.</li>\n<li><strong>Design-assist</strong>: specialty subs brought in early to design complex portions.</li>\n<li><strong>IPD</strong>: all collaborate from conceptualization; owner may hold multiple agreements (vs DB's single). Forms: transitional (B195/A195/A295), multi-party (C191), single purpose entity (C195). <strong>MacLeamy curve</strong>: shift effort earlier when ability to affect cost is greatest.</li>\n<li><strong>Fast-track</strong>: construction starts before design finishes via bid packages; needs many prime contracts.</li>\n</ul>\n<h3>Consultant Coordination</h3>\n<ul>\n<li>If <strong>owner</strong> contracts the consultant: owner coordinates, architect loses some control. If <strong>architect</strong> contracts: architect coordinates and pays consultants; a <strong>\"pay when paid\"</strong> clause protects cash flow.</li>\n<li>Architect always bears final responsibility for specifications and coordination, and informs consultants of code requirements.</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "Standard of care",
+   "def": "The level of skill and diligence a reasonably prudent architect would exercise in the same community, time frame, and similar facts and circumstances; the law requires reasonable care, not perfection."
+  },
+  {
+   "term": "C corporation",
+   "def": "A legal entity separate from its members with shareholders, directors, and officers; shareholders are liable only to their investment but profits are taxed twice (corporate income and dividends)."
+  },
+  {
+   "term": "S corporation",
+   "def": "A corporation that passes income and losses directly to shareholders to avoid double taxation; limited to domestic small businesses with no more than 100 shareholders."
+  },
+  {
+   "term": "Joint venture",
+   "def": "A temporary association of two or more firms to complete a specific project; treated like a partnership and dissolved when the project is finished. AIA C101 is the joint venture agreement."
+  },
+  {
+   "term": "Chargeable ratio (utilization rate)",
+   "def": "Direct labor divided by total labor (direct + indirect + vacation/holiday/sick); about 65% is the firm-wide break-even, 75–85% for technical staff."
+  },
+  {
+   "term": "Aged accounts receivable",
+   "def": "A regularly updated list of invoices still unpaid after a set time, used to follow up with clients who have outstanding balances; an invoice over 90 days means lending money interest-free."
+  },
+  {
+   "term": "Accrual accounting",
+   "def": "Recognizes revenue and expenses when earned or incurred rather than when cash changes hands; the modified accrual method used by firms excludes earned-but-unbilled fees."
+  },
+  {
+   "term": "Agency",
+   "def": "A legal relationship in which the agent (architect) acts on behalf of the principal (owner) in dealings with a third party (contractor), empowering the agent to create legal relationships for the principal."
+  },
+  {
+   "term": "Negligence",
+   "def": "Failure to use due care; requires a legal duty between parties, breach of that duty, and that the breach caused the damage or injury."
+  },
+  {
+   "term": "Statute of repose",
+   "def": "A time limit that runs from the date a problem is first discovered, with an absolute outer cutoff from substantial completion, generally shorter than a statute of limitations."
+  },
+  {
+   "term": "Professional liability insurance",
+   "def": "Errors and omissions/malpractice coverage for negligence and mistakes such as incorrect specs; excludes intentional wrongful acts, exceeded cost estimates, and express warranties."
+  },
+  {
+   "term": "GMP (guaranteed maximum price)",
+   "def": "A contract feature where the contractor guarantees a maximum cost; if the project is completed for less, the owner shares in the savings. Available in CMc and design-build."
+  },
+  {
+   "term": "Construction Manager as Constructor (CMc / CM@Risk)",
+   "def": "Delivery method where the CM is the builder under a single owner agreement; priced only on cost-plus-fee with or without a GMP, with no stipulated-sum option."
+  },
+  {
+   "term": "Integrated Project Delivery (IPD)",
+   "def": "A collaborative method where all participants work together from conceptualization to move-in, relying on BIM; the owner often holds multiple agreements, unlike design-build's single agreement."
+  },
+  {
+   "term": "Bridging",
+   "def": "A design-build variation in which the owner's criteria architect (AE) develops project requirements and scope, then a design-build firm completes detailed documents and construction."
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "Three colleagues, who have worked together in a large firm serving institutional clients, have made the decision to start their own firm. One is a licensed architect and a great designer. The other two have experience in technical construction issues and are both excellent marketers. Their vision is to serve large institutional clients and grow the firm into providing service for international customers. Another goal of these owners is to protect their personal assets from potential lawsuits. What type of business organization would be best suited for the three firm owners to meet these goals?",
+   "options": [
+    "C corporation",
+    "sole proprietorship",
+    "S corporation",
+    "general partnership"
+   ],
+   "answer": 0,
+   "explanation": "A sole proprietorship is owned by one person, not multiple owners. An S corporation is limited to small business corporations and would not allow the anticipated international growth. A general partnership makes each partner personally responsible for business debts and liabilities. A C corporation best meets the growth demands of the firm while shielding the owners from personal liability."
+  },
+  {
+   "source": "manual",
+   "q": "A firm has performed design and construction administration services in the building of a new five-story library on the campus of a small college. After the owner moves in the equipment, furniture, and books, the floors of the library begin to deflect. When the books and equipment are removed, the floors return to their original position. A study commissioned by the owner and a careful review of the project documentation finds that the structural engineer included a dead load and a live load for the occupancy of the building in the floor calculations as required by code, but did not include concentrated loads for the shelving and books. Has the architect met the standard of care for this building?",
+   "options": [
+    "Yes, the owner is responsible for the loads imposed on the building by furniture, equipment, and books.",
+    "No, the architect is obligated to meet the standard of care and include elements that meet the requirements for this type of building.",
+    "Yes, the structural engineer, not the architect, is responsible for providing the proper calculations and design of the structural components of the building.",
+    "No, the architect should have made calculations to check the work of the engineer."
+   ],
+   "answer": 1,
+   "explanation": "The architect has not met the standard of care. The firm's contract with the owner holds the architect responsible for the design of the building, including the work of the structural engineer and any structural load requirements."
+  },
+  {
+   "source": "manual",
+   "q": "An architectural firm's practice consists of a wide range of building types from higher education to professional sports facilities to health care clinics. Over the years, the firm has designed football stadiums, basketball and ice hockey arenas, and tennis stadiums. Professional football is expanding the number of teams in three new U.S. markets and one international location to be determined. Of the following options, which is the single most effective way for this firm to begin its marketing effort to these potential clients?",
+   "options": [
+    "improve the firm's website to showcase sports facilities designed by the firm",
+    "post on social media",
+    "advertise in a sports magazine",
+    "visit team locations"
+   ],
+   "answer": 0,
+   "explanation": "Social media and magazine advertising do not target specific clients, and visiting team locations would not ensure contact with the owners (and international sites are not yet selected). The firm's long-standing reputation in sports facilities is best communicated through improvements to its website (the manual's full answer also included sending an electronic brochure to each new franchise owner and teaming with a local partner)."
+  },
+  {
+   "source": "manual",
+   "q": "For accounting purposes, a large plotter is considered",
+   "options": [
+    "a current asset",
+    "a fixed asset",
+    "a liability",
+    "an overhead expense"
+   ],
+   "answer": 1,
+   "explanation": "An asset is anything a business owns that can be given a value. A current asset is cash or an asset expected to convert to cash within one year, such as accounts receivable. An item used in the long term, such as a plotter, is a fixed asset. A liability is a claim against the assets of a business, and an overhead expense (rent, power, telephone) is incurred to keep the business operating whether or not revenue is generated."
+  },
+  {
+   "source": "manual",
+   "q": "An architect can determine which clients have not paid by looking at the",
+   "options": [
+    "aged accounts receivable",
+    "balance sheet",
+    "cash flow statement",
+    "income statement"
+   ],
+   "answer": 0,
+   "explanation": "Aged accounts receivable are accounts with invoices still unpaid after a certain length of time, such as 90 days. A list of aged accounts receivable should be kept and regularly updated and used to follow up with clients who have outstanding invoices."
+  },
+  {
+   "source": "manual",
+   "q": "According to the legal concept of implied duties, which of the following should an architect be diligent about following when conducting construction observation?",
+   "options": [
+    "performing only those actions related to the contractor and site visitation that are explicitly required by the General Conditions",
+    "notifying the contractor if the architect thinks there is poor quality construction",
+    "making suggestions to the contractor about the processes by which work should be carried out",
+    "notifying a subcontractor directly if a dangerous situation is observed with the subcontractor's work"
+   ],
+   "answer": 1,
+   "explanation": "The architect has a duty to cooperate with the contractor even if an action is not in the General Conditions, so option 1 is wrong. The architect should not advise the contractor about methods of construction, so option 3 is wrong. If a safety problem is observed, the architect should notify the contractor, not the subcontractor, so option 4 is wrong. Notifying the contractor of poor quality construction (along with coordinating separate contractors and giving the contractor information about local laws) is a reasonable implied duty."
+  },
+  {
+   "source": "manual",
+   "q": "A community college district wants to build a new campus, which will be financed through local and state bonds. The most important considerations are controlling costs and sharing in any savings that the contractor may realize as the project progresses. Transparency of costs is also important, as board members will follow the project carefully. State laws have established minimum quality standards for the project. What is the best method of project delivery under these conditions?",
+   "options": [
+    "construction manager as constructor (CMc) with a guaranteed maximum price (GMP)",
+    "construction manager as adviser (CMa)",
+    "design-build",
+    "design-bid-build"
+   ],
+   "answer": 0,
+   "explanation": "In the CMa method the CM does not act as the contractor and cannot directly control costs. In design-bid-build the cost is fixed once the contract is signed, with no opportunity to share savings. A GMP lets the owner control costs and share savings; both design-build and CMc allow a GMP, but state law's minimum quality standards rule out design-build (where the builder could substitute lower-quality materials), leaving CMc with a GMP."
+  },
+  {
+   "source": "manual",
+   "q": "Which series of AIA contract documents includes a joint venture agreement between two architecture firms?",
+   "options": [
+    "A-series",
+    "B-series",
+    "C-series",
+    "D-series"
+   ],
+   "answer": 2,
+   "explanation": "AIA documents are organized by end user: A-series owner-contractor, B-series owner-architect, C-series other agreements, D-series miscellaneous, E-series exhibits, G-series contract administration/project management forms. An agreement involving an architect but not an owner is part of the C-series; AIA Document C101 is the Joint Venture Agreement for Professional Services."
+  },
+  {
+   "source": "manual",
+   "q": "The owner of a proposed five-acre office park is developing the property in phases. A consultant developed a master plan, and the owner has signed the first tenant. To control costs and expedite construction of the first building, the owner selected a design-build delivery method using a GMP, with an architect and contractor who have worked together on design-bid-build but not design-build projects. Of the following, which is most likely to become a problem or risk for the architect?",
+   "options": [
+    "the guaranteed maximum price",
+    "the type of agreement used between the architect and contractor",
+    "rejection of nonconforming work",
+    "the certificate of substantial completion"
+   ],
+   "answer": 1,
+   "explanation": "The GMP is provided by the contractor, and under design-build the duties of rejecting nonconforming work and issuing the certificate of substantial completion become the owner's. Because the architect and contractor have not worked as a design-build team, the major issues are the type of agreement used between them, providing adequate design staff for the expedited schedule, and coordinating communication and documentation with the contractor's staff."
+  },
+  {
+   "source": "extra",
+   "q": "A firm wants the limited liability of a corporation but the pass-through taxation of a partnership, with members able to choose non-member managers. Which structure best fits?",
+   "options": [
+    "C corporation",
+    "Limited liability company (LLC)",
+    "General partnership",
+    "Sole proprietorship"
+   ],
+   "answer": 1,
+   "explanation": "An LLC combines partnership/sole-proprietorship pass-through taxation with corporate-style limited liability, and unlike a partnership it permits a non-member to serve as manager."
+  },
+  {
+   "source": "extra",
+   "q": "Under the AIA Code of Ethics, which tier consists of specific, mandatory statements whose violation is grounds for discipline?",
+   "options": [
+    "Canons",
+    "Ethical Standards",
+    "Rules of Conduct",
+    "Bylaws"
+   ],
+   "answer": 2,
+   "explanation": "Canons are broad principles and Ethical Standards are aspirational goals, but Rules of Conduct are mandatory; violating a Rule of Conduct is grounds for discipline."
+  },
+  {
+   "source": "extra",
+   "q": "An employer with how many employees must provide up to 12 weeks of unpaid leave under the Family and Medical Leave Act (FMLA)?",
+   "options": [
+    "15 or more",
+    "20 or more",
+    "50 or more",
+    "100 or more"
+   ],
+   "answer": 2,
+   "explanation": "The FMLA applies to companies with 50 or more employees, requiring up to 12 weeks of unpaid leave for child, spousal, or parental care or a serious health condition."
+  },
+  {
+   "source": "extra",
+   "q": "For an architect to be found negligent, which three conditions must be established?",
+   "options": [
+    "A signed contract, a building permit, and a code violation",
+    "A legal duty, breach of that duty, and that the breach caused the damage",
+    "Intent to harm, financial loss, and a witness",
+    "A statute of repose, a statute of limitations, and privity"
+   ],
+   "answer": 1,
+   "explanation": "Negligence requires a legal duty between the parties, a breach of that duty, and proof that the breach was the cause of the damage or injury suffered."
+  },
+  {
+   "source": "extra",
+   "q": "What does professional liability (errors and omissions) insurance typically exclude?",
+   "options": [
+    "Mistakes on drawings",
+    "Incorrect specifications",
+    "Claims that cost estimates were exceeded and express warranties",
+    "Ordinary negligence"
+   ],
+   "answer": 2,
+   "explanation": "E&O insurance covers negligence, drawing mistakes, and incorrect specifications, but it excludes intentional wrongful acts, claims for exceeded cost estimates, and claims arising from express warranties."
+  },
+  {
+   "source": "extra",
+   "q": "Which delivery method is priced only as cost-plus-fee with or without a GMP (no stipulated-sum option) and is also called CM at Risk?",
+   "options": [
+    "Design-bid-build",
+    "Construction Manager as Adviser (CMa)",
+    "Construction Manager as Constructor (CMc)",
+    "Integrated project delivery"
+   ],
+   "answer": 2,
+   "explanation": "In CMc the construction manager is the builder under a single owner agreement, and the only pricing options are cost-plus-fee with or without a GMP; the no-GMP version is commonly called Construction Manager at Risk."
+  },
+  {
+   "source": "extra",
+   "q": "A firm's whole-firm chargeable (utilization) ratio is generally considered the break-even point at approximately what level?",
+   "options": [
+    "35%",
+    "50%",
+    "65%",
+    "85%"
+   ],
+   "answer": 2,
+   "explanation": "A chargeable ratio of about 65% for the whole firm is generally considered the break-even point; technical staff should be higher, in the 75–85% range, while principals are lower."
+  },
+  {
+   "source": "extra",
+   "q": "The current ratio is calculated as total current assets divided by total current liabilities. What value is generally regarded as the minimum acceptable level?",
+   "options": [
+    "0.5",
+    "1.0",
+    "1.5",
+    "2.0"
+   ],
+   "answer": 1,
+   "explanation": "A current ratio of 1.5 or more indicates a healthy business, while 1.0 is about the minimum acceptable level for meeting current obligations."
+  },
+  {
+   "source": "extra",
+   "q": "In the agency relationship of a typical construction project, who is the third party?",
+   "options": [
+    "The architect",
+    "The owner",
+    "The contractor",
+    "The lender"
+   ],
+   "answer": 2,
+   "explanation": "In agency, the architect is the agent acting on behalf of the principal (the owner) in dealings with the third party, which is the contractor."
+  },
+  {
+   "source": "extra",
+   "q": "Which best distinguishes a statute of repose from a statute of limitations?",
+   "options": [
+    "A statute of repose has no time limit at all",
+    "A statute of repose runs from the date the problem is discovered and has a shorter outer cutoff",
+    "A statute of repose only applies to breach of contract",
+    "A statute of repose always begins at substantial completion regardless of discovery"
+   ],
+   "answer": 1,
+   "explanation": "A statute of repose is generally shorter, begins when the problem is first discovered, and has an absolute outer cutoff measured from substantial completion, whereas a statute of limitations sets a fixed period often running from substantial completion."
+  },
+  {
+   "source": "extra",
+   "q": "How does integrated project delivery (IPD) most fundamentally differ from design-build regarding the owner's contracts?",
+   "options": [
+    "IPD always uses a single agreement; design-build uses multiple",
+    "IPD often uses multiple agreements with independent firms; design-build always uses a single agreement",
+    "Both always use exactly one agreement",
+    "Neither uses written agreements"
+   ],
+   "answer": 1,
+   "explanation": "In IPD the owner often holds multiple agreements with independent design and construction firms, whereas in design-build the owner always has only one agreement with a single design-build entity."
+  },
+  {
+   "source": "extra",
+   "q": "By what date must an employer furnish each employee with Form W-2, Wage and Tax Statement?",
+   "options": [
+    "December 31",
+    "January 31",
+    "April 15",
+    "July 1"
+   ],
+   "answer": 1,
+   "explanation": "The employer must send Form W-2 to each employee no later than January 31 each year for use in preparing personal taxes."
+  },
+  {
+   "source": "extra",
+   "q": "When the architect contracts directly with a consultant and is concerned about delayed owner payments affecting the consultant, which contract provision is commonly used?",
+   "options": [
+    "A liquidated damages clause",
+    "A pay-when-paid clause",
+    "An indemnification clause",
+    "A betterment clause"
+   ],
+   "answer": 1,
+   "explanation": "When the architect holds the prime contract and pays consultants, a pay-when-paid clause states the consultant will be paid when payments are received from the owner, protecting the architect's cash flow."
+  },
+  {
+   "source": "extra",
+   "q": "Building copyright protection under the Architectural Works Copyright Protection Act applies to buildings erected after which date?",
+   "options": [
+    "December 1, 1976",
+    "December 1, 1990",
+    "January 1, 2000",
+    "July 4, 1989"
+   ],
+   "answer": 1,
+   "explanation": "The Architectural Works Copyright Protection Act established copyright for the building itself, applying to buildings erected after December 1, 1990, covering the overall form, arrangement, and composition of spaces and elements."
+  },
+  {
+   "source": "extra",
+   "q": "Which IRS test does NOT directly determine whether a worker is an employee or an independent contractor?",
+   "options": [
+    "Behavioral control",
+    "Financial control",
+    "The relationship between worker and employer",
+    "The worker's level of formal education"
+   ],
+   "answer": 3,
+   "explanation": "The IRS uses three broad areas—behavioral control, financial control, and the relationship between the worker and employer—to classify a worker; level of formal education is not one of these tests."
+  },
+  {
+   "source": "extra",
+   "q": "In a design-build project using AIA documents, who is responsible for issuing the certificate of substantial completion?",
+   "options": [
+    "The architect",
+    "The owner",
+    "The design-build entity's contractor",
+    "The structural engineer"
+   ],
+   "answer": 1,
+   "explanation": "Under design-build the owner assumes construction administration duties normally done by the architect, including certifying substantial completion using AIA Document G744, the Certificate of Substantial Completion for a Design-Build Project."
+  }
+ ]
+}

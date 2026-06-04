@@ -1,0 +1,395 @@
+{
+ "code": "PDD",
+ "slug": "pdd",
+ "title": "Project Development &amp; Documentation",
+ "lede": "This division covers how a designed building is integrated with its structural, mechanical, plumbing, electrical, and specialty systems and then translated into coordinated construction drawings, specifications, and a final regulatory and cost review.",
+ "study": "<h3>Building Systems Integration (HVAC, Plumbing, Water)</h3>\n<ul>\n<li><strong>Mechanical room sizing:</strong> all-air/air-water systems need a mechanical room of <strong>3%–10%</strong> of served building area; all-water systems need <strong>1%–3%</strong>. Low end = apartments/hotels; high end = labs. Cooling towers ≈ 0.2%–1% of area, located on roof/outside.</li>\n<li><strong>Boilers/chillers</strong> are heavy, noisy, vibrating — locate on lower floors near an exterior wall (combustion air), service access, and the chimney. Equipment rooms typically need 12–18 ft height.</li>\n<li><strong>Duct sizing (low-pressure):</strong> allow roughly 10–20 ft² cross-section per 10,000 ft² of floor served (supply + return). Round ducts are more efficient; rectangular fit ceilings/chases better. <strong>Static head</strong> = pressure to overcome duct friction, measured in inches of water.</li>\n<li><strong>Plenum layers</strong> (top to bottom): ductwork below structure, then sprinkler/plumbing (4–6 in), then recessed luminaires, then ceiling (~2 in). Minimize plenum depth to reduce floor-to-floor height. Return-air plenums prohibit exposed combustibles — wiring needs conduit or <strong>plenum-rated</strong> jacket.</li>\n<li><strong>Thermostats:</strong> ~48 in AFF (44 in with obstruction), away from exterior walls/heat sources.</li>\n<li><strong>Water pressure:</strong> 1 ft of static head = <strong>0.433 psi</strong>; 1 psi = 2.3 ft. City mains ≈ 50 psi. <strong>Upfeed</strong> systems rely on main pressure, practical limit ~40–60 ft tall; <strong>downfeed</strong> pumps water to a roof tank and gravity-feeds (max zone ~138 ft before pressure-reducing valves).</li>\n<li><strong>Copper pipe grades:</strong> Type K = thickest (underground); Type L = standard building plumbing; Type M = thinnest (low pressure). Plastics: PEX & CPVC indoors; ABS & PE for underground/exterior only.</li>\n<li><strong>Valves:</strong> gate (full on/off, low friction), globe (variable flow, high friction), check (one-way, prevents backflow), angle (single-handle faucet). Pressure reducers needed above ~60 psi.</li>\n</ul>\n\n<h3>Specialty Systems (Fire, Lighting, Acoustics)</h3>\n<ul>\n<li><strong>Sprinklers required</strong> in buildings over 75 ft tall and in hotels. Four types: wet pipe (most common), dry pipe (freezing areas), pre-action (water-sensitive areas), deluge (high-hazard, all heads open). NFPA 13 classes: light, ordinary, extra hazard.</li>\n<li><strong>Light-hazard coverage:</strong> 1 sprinkler per <strong>225 ft²</strong> if hydraulically calculated (200 ft² otherwise; 130 ft² for open-wood joist). Max spacing 15 ft; min 4 in from a partition.</li>\n<li><strong>Standpipe classes (IBC 905):</strong> Class I = dry, 2½ in outlets for firefighters; Class II = wet, 1½ in for occupants; Class III = combination (both outlets). Class III generally required where highest story floor is &gt;30 ft above (or lowest &gt;30 ft below) fire-dept access.</li>\n<li><strong>Fire extinguishers:</strong> Class A (ordinary combustibles), B (flammable liquids), C (electrical), D (combustible metals); mount within 75 ft of all areas.</li>\n<li><strong>Lighting distribution (CIE):</strong> direct = 90–100% down; indirect = 90–100% up. <strong>Intumescent</strong> materials expand in fire to seal gaps.</li>\n</ul>\n\n<h3>Structural Fundamentals</h3>\n<ul>\n<li><strong>Loads:</strong> dead (permanent weight), live (occupancy/use), plus wind, seismic, snow, soil, thermal, dynamic. IBC requires a 20 psf partition load where live load ≤80 psf and partitions may move.</li>\n<li><strong>Live-load reduction</strong> uses L₀ and K_LL; floor L cannot drop below 0.5L₀ (one floor) / 0.4L₀ (multiple). Not allowed for public assembly ≤100 psf or parking garages. Alternate method: r = 0.08, max 40% (horizontal members) / 60% (vertical).</li>\n<li><strong>Roof live load</strong> min = 12 psf; reduced by R₁ (tributary area) and R₂ (slope).</li>\n<li><strong>Beams:</strong> simply supported, overhanging, and cantilever are <strong>statically determinate</strong> (solvable by equilibrium); continuous and fixed-end are indeterminate. Max moment occurs where shear = 0. Deflection limits: live load ~L/360, total load ~L/240.</li>\n<li><strong>Columns:</strong> slenderness ratio = unbraced length / least radius of gyration; failure is by buckling about the weak axis. Euler's equation predicts buckling load.</li>\n<li><strong>Building drift</strong> from wind should not exceed ~1/500 of building height.</li>\n</ul>\n\n<h3>Construction Documentation</h3>\n<ul>\n<li><strong>Drawings show</strong> configuration, size, shape, dimensions, and location; <strong>specifications</strong> describe quality of materials/workmanship and methods. They are <strong>complementary</strong> — each incomplete without the other, never duplicate.</li>\n<li><strong>Datum:</strong> first floor is conventionally set at elevation <strong>100 ft</strong>; benchmark = fixed elevation reference. Site plan shows survey control points.</li>\n<li><strong>U.S. National CAD Standard (NCS)</strong> = NIBS + AIA + CSI; includes AIA CAD layer guidelines and the CSI <strong>Uniform Drawing System (UDS)</strong>. <strong>NBIMS-US</strong> standardizes BIM data exchange.</li>\n<li><strong>UDS sheet ID</strong> = 5 characters: discipline letter, subcategory letter/hyphen, then a digit drawing-type code (0 general, 1 plans, 2 elevations, 3 sections, 4 large-scale, 5 details, 6 schedules/diagrams, 9 3-D) and a 2-digit sequence (01–99).</li>\n<li><strong>Sheet sizes:</strong> architectural (A–E), ANSI (federal projects), ISO (metric/other countries).</li>\n<li><strong>Detailing considerations:</strong> design intent, structural integrity, safety, durability, code, trade sequence, tolerances, clearances, cost/life-cycle cost, material availability, movement/substrate, moisture, thermal (avoid heat bridges), sustainability.</li>\n<li><strong>Coordination</strong> of architectural + consultant drawings is the architect's (usually project manager's) responsibility. Project changes need owner's <strong>written authorization</strong>; extra services per AIA B101.</li>\n</ul>\n\n<h3>Project Manual &amp; Specifications</h3>\n<ul>\n<li><strong>Project manual</strong> = everything except the drawings; four parts: bidding requirements, contract forms, general/supplementary conditions, technical specifications. Bidding requirements are <strong>not</strong> contract documents.</li>\n<li><strong>Specification types:</strong> <strong>Prescriptive (closed)</strong> — proprietary, base-bid-with-alternates, approved-equal. <strong>Performance (open)</strong> — pure performance, descriptive, reference standard. Public projects favor open specs (≥3 products listed) for competitive bidding.</li>\n<li><strong>MasterFormat</strong> (CSI/CSC) organizes the 50 divisions: 00 procurement, 01 general requirements, 03 concrete, 04 masonry, 05 metals, 06 wood/plastics, 07 thermal &amp; moisture, 08 openings, 09 finishes, 22 plumbing, 23 HVAC, 26 electrical, 28 electronic safety/security.</li>\n<li><strong>SectionFormat</strong> = three parts: <strong>Part 1 General</strong> (submittals, QA, warranties), <strong>Part 2 Products</strong> (materials, manufacturers, fabrication), <strong>Part 3 Execution</strong> (installation, field QC, cleaning).</li>\n<li><strong>SDS</strong> (safety data sheet, formerly MSDS) — 16 standardized sections, complies with GHS/OSHA. Avoid exculpatory clauses; specify result OR product, never both.</li>\n</ul>\n\n<h3>Detailed Regulatory &amp; Cost Reviews</h3>\n<ul>\n<li>By the CD phase, broad code items (occupancy, occupant load, height/area, fire separations, egress, structure) should already be set; the final review confirms detailing, specialty regulations, and accessibility.</li>\n<li><strong>Accessibility tip:</strong> do not detail to maximums/minimums — use the midpoint of allowable ranges (e.g., 1:13 or 1:14 ramp instead of 1:12).</li>\n<li><strong>Cost control:</strong> carry a <strong>1%–5% contingency</strong> to set a target budget. If over budget: cut elements, value-engineer, or use add/deduct alternates. In design-bid-build the architect bears redesign cost if the budget is exceeded.</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "Static head",
+   "def": "Water pressure expressed as a column height; 1 ft of head = 0.433 psi and 1 psi = 2.3 ft. Used to find pressure gains/losses with elevation in plumbing systems."
+  },
+  {
+   "term": "Upfeed vs. downfeed system",
+   "def": "Upfeed relies directly on water-main pressure (practical limit ~40–60 ft tall); downfeed pumps water to a high tank and feeds fixtures by gravity, with a max zone height ~138 ft before pressure-reducing valves are needed."
+  },
+  {
+   "term": "Copper pipe grades (K, L, M)",
+   "def": "Type K has the thickest walls (underground service), Type L is standard for most building plumbing, and Type M is thinnest (low-pressure branch lines)."
+  },
+  {
+   "term": "Plenum",
+   "def": "The space between a suspended ceiling and the structure above, used for ducts, piping, wiring, and recessed lighting; in return-air plenums exposed combustibles are prohibited and wiring must be plenum-rated or in conduit."
+  },
+  {
+   "term": "Standpipe classes",
+   "def": "IBC 905 classes: Class I (dry, 2½ in outlets for firefighters), Class II (wet, 1½ in outlets for occupants), and Class III (combination with both)."
+  },
+  {
+   "term": "Live-load reduction",
+   "def": "Code-permitted reduction of design live load based on tributary area and element factor (K_LL); generally limited to not less than 0.5L₀ (one floor) and prohibited for public assembly ≤100 psf and parking garages."
+  },
+  {
+   "term": "Slenderness ratio",
+   "def": "A column's unbraced length divided by its least radius of gyration; the key factor in buckling, which occurs about the weak axis."
+  },
+  {
+   "term": "Statically determinate beam",
+   "def": "A beam whose reactions can be found using only the equations of equilibrium (simply supported, overhanging, cantilever); continuous and fixed-end beams are indeterminate."
+  },
+  {
+   "term": "Datum / benchmark",
+   "def": "A benchmark is a fixed elevation reference point; the building's first floor is conventionally set as a datum at elevation 100 ft so foundation elevations stay positive."
+  },
+  {
+   "term": "Uniform Drawing System (UDS)",
+   "def": "The CSI-developed component of the U.S. National CAD Standard that standardizes drawing-set organization and the 5-character sheet-numbering system (discipline, subcategory, drawing-type digit, two-digit sequence)."
+  },
+  {
+   "term": "MasterFormat",
+   "def": "The CSI/CSC standard organizing specification content into numbered divisions (e.g., 03 Concrete, 09 Finishes, 23 HVAC, 26 Electrical) for specifying, estimating, and filing."
+  },
+  {
+   "term": "SectionFormat",
+   "def": "The three-part structure of each specification section: Part 1 General, Part 2 Products, Part 3 Execution."
+  },
+  {
+   "term": "Prescriptive vs. performance specification",
+   "def": "Prescriptive (closed) specs name exact products/brands; performance (open) specs state required results and leave the means to the contractor. Public work favors open specs to encourage competitive bidding."
+  },
+  {
+   "term": "Safety Data Sheet (SDS)",
+   "def": "Manufacturer-prepared product safety information in 16 standardized sections, compliant with the GHS and OSHA's Hazard Communication Standard (formerly the MSDS)."
+  },
+  {
+   "term": "Add/deduct alternates",
+   "def": "Priced options on a bid form; deduct alternates remove scope to bring a high bid within budget, while add alternates let an owner add scope when the bid comes in under budget."
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "<p>Water enters a supply system from a water main with a pressure of 45 lbf/in². Ignoring loss due to friction, the pressure available to operate a fixture located 40 ft higher than the main is</p>",
+   "options": [
+    "28 psi",
+    "31 psi",
+    "35 psi",
+    "38 psi"
+   ],
+   "answer": 0,
+   "explanation": "The pressure loss between the main and the fixture equals 40 ft of static head. Using 0.433 psi per foot of static head, the loss is (40 ft)(0.433 psi/ft) = 17.3 psi. The pressure at the fixture is 45 psi − 17.3 psi ≈ 28 psi."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Find the uniform load on a typical interior beam supporting the floor shown. Do not include the weight of the beam.</p>",
+   "options": [
+    "504 lbf/ft",
+    "528 lbf/ft",
+    "552 lbf/ft",
+    "576 lbf/ft"
+   ],
+   "answer": 3,
+   "explanation": "From Table 33.1 the floor weighs: quarry tile 5.8 + concrete 62.5 (5 in × 12.5) + steel deck 2.5 + suspended ceiling 1.0 = 71.8 psf, rounded to 72 psf. Beams are 8 ft apart, so each beam supports an 8-ft-wide strip: (8 ft²)(72 lbf/ft²) per foot = 576 lbf/ft."
+  },
+  {
+   "source": "manual",
+   "q": "<p>What live load should be used to design an interior beam that supports 225 ft² of office space, a live load of 50 psf, and a dead load of 72 psf? Calculate and compare both code methods.</p>",
+   "options": [
+    "25 psf",
+    "34 psf",
+    "47 psf",
+    "64 psf"
+   ],
+   "answer": 2,
+   "explanation": "Because the live load is under 100 psf and the space is neither public assembly nor a parking garage, reduction is allowed. With K_LL = 2 for an interior beam, the standard method gives about 47.86 psf, above the 0.5L₀ = 25 psf limit. The alternate method limits the reduction to the least of 40%, the formula value, and 6%, so the load is 50 − (0.06)(50) = 47 psf."
+  },
+  {
+   "source": "manual",
+   "q": "<p>What roof live load should be used to design a column that supports 450 ft² of a roof with a slope of 5 in of rise per foot of run? Calculate the reduction factors for tributary area and slope, and then find the roof live load.</p>",
+   "options": [
+    "6.35 psf",
+    "9.53 psf",
+    "14.3 psf",
+    "21.5 psf"
+   ],
+   "answer": 2,
+   "explanation": "R₁ = 1.2 − 0.001A = 1.2 − (0.001)(450) = 0.75 and R₂ = 1.2 − 0.05F = 1.2 − (0.05)(5) = 0.95. L_r = 20·R₁·R₂ = 20(0.75)(0.95) ≈ 14.25 psf (14.3 psf), which exceeds the 12 psf minimum, so use 14.3 psf."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A retaining wall 8 ft high is retaining free-draining silty sand. From Table 33.4, an active pressure of 45 psf/ft may be used for the silty sand. What is the total horizontal load exerted on the wall?</p>",
+   "options": [
+    "650 plf",
+    "850 plf",
+    "1110 plf",
+    "1440 plf"
+   ],
+   "answer": 3,
+   "explanation": "The pressure at the bottom is (8 ft)(45 psf/ft) = 360 psf. The pressure distribution is triangular, so the total horizontal load per linear foot is (360 psf / 2)(8 ft) = 1440 plf, acting at one-third the height from the base."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Find the approximate reactions of the beam shown.</p>",
+   "options": [
+    "R1 = 8000 lbf, R2 = 2000 lbf",
+    "R1 = 9000 lbf, R2 = 3600 lbf",
+    "R1 = 9500 lbf, R2 = 500 lbf",
+    "R1 = 11,000 lbf, R2 = 1600 lbf"
+   ],
+   "answer": 3,
+   "explanation": "Summing moments about R1 eliminates one unknown; the loads create clockwise (positive) moments and reaction R2 a counterclockwise (negative) moment, and the sum must equal zero. Solving and then using ΣFvertical = 0 to find the other reaction gives R1 ≈ 11,000 lbf and R2 ≈ 1600 lbf."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A 4 × 6 structural steel column is 9 ft 6 in long. The column's least radius of gyration is 1.21 in. What is approximately the column's slenderness ratio?</p>",
+   "options": [
+    "94",
+    "113",
+    "135",
+    "162"
+   ],
+   "answer": 0,
+   "explanation": "The slenderness ratio is the unbraced length divided by the least radius of gyration. With length 9 ft 6 in = 114 in and r = 1.21 in, the ratio is 114 / 1.21 ≈ 94."
+  },
+  {
+   "source": "extra",
+   "q": "<p>An all-air HVAC system serves a 100,000 ft² office building. Approximately what floor area should be allotted for the central mechanical equipment room(s)?</p>",
+   "options": [
+    "About 200–500 ft²",
+    "About 1,000–3,000 ft²",
+    "About 3,000–10,000 ft²",
+    "About 15,000–20,000 ft²"
+   ],
+   "answer": 2,
+   "explanation": "All-air and air-water systems require a mechanical room of roughly 3% to 10% of the served building area. For 100,000 ft², that is about 3,000 to 10,000 ft²."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which copper pipe grade is most commonly used for the general plumbing distribution within a building?</p>",
+   "options": [
+    "Type K",
+    "Type L",
+    "Type M",
+    "Type DWV"
+   ],
+   "answer": 1,
+   "explanation": "Type K (thickest) is used underground where extra strength is needed and Type M (thinnest) only for low-pressure branches; Type L is the grade most commonly used throughout a building's plumbing system."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A valve that allows water to flow in only one direction, preventing backflow that could contaminate a potable supply, is a</p>",
+   "options": [
+    "gate valve",
+    "globe valve",
+    "check valve",
+    "angle valve"
+   ],
+   "answer": 2,
+   "explanation": "A check valve operates automatically to permit flow in one direction only, which is why it is used to prevent backflow contamination of potable water."
+  },
+  {
+   "source": "extra",
+   "q": "<p>According to the IBC, automatic fire sprinkler systems are generally required in buildings taller than</p>",
+   "options": [
+    "55 ft",
+    "65 ft",
+    "75 ft",
+    "100 ft"
+   ],
+   "answer": 2,
+   "explanation": "The IBC requires sprinklers in buildings over 75 ft high and in hotels, among other occupancies."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A Class II standpipe system is best described as</p>",
+   "options": [
+    "a dry system with 2½ in outlets intended for fire department use",
+    "a wet system with 1½ in outlets and hose intended for use by building occupants",
+    "a combination system with both 1½ in and 2½ in outlets",
+    "a system used only in open parking garages subject to freezing"
+   ],
+   "answer": 1,
+   "explanation": "Per IBC 905, Class II is a wet standpipe directly connected to a water supply with 1½ in outlets and hose for occupant use; Class I is the dry 2½ in firefighter system and Class III is the combination."
+  },
+  {
+   "source": "extra",
+   "q": "<p>In a return-air plenum above a suspended ceiling, ordinary plastic-jacketed communication wiring must be</p>",
+   "options": [
+    "left exposed for easy access",
+    "run in steel conduit or replaced with plenum-rated cabling",
+    "coated with intumescent paint",
+    "supported only by metal hangers"
+   ],
+   "answer": 1,
+   "explanation": "Codes prohibit exposed combustibles in return-air plenums because smoke spreads quickly; plastic-coated wiring must be enclosed in steel conduit, or plenum-rated (e.g., Teflon-jacketed) cabling must be used."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which beam type is statically indeterminate and therefore cannot be solved using only the equations of equilibrium?</p>",
+   "options": [
+    "Simply supported beam",
+    "Overhanging beam",
+    "Cantilever beam",
+    "Continuous beam"
+   ],
+   "answer": 3,
+   "explanation": "Simply supported, overhanging, and cantilever beams are statically determinate. Continuous (and fixed-end) beams are indeterminate and require more complex methods."
+  },
+  {
+   "source": "extra",
+   "q": "<p>On a moment diagram of a beam, the maximum bending moment occurs at the point where</p>",
+   "options": [
+    "the shear diagram crosses zero",
+    "a concentrated load is applied",
+    "the reaction is largest",
+    "the deflection is zero"
+   ],
+   "answer": 0,
+   "explanation": "Maximum moment occurs where the shear diagram passes through zero, which is the point of greatest tendency to fail in bending."
+  },
+  {
+   "source": "extra",
+   "q": "<p>By convention, the first floor of a building is set at what datum elevation for developing construction drawings?</p>",
+   "options": [
+    "0 ft",
+    "50 ft",
+    "100 ft",
+    "1000 ft"
+   ],
+   "answer": 2,
+   "explanation": "The first floor is conventionally assigned an elevation of 100 ft so that foundation and basement elevations remain positive numbers while upper floors exceed 100 ft."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Under the Uniform Drawing System (UDS), the third character of a sheet number is a digit indicating the drawing type. Which digit designates a section?</p>",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "answer": 2,
+   "explanation": "In the UDS, 1 = plans, 2 = elevations, 3 = sections, 4 = large-scale views, 5 = details, 6 = schedules/diagrams, and 9 = 3-D representations."
+  },
+  {
+   "source": "extra",
+   "q": "<p>The U.S. National CAD Standard (NCS) was a joint effort of which three organizations?</p>",
+   "options": [
+    "NFPA, ASTM, and UL",
+    "NIBS, AIA, and CSI",
+    "ICC, ANSI, and ISO",
+    "AISC, ACI, and AWI"
+   ],
+   "answer": 1,
+   "explanation": "The NCS combines the AIA's CAD layer guidelines, CSI's Uniform Drawing System, and NIBS's BIM/plotting guidelines—developed jointly by NIBS, AIA, and CSI."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which document is NOT considered part of the contract documents even though it is typically bound into the project manual?</p>",
+   "options": [
+    "The owner-contractor agreement",
+    "The general conditions of the contract",
+    "The bidding requirements (invitation and instructions to bidders)",
+    "The technical specifications"
+   ],
+   "answer": 2,
+   "explanation": "Bidding requirements such as the invitation to bid and instructions to bidders are included in the project manual for reference but are not part of the contract documents."
+  },
+  {
+   "source": "extra",
+   "q": "<p>In the CSI SectionFormat, instructions for how a product is to be installed, applied, field-tested, and cleaned appear in</p>",
+   "options": [
+    "Part 1 – General",
+    "Part 2 – Products",
+    "Part 3 – Execution",
+    "Division 00 – Procurement Requirements"
+   ],
+   "answer": 2,
+   "explanation": "SectionFormat's Part 3, Execution, covers examination, preparation, installation, field quality control, adjusting, cleaning, and protection of the finished work."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A public agency project typically requires which type of specification to satisfy competitive-bidding requirements?</p>",
+   "options": [
+    "A proprietary specification naming a single manufacturer",
+    "An open (performance) specification, generally listing at least three products",
+    "A base-bid specification with no alternates allowed",
+    "A descriptive specification that prohibits substitutions"
+   ],
+   "answer": 1,
+   "explanation": "Public projects almost always use open/performance specifications to encourage competitive bidding; when products are named, at least three options are generally listed."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which MasterFormat division covers thermal and moisture protection?</p>",
+   "options": [
+    "Division 05",
+    "Division 07",
+    "Division 09",
+    "Division 23"
+   ],
+   "answer": 1,
+   "explanation": "In MasterFormat, Division 05 is Metals, Division 07 is Thermal and Moisture Protection, Division 09 is Finishes, and Division 23 is HVAC."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A reference standard specification describes a product by</p>",
+   "options": [
+    "naming a single proprietary brand the contractor must use",
+    "requiring conformance to standards published by an authority such as ASTM, ANSI, or UL",
+    "listing only the required test results without any standards",
+    "describing fabrication in full custom written detail"
+   ],
+   "answer": 1,
+   "explanation": "A reference standard specification (a form of descriptive spec) requires a material to meet recognized standards from bodies such as ASTM, ANSI, or UL, incorporating all of that standard's requirements by citation."
+  },
+  {
+   "source": "extra",
+   "q": "<p>When detailing accessible elements, a recommended way to avoid tolerance problems is to</p>",
+   "options": [
+    "always detail to the exact required maximum or minimum",
+    "use the midpoint of an allowable range (e.g., a 1:13 or 1:14 ramp instead of 1:12)",
+    "omit dimensions and rely on the contractor's judgment",
+    "specify only proprietary accessible products"
+   ],
+   "answer": 1,
+   "explanation": "Detailing to exact maximums/minimums leaves no room for construction tolerances; using the midpoint of allowable ranges (such as a gentler ramp slope) provides a margin for compliance."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A safety data sheet (SDS) is organized into how many standardized sections and complies with which system?</p>",
+   "options": [
+    "10 sections, complying with LEED",
+    "16 sections, complying with the GHS and OSHA Hazard Communication Standard",
+    "8 sections, complying with ASTM",
+    "20 sections, complying with the IBC"
+   ],
+   "answer": 1,
+   "explanation": "An SDS (formerly MSDS) presents product safety information in 16 standardized sections formatted to comply with the Globally Harmonized System (GHS) and OSHA's Hazard Communication Standard."
+  },
+  {
+   "source": "extra",
+   "q": "<p>If a design-bid-build project's low bid exceeds the owner's budget and the architect carried a budget contingency, the architect's documented target budget would typically have been set</p>",
+   "options": [
+    "equal to the owner's stated budget",
+    "1%–5% below the owner's stated budget",
+    "10%–15% above the owner's stated budget",
+    "at whatever the lowest responsible bid turns out to be"
+   ],
+   "answer": 1,
+   "explanation": "Architects commonly include a 1% to 5% contingency, designing to a target budget slightly below the owner's stated budget to cushion against bids coming in higher than expected."
+  },
+  {
+   "source": "extra",
+   "q": "<p>To bring a design-bid-build project's high bid back within budget, an architect can incorporate which bidding device listed on the bid form?</p>",
+   "options": [
+    "An add alternate",
+    "A deduct alternate",
+    "A unit price increase",
+    "A proprietary substitution"
+   ],
+   "answer": 1,
+   "explanation": "Deduct alternates remove scope to lower cost when a bid exceeds the budget; add alternates are used to add scope when the bid comes in under budget."
+  }
+ ]
+}

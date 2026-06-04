@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARE Prep</title>
+  <meta name="description" content="ARE 5.0 division study notes and practice questions with answers." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="index.html">ARE&nbsp;Prep</a>
+    <p class="tagline">Study on the go.</p>
+  </header>
+
+  <main class="wrap" id="main">
+    <a class="backlink" href="index.html">&larr; All divisions</a>
+    <div id="content"><p class="empty">Loading…</p></div>
+  </main>
+
+  <script>
+    const LETTERS = ['A','B','C','D','E','F'];
+    function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+    function qs(name){return new URLSearchParams(location.search).get(name);}
+
+    const slug = (qs('d')||'').replace(/[^a-z0-9_-]/gi,'');
+    const root = document.getElementById('content');
+
+    if(!slug){ root.innerHTML = '<p class="empty">No division specified.</p>'; }
+    else {
+      fetch('data/'+slug+'.json',{cache:'no-store'})
+        .then(r=>{ if(!r.ok) throw new Error('missing'); return r.json(); })
+        .then(render)
+        .catch(()=>{ root.innerHTML = '<p class="empty">This division isn’t available yet.</p>'; });
+    }
+
+    function render(d){
+      document.title = 'ARE Prep — ' + d.title;
+      const qs = Array.isArray(d.questions) ? d.questions : [];
+      const total = qs.length;
+
+      const concepts = (d.concepts||[]).map(c =>
+        `<dt>${esc(c.term)}</dt><dd>${c.def||''}</dd>`).join('');
+
+      const quiz = qs.map((q,i) => {
+        const opts = (q.options||[]).map((o,j) =>
+          `<li><button class="opt" data-q="${i}" data-o="${j}">
+             <span class="ltr">${LETTERS[j]}</span><span>${o}</span>
+           </button></li>`).join('');
+        const src = q.source === 'manual'
+          ? '<span class="q-source manual">From the manual</span>'
+          : '<span class="q-source extra">Extra practice</span>';
+        return `<div class="mcq" id="mcq-${i}">
+          ${src}
+          <div class="qnum">Question ${i+1} of ${total}</div>
+          <div class="qtext">${q.q||''}</div>
+          <ul class="options">${opts}</ul>
+          <div class="explain" id="exp-${i}">
+            <span class="lbl">Answer — ${LETTERS[q.answer]||''}</span>
+            ${q.explanation||''}
+          </div>
+        </div>`;
+      }).join('');
+
+      root.innerHTML = `
+        <p class="kicker">${esc(d.code)}</p>
+        <h1 class="title">${esc(d.title)}</h1>
+        <p class="lede">${d.lede||''}</p>
+
+        <h2 class="section-head">Study notes</h2>
+        <div class="study">${d.study||''}</div>
+        ${concepts ? `<h3>Key terms</h3><dl class="concepts">${concepts}</dl>` : ''}
+
+        <h2 class="section-head">Practice questions</h2>
+        ${total ? `
+          <div class="quiz-meta">
+            <span id="progress">0 / ${total} answered</span>
+            <span class="score" id="score">Score 0</span>
+          </div>
+          <div id="quiz">${quiz}</div>
+          <button class="reset-btn" id="reset">Reset quiz</button>
+        ` : '<p class="empty">No questions for this division yet.</p>'}
+      `;
+
+      // quiz logic
+      const answered = new Set();
+      let correct = 0;
+      const progressEl = document.getElementById('progress');
+      const scoreEl = document.getElementById('score');
+
+      root.querySelectorAll('.opt').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const qi = +btn.dataset.q, oi = +btn.dataset.o;
+          if (answered.has(qi)) return;
+          answered.add(qi);
+          const right = qs[qi].answer;
+          const card = document.getElementById('mcq-'+qi);
+          card.querySelectorAll('.opt').forEach(b => {
+            b.disabled = true;
+            const j = +b.dataset.o;
+            if (j === right) b.classList.add('correct');
+          });
+          if (oi === right) correct++;
+          else btn.classList.add('wrong');
+          document.getElementById('exp-'+qi).classList.add('show');
+          progressEl.textContent = `${answered.size} / ${total} answered`;
+          scoreEl.textContent = `Score ${correct}` + (answered.size===total ? ` / ${total}` : '');
+        });
+      });
+
+      const reset = document.getElementById('reset');
+      if (reset) reset.addEventListener('click', () => render(d));
+    }
+  </script>
+</body>
+</html>

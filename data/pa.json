@@ -1,0 +1,455 @@
+{
+ "code": "PA",
+ "slug": "pa",
+ "title": "Programming &amp; Analysis",
+ "lede": "This division covers how an architect researches and evaluates a project's context, site, codes, and program to define the problem before design begins—spanning urban/environmental context, zoning and building regulations, site and climatic analysis, programming methods, budgeting and finance, and the selection of structural systems.",
+ "study": "<h3>Building &amp; Community Context</h3>\n<ul>\n<li><strong>City planning history:</strong> garden city (Ebenezer Howard, 1898—6000 ac tract, 30,000 people on 1000 ac, 5000-ac greenbelt); <strong>cité industrielle</strong> (Tony Garnier, 1917—first to emphasize zoning); <strong>new urbanism</strong> (Seaside FL, late 1980s, Duany &amp; Plater-Zyberk—mixed use, walkability, reduced auto dependence).</li>\n<li><strong>Sustainability hierarchy for site selection:</strong> reusing an existing building has the smallest environmental impact; an addition or developing an already-disturbed site is next; a brand-new building on undeveloped land has the largest impact.</li>\n<li><strong>Catchment area:</strong> the geographic region whose population is the market for a development; bounded by physical features, political lines, or transportation.</li>\n<li><strong>Neighborhood unit (Clarence Perry, 1929):</strong> sized to a walk to an elementary school; major streets at the edges, not through it.</li>\n<li><strong>Personal space (Edward T. Hall):</strong> intimate (to ~18 in), personal (~1.5–2.5 ft), social (4–12 ft), public (12 ft+). <strong>Proxemics</strong> = study of human use of space. Sociopetal = brings people together; sociofugal = keeps them apart.</li>\n<li><strong>Defensible space</strong> (Oscar Newman) → CPTED: surveillance, territoriality, real/symbolic barriers reduce crime.</li>\n</ul>\n\n<h3>Climate, Solar &amp; Sustainable Site</h3>\n<ul>\n<li>Four climate regions: <strong>cool, temperate, hot-humid, hot-arid</strong>. Energy codes use 8 DOE/ASHRAE climate zones.</li>\n<li><strong>Best orientation</strong> (N. Hemisphere): long axis east-west, principal facade south or 5°–25° east of south. South overhangs shade summer sun; <strong>east/west facades use vertical baffles</strong> (low morning/afternoon sun).</li>\n<li><strong>Albedo / solar reflectance (SR):</strong> 0 (absorbs all) to 1.0 (reflects all). <strong>SRI:</strong> standard black = 0, standard white = 100. High SRI/SR materials mitigate the heat island effect.</li>\n<li>Don't develop: wetlands, sites within <strong>100 ft of wetlands</strong>, elevations <strong>under 5 ft above a 100-year floodplain</strong>, endangered-species habitat, prime farmland, historic/burial sites. The <strong>USGS</strong> confirms floodplain locations.</li>\n<li><strong>Wetlands</strong> protected federally by the Clean Water Act (1972); jurisdictional wetlands administered by the <strong>US Army Corps of Engineers</strong>. <strong>EIS</strong> required of federal agencies under NEPA (1969), enforced by EPA.</li>\n<li><strong>Bioswale</strong> = grass-lined ditch detaining runoff (phytoremediation). Limit site disturbance to 40 ft beyond building, 5 ft beyond curbs/walks, 25 ft beyond permeable areas.</li>\n</ul>\n\n<h3>Codes &amp; Regulations</h3>\n<ul>\n<li><strong>IBC</strong> (ICC) updated every 3 years; <strong>no time limit</strong> on a state adopting it—states may adopt, amend, or write their own. Code authority derives from the police powers reserved to states by the <strong>10th Amendment</strong>.</li>\n<li>Enforced by the local <strong>AHJ</strong> via permits and inspections; <strong>the architect is responsible for code-compliant design</strong>. Federal projects (post offices, military) are exempt from local codes but follow local zoning.</li>\n<li>Codes are mostly <strong>prescriptive</strong>, based on <strong>least acceptable risk</strong>. The IBC addresses exit stair width, number of stories, occupancy; it does NOT set barrier-free parking counts (ADA/zoning do). NEC (NFPA 70) is the electrical code used everywhere.</li>\n<li><strong>Zoning</strong> (first ordinance NYC 1916) regulates use-group separation, setbacks, max coverage/min green space, height, and parking/loading. Stormwater is in the plumbing code; accessible paths in the IBC.</li>\n<li><strong>Fire/flammability tests:</strong> ASTM E119 (wall/floor assemblies, hose-stream test, 1–4 hr ratings); NFPA 252 (doors); NFPA 257 (windows/glass block); ASTM E84 Steiner tunnel test → Flame Spread Index (Class A 0–25, B 26–75, C 76–200) and Smoke-Developed Index; NFPA 265/286 room-corner tests; NFPA 701 (drapery/textiles).</li>\n</ul>\n\n<h3>Site Analysis</h3>\n<ul>\n<li><strong>PLSS:</strong> section = 1 mi² = 640 ac; quarter-quarter section = 40 ac; township = 6 mi square = 36 sections; 1 acre = 43,560 ft².</li>\n<li><strong>Slope (%) = (vertical rise / horizontal run) × 100.</strong> 0–4% intense use/easy to build; 4–10% moderate; over 10% difficult; over 25% erosion-prone.</li>\n<li>Contour lines point downslope at ridges, upslope at valleys; equal spacing = uniform slope. Cut should balance fill. Orient buildings parallel to contours to minimize earthwork.</li>\n<li><strong>Soil grain size:</strong> gravel (over 2 mm), sand (0.05–2 mm), silt (0.002–0.05 mm), clay (under 0.002 mm). Gravel/sand good for loads &amp; drainage; clay expands when wet, poor foundation; peat/organics good for landscaping but must be removed for foundations.</li>\n<li><strong>Surveying existing buildings:</strong> EDM (laser to prism, accurate to 1/64 in @ 1600 ft); REDM (no prism, ~1 in @ 100 ft); photogrammetry, laser scanning (point cloud, no reference points needed).</li>\n</ul>\n\n<h3>Programming, Area &amp; Budget</h3>\n<ul>\n<li><strong>Problem Seeking</strong> (Peña &amp; Parshall): 5 steps—establish goals, collect facts, uncover concepts, determine needs, state the problem—across 4 considerations: <strong>function, form, economy, time</strong>. Programmatic concepts (abstract) precede design concepts (physical). 24 recurring concepts (priority, hierarchy, flexibility = expansibility/convertibility/versatility, etc.).</li>\n<li><strong>Efficiency ratio = net assignable ÷ gross.</strong> Gross = net ÷ efficiency. Typical efficiencies 60–80%. <strong>Rentable area = occupant area × load factor</strong> (BOMA ANSI/BOMA Z65.1; Method A = legacy R/U, Method B = single load factor R/O).</li>\n<li><strong>Budget variables:</strong> quantity, quality, available funds, time—interrelated. <strong>Debt service</strong> is an ongoing cost, NOT part of the project budget. Contingency 5–10% (higher early).</li>\n<li><strong>Estimating accuracy:</strong> project comparison ±15–25%; area/SF method 5–15%; assembly/systems method ~10%.</li>\n<li><strong>Property tax:</strong> assessed value = actual × assessment %; tax = assessed × mill levy ÷ 1000.</li>\n<li><strong>Public finance:</strong> general obligation bonds (tax-backed, voter approval); revenue bonds (user fees); tax-increment financing (no vote); impact fees; subdivision exactions (land/cash dedication). <strong>Land value:</strong> highest-and-best-use via market, cost, or income approach.</li>\n</ul>\n\n<h3>Structural System Selection</h3>\n<ul>\n<li><strong>Wood</strong> one-way; joists span ~20–25 ft; glulam 15–60 ft. <strong>Open-web steel joists</strong> to 60 ft (long-span 96 ft, deep long-span 144 ft). <strong>Pre-engineered rigid steel frame</strong> = fast, economical, column-free for open spans.</li>\n<li><strong>Concrete two-way:</strong> flat plate (light, ~25 ft), flat slab (drop panels/capitals, ~30 ft), waffle slab (~40 ft).</li>\n<li><strong>Fire:</strong> heavy timber chars and retains strength; steel weakens and must be protected; concrete/masonry inherently fire resistant. <strong>Beam holes:</strong> drill in the middle of the web near midspan (avoid high-shear ends and tension/compression flanges).</li>\n<li>Selection criteria: load resistance, use/function, integration with MEP, cost, fire resistance, construction limitations, style, social/cultural fit.</li>\n</ul>",
+ "concepts": [
+  {
+   "term": "Catchment area",
+   "def": "The geographic region whose resident population is the primary market for a development; its boundaries depend on transportation, physical features, and political lines."
+  },
+  {
+   "term": "Proxemics",
+   "def": "Edward T. Hall's study of how people use space, including the four interpersonal distances: intimate (to ~18 in), personal (~1.5–2.5 ft), social (4–12 ft), and public (12 ft+)."
+  },
+  {
+   "term": "Sociopetal vs. sociofugal",
+   "def": "Sociopetal spaces (e.g., chairs facing each other, radial plans) bring people together; sociofugal arrangements discourage interaction."
+  },
+  {
+   "term": "Albedo / Solar Reflectance (SR)",
+   "def": "The fraction of solar radiation a surface reflects, from 0 (absorbs all) to 1.0 (reflects all). Combined with SRI it drives heat-island-reduction strategies."
+  },
+  {
+   "term": "Solar Reflectance Index (SRI)",
+   "def": "A roof's ability to reject solar heat, scaled so a standard black surface is 0 and a standard white surface is 100; higher values are cooler."
+  },
+  {
+   "term": "Jurisdictional wetland",
+   "def": "A wetland administered by the U.S. Army Corps of Engineers and protected federally under the Clean Water Act of 1972; development is restricted within 100 ft of wetlands."
+  },
+  {
+   "term": "Environmental Impact Statement (EIS)",
+   "def": "A document required of federal agencies under the National Environmental Policy Act of 1969 to predict a project's effect on air, water, land, and wildlife; enforced by the EPA."
+  },
+  {
+   "term": "Authority Having Jurisdiction (AHJ)",
+   "def": "The local body that adopts and enforces building codes through permits and inspections; the architect, however, remains responsible for code-compliant design."
+  },
+  {
+   "term": "Flame Spread Index (FSI)",
+   "def": "An ASTM E84 (Steiner tunnel test) rating from 0–100+ classifying finishes: Class A 0–25, Class B 26–75, Class C 76–200, with Class A most fire resistant."
+  },
+  {
+   "term": "Programmatic concept",
+   "def": "An abstract solution to a client's problem (e.g., expansibility, priority, hierarchy) developed in programming that later becomes the basis for a physical design concept."
+  },
+  {
+   "term": "Efficiency (net-to-gross) ratio",
+   "def": "Net assignable area divided by gross building area, typically 60–80%; gross area is found by dividing net assignable area by the efficiency ratio."
+  },
+  {
+   "term": "Load factor",
+   "def": "A multiplier applied to a tenant's occupant area to determine rentable area, accounting for a prorated share of common building areas (per BOMA ANSI/BOMA Z65.1)."
+  },
+  {
+   "term": "Mill levy",
+   "def": "Property-tax rate expressed in mills (thousandths of a dollar) per $1000 of assessed value; tax = assessed value × mill levy ÷ 1000."
+  },
+  {
+   "term": "Tax-increment financing (TIF)",
+   "def": "A method where a city freezes assessed values in a special district, makes improvements, and uses the later increase in tax revenue to retire bonds; it requires no public vote."
+  },
+  {
+   "term": "Highest and best use",
+   "def": "The appraisal principle that land value assumes development yielding the greatest return on investment; underused land is 'underdeveloped.'"
+  }
+ ],
+ "questions": [
+  {
+   "source": "manual",
+   "q": "<p>An accounting firm in a suburban office park needs at least twice its current space, and sustainability is an important factor (the owner will spend more to minimize environmental impact). The owner is considering four options. Which is most suitable?</p>",
+   "options": [
+    "the undeveloped site",
+    "the abandoned warehouse",
+    "the adjacent office building",
+    "the addition"
+   ],
+   "answer": 2,
+   "explanation": "Developing an existing (undeveloped) site has the largest environmental impact. Reusing the abandoned warehouse or building an addition has less impact than new construction, but moving into the existing adjacent office building has the smallest environmental impact."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A multistory residential building is proposed for undeveloped property in an upper-midwestern (snowy) state. There is a wetland at the northeastern edge, a detention area on the adjacent west property draining north to the wetland, and access from a cul-de-sac at the southwest border. Taking energy conservation into account, which design option is best for building orientation and parking location?</p>",
+   "options": [
+    "Orient the building on the east side with a north-south axis and the parking to the west.",
+    "Orient the building on the north side with an east-west axis and the parking to the south.",
+    "Orient the building on the west side with a north-south axis and the parking to the east.",
+    "Orient the building on the south side with an east-west axis and the parking to the north."
+   ],
+   "answer": 1,
+   "explanation": "Location on the property matters less than the axis. An east-west axis lets the building take advantage of solar heat and light, reducing heating and electric costs. Locating it to the north provides better parking access to the south and a potential view to the north."
+  },
+  {
+   "source": "manual",
+   "q": "<p>While considering development of a site, the owner suspects that part of the land may include a 100-year floodplain. Which of these agencies can confirm the location of this plain?</p>",
+   "options": [
+    "U.S. Forestry Service (USFS)",
+    "U.S. Army Corps of Engineers (USACE)",
+    "State Department of Natural Resources (DNR)",
+    "U.S. Geological Survey (USGS)"
+   ],
+   "answer": 3,
+   "explanation": "The USGS keeps topographical information on all parts of the United States, including the location of floodplains."
+  },
+  {
+   "source": "manual",
+   "q": "<p>The International Code Council updates the International Building Code every three years. After each update is issued, how much time does a U.S. state have to adopt it?</p>",
+   "options": [
+    "three months",
+    "one year",
+    "two years",
+    "no time limit"
+   ],
+   "answer": 3,
+   "explanation": "It is up to each state to decide when, or whether, to adopt each IBC update. A state may use the IBC as is, amend it, or create its own model code instead; some cities also add local amendments."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Which of the following requirements is NOT addressed in the International Building Code (IBC)?</p>",
+   "options": [
+    "number of barrier-free parking spaces",
+    "width of an exit stair",
+    "maximum number of stories in a building",
+    "maximum occupancy of a floor"
+   ],
+   "answer": 0,
+   "explanation": "Exit stairs, number of stories, and occupancy are all addressed by the IBC. The number and size of barrier-free spaces are addressed by local zoning requirements and the Americans with Disabilities Act (ADA)."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Zoning requirements typically regulate which aspects of a site? (Three apply; choose the option that lists only items regulated by zoning.)</p>",
+   "options": [
+    "separation of use groups, accessible paths of travel, stormwater from roof drains",
+    "setbacks from property lines, minimum green spaces, loading spaces and parking",
+    "separation of use groups, setbacks from property lines, accessible paths of travel",
+    "stormwater from roof drains, minimum green spaces, accessible paths of travel"
+   ],
+   "answer": 1,
+   "explanation": "Zoning typically addresses setbacks (to maintain distances between buildings), maximum coverage/minimum green space, and loading and parking. Stormwater is in the International Plumbing Code; separation of use groups and accessible paths of travel are in the IBC."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A site analysis is performed to find the best location and orientation for a home to be built on a two-acre lot. Which of these factors would NOT typically be included in the site analysis?</p>",
+   "options": [
+    "climate and seasonal wind directions",
+    "pollution and noise sources",
+    "sun angles and views",
+    "threatened and endangered species"
+   ],
+   "answer": 3,
+   "explanation": "Although threatened and endangered species would be a consideration for selecting a site, the site analysis itself would not typically include this information."
+  },
+  {
+   "source": "manual",
+   "q": "<p>An architect creates a single-tenant retail building in an outer corner of an existing indoor-mall parking lot. The owner wants minimal sustainable features that may be located anywhere on the greater mall property as long as the tenant benefits; none currently exist there. Which desired feature will be the MOST problematic to incorporate?</p>",
+   "options": [
+    "on-site generated power",
+    "stormwater runoff treatment",
+    "accessibility to public transportation",
+    "maximizing green spaces"
+   ],
+   "answer": 3,
+   "explanation": "On-site power can be met with a PV array; stormwater treatment with bioswales/detention; transit access by adding a bus stop via agreement. Maximizing green space is problematic and costly because it would require removing existing parking, which is not advisable for a retail site."
+  },
+  {
+   "source": "manual",
+   "q": "<p>On a topographic map with a 5 ft contour interval, three contour intervals separate point A and point B, and the horizontal distance between them is 80 ft. Most nearly, the slope between A and B is:</p>",
+   "options": [
+    "6%",
+    "12%",
+    "15%",
+    "19%"
+   ],
+   "answer": 3,
+   "explanation": "With a 5 ft interval and three intervals between the points, the vertical rise is 15 ft. Slope = (15 ft / 80 ft) × 100 ≈ 19%."
+  },
+  {
+   "source": "manual",
+   "q": "<p>The net assignable area of a small office building has been programmed as 65,000 ft². The desired efficiency ratio is 0.73. What should be the gross area of the building?</p>",
+   "options": [
+    "80,000 ft²",
+    "89,000 ft²",
+    "99,000 ft²",
+    "110,000 ft²"
+   ],
+   "answer": 1,
+   "explanation": "Divide the net assignable area by the efficiency ratio: 65,000 ÷ 0.73 ≈ 89,000 ft²."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A small insurance company is moving to leased office space. The architect determines the client needs about 4500 ft² of net assignable space. Building efficiency is 0.75 and the building load factor is 1.20. Approximately how much space does the client need to lease?</p>",
+   "options": [
+    "5400 ft²",
+    "6000 ft²",
+    "7200 ft²",
+    "8800 ft²"
+   ],
+   "answer": 2,
+   "explanation": "First find gross area: 4500 ÷ 0.75 = 6000 ft². Then multiply by the load factor for rentable area: 6000 × 1.20 = 7200 ft²."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Which of the following need NOT be accounted for in a project development budget?</p>",
+   "options": [
+    "professional services",
+    "debt service",
+    "site development",
+    "a contingency"
+   ],
+   "answer": 1,
+   "explanation": "Debt service is the long-term cost of paying off the construction/permanent loan and is considered an ongoing cost over many years, not part of the original project development budget."
+  },
+  {
+   "source": "manual",
+   "q": "<p>The assessed valuation of developed property is based on 19% of actual value, and the mill levy is 49.31 mills. A property has an actual value of $150,000. Approximately what is the yearly tax?</p>",
+   "options": [
+    "$1400",
+    "$3000",
+    "$3900",
+    "$5800"
+   ],
+   "answer": 0,
+   "explanation": "Assessed value = $150,000 × 0.19 = $28,500. Yearly tax = $28,500 × 49.31 ÷ 1000 ≈ $1400."
+  },
+  {
+   "source": "manual",
+   "q": "<p>Which of the following project management activities would most likely ensure that construction documents are completed on schedule and within budget?</p>",
+   "options": [
+    "documenting all meetings and correspondence",
+    "establishing time and fee projections",
+    "monitoring time sheets",
+    "setting milestones"
+   ],
+   "answer": 2,
+   "explanation": "Monitoring the progress of a job (via time sheets) is critical to ensuring the original schedule and fee projections are met. Establishing projections and setting milestones are important early steps, but actual completion must be continually compared against the estimate."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A small business plans an office addition for manufacturing that must be as open as possible with few or no obstructions, a minimum clear height of 12 ft, and a concrete floor. Which structural system will be most time and cost effective?</p>",
+   "options": [
+    "post-tensioned concrete slab roof on concrete columns",
+    "pre-engineered rigid steel frame",
+    "open-web trusses on steel columns",
+    "steel beams on concrete masonry walls"
+   ],
+   "answer": 1,
+   "explanation": "A pre-engineered rigid steel frame can span the building width without internal columns, is usually less expensive due to reduced material and labor, and erects faster than the other systems."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A long-span, high-hazard warehouse has no automatic sprinkler system. Which of the following would be LEAST likely to fail after several hours of exposure to fire?</p>",
+   "options": [
+    "steel-reinforced concrete posts and beams",
+    "heavy wood timber",
+    "structural steel",
+    "concrete masonry walls with open-web roof joists"
+   ],
+   "answer": 1,
+   "explanation": "Heavy timber is large enough to burn and char, forming a protective outer 'crust' that protects the interior fibers, allowing it to remain intact. The other options would more likely fail under continued high heat."
+  },
+  {
+   "source": "manual",
+   "q": "<p>A 3 in hole must be drilled through a joist that spans between a suspended ceiling and the floor deck above on a middle floor of a multistory building. A structural engineer approves the hole and indicates exactly where it must be located. Where did the engineer most likely indicate?</p>",
+   "options": [
+    "the middle of the web and close to one of the bearing ends",
+    "close to the bottom of the web, anywhere except the middle third of the beam span",
+    "close to the top of the web, anywhere in the middle third of the beam span",
+    "the middle of the web and as close to the midspan as possible"
+   ],
+   "answer": 3,
+   "explanation": "A beam's strength comes from tension and compression in the top and bottom fibers, so holes near the flanges are avoided; shear is greatest at the bearing ends, so those are avoided too. The best location is the middle of the web at midspan."
+  },
+  {
+   "source": "extra",
+   "q": "<p>According to Hall's interpersonal distances, which zone (about 4 ft to 12 ft) is used for business communication and interactions with strangers or new acquaintances?</p>",
+   "options": [
+    "intimate distance",
+    "personal distance",
+    "social distance",
+    "public distance"
+   ],
+   "answer": 2,
+   "explanation": "Social distance, roughly 4–12 ft, is used for business communication and more formal or impersonal situations; public distance (12 ft+) is for lectures and large audiences."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A site borders a wetland. Per common sustainable site-analysis guidance, the building should avoid being placed at an elevation lower than how far above a 100-year floodplain?</p>",
+   "options": [
+    "1 ft",
+    "5 ft",
+    "10 ft",
+    "25 ft"
+   ],
+   "answer": 1,
+   "explanation": "Sustainable site guidance treats land lower than 5 ft above a 100-year floodplain (and land within 100 ft of wetlands) as unsuitable for development."
+  },
+  {
+   "source": "extra",
+   "q": "<p>An opaque roof material has a high SRI and a high solar reflectance. Compared with a low-SRI material, this roof will primarily:</p>",
+   "options": [
+    "increase the building's contribution to the urban heat island",
+    "reduce the urban heat island effect by rejecting solar heat",
+    "increase stormwater runoff from the roof",
+    "raise the surface emissivity to greater than 1.0"
+   ],
+   "answer": 1,
+   "explanation": "Materials with the highest SRI and SR are the coolest and best for mitigating the heat island effect, the unnatural buildup of heat around buildings; emissivity ranges only from 0 to 1.0."
+  },
+  {
+   "source": "extra",
+   "q": "<p>One acre equals 43,560 ft². A standard PLSS section is one mile square. How many acres does a section contain?</p>",
+   "options": [
+    "40 ac",
+    "160 ac",
+    "640 ac",
+    "43,560 ac"
+   ],
+   "answer": 2,
+   "explanation": "A section (1 mi²) contains 640 acres; a quarter-quarter section (the SE 1/4 of the NW 1/4, for example) contains 40 acres."
+  },
+  {
+   "source": "extra",
+   "q": "<p>During programming using the Problem Seeking method, which of the following is a 'programmatic concept' rather than a 'design concept'?</p>",
+   "options": [
+    "a central atrium that all circulation passes through",
+    "building a structure larger than currently needed to allow for expansion",
+    "expansibility to accommodate future growth",
+    "orienting the building to leave space for a future addition"
+   ],
+   "answer": 2,
+   "explanation": "Expansibility is an abstract programmatic concept. The atrium, the oversized structure, and the orientation for a future addition are specific physical design concepts that respond to that programmatic concept."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A building has a net assignable area of 30,000 ft² and an efficiency ratio of 0.80. What is its gross building area?</p>",
+   "options": [
+    "24,000 ft²",
+    "30,000 ft²",
+    "37,500 ft²",
+    "48,000 ft²"
+   ],
+   "answer": 2,
+   "explanation": "Gross area = net assignable ÷ efficiency = 30,000 ÷ 0.80 = 37,500 ft²."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A municipality wants to fund water and sewer system expansion and intends to repay the debt from charges to the customers who use those services. Which financing method is most appropriate?</p>",
+   "options": [
+    "general obligation bonds",
+    "revenue (rate-supported) bonds",
+    "tax-increment financing",
+    "subdivision exactions"
+   ],
+   "answer": 1,
+   "explanation": "Revenue bonds (rate-supported bonds) are repaid from the revenue collected from customers who use the funded service, making them well suited to water and sewer facilities."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which estimating method, used once preliminary design is complete and the project size is fairly well known, applies an average cost per unit of area and is typically accurate within 5% to 15%?</p>",
+   "options": [
+    "project comparison method",
+    "area (square-foot) method",
+    "assembly (systems) method",
+    "pro forma method"
+   ],
+   "answer": 1,
+   "explanation": "The area/square-foot method uses cost per unit of area when the size is fairly well known and is accurate within about 5–15%. Project comparison is ±15–25% and the assembly method is about ±10%."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A finish material is tested with ASTM E84 (the Steiner tunnel test) and receives a Flame Spread Index of 20. Into which class does it fall?</p>",
+   "options": [
+    "Class A",
+    "Class B",
+    "Class C",
+    "Class D"
+   ],
+   "answer": 0,
+   "explanation": "In the FSI ratings, Class A is 0–25 (most fire resistant), Class B is 26–75, and Class C is 76–200. An FSI of 20 is Class A."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which two-way cast-in-place concrete system uses prefabricated metal or fiberglass pan forms, can economically span up to about 40 ft, and is often left exposed with lighting in the coffers?</p>",
+   "options": [
+    "flat plate",
+    "flat slab",
+    "waffle slab",
+    "one-way beam-and-girder"
+   ],
+   "answer": 2,
+   "explanation": "The waffle slab system supports heavier loads at slightly longer spans (economical up to ~40 ft), uses reusable prefabricated forms, and is frequently left exposed with lighting integrated into the coffers."
+  },
+  {
+   "source": "extra",
+   "q": "<p>An architect must measure the interior of a large historic building. The technique produces a 'point cloud' three-dimensional image, requires no surveyed reference points, and can capture data from a single setup. Which is it?</p>",
+   "options": [
+    "rectified photography",
+    "electromagnetic distance measurement (EDM)",
+    "laser scanning",
+    "convergent photogrammetry"
+   ],
+   "answer": 2,
+   "explanation": "Laser scanning sweeps pulsing laser beams over a surface to produce a point-cloud 3D image; unlike photogrammetry, it needs no surveyed reference points and can gather all information from a single point."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which of the four treatment approaches for a historic structure is the LEAST historically accurate and allows re-creating a non-surviving building or feature in new materials?</p>",
+   "options": [
+    "preservation",
+    "rehabilitation",
+    "restoration",
+    "reconstruction"
+   ],
+   "answer": 3,
+   "explanation": "Ranked from most to least historically accurate, the approaches are preservation, rehabilitation, restoration, and reconstruction. Reconstruction is the least accurate and permits re-creating a non-surviving site or object in new materials."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Roads are classified by capacity and function. Which category is a major continuous route that carries large volumes, usually prohibits on-street parking, and should not provide direct access to building sites?</p>",
+   "options": [
+    "local street",
+    "collector street",
+    "arterial street",
+    "expressway"
+   ],
+   "answer": 2,
+   "explanation": "Arterial streets are major continuous routes carrying large traffic volumes; parking is typically not allowed and direct site access should be avoided. Expressways are limited-access and prohibit pedestrian access entirely."
+  },
+  {
+   "source": "extra",
+   "q": "<p>A tenant's needed occupant area is 5,000 ft² and the building's load factor is 1.15. Approximately what rentable area must the tenant lease?</p>",
+   "options": [
+    "4,350 ft²",
+    "5,000 ft²",
+    "5,750 ft²",
+    "6,150 ft²"
+   ],
+   "answer": 2,
+   "explanation": "Rentable area = occupant area × load factor = 5,000 × 1.15 = 5,750 ft²."
+  },
+  {
+   "source": "extra",
+   "q": "<p>Which soil type expands when wet, is subject to slippage, drains slowly, and is poor for foundations unless kept dry and unsuitable for sewage drain fields?</p>",
+   "options": [
+    "gravel",
+    "sand",
+    "silt",
+    "clay"
+   ],
+   "answer": 3,
+   "explanation": "Clay (particles under 0.002 mm) expands when wet, is prone to slippage, retains water, and is poor for foundations and drain fields. Gravel and sand are good for loads and drainage; silt is stable only when dry."
+  }
+ ]
+}

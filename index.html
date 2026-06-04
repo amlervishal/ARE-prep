@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARE Prep — Study on the go</title>
+  <meta name="description" content="ARE 5.0 review by division — concise study notes and every practice question from the manual, with answers." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="index.html">ARE&nbsp;Prep</a>
+    <p class="tagline">The ARE 5.0, division by division — study on the go.</p>
+    <p class="meta" id="masthead-meta">Six divisions &middot; notes + practice questions with answers</p>
+  </header>
+
+  <main class="wrap">
+    <ul class="div-list" id="div-list"></ul>
+  </main>
+
+  <script>
+    function esc(s) {
+      return String(s).replace(/[&<>"']/g, c =>
+        ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    }
+    fetch('divisions.json', { cache: 'no-store' })
+      .then(r => r.ok ? r.json() : [])
+      .then(divs => {
+        const list = document.getElementById('div-list');
+        if (!Array.isArray(divs) || divs.length === 0) {
+          list.innerHTML = '<li class="div-card"><p class="blurb">Content is being prepared.</p></li>';
+          return;
+        }
+        list.innerHTML = divs.map(d => `
+          <a class="div-card" href="division.html?d=${esc(d.slug)}">
+            <span class="code">${esc(d.code)}</span>
+            <h2>${esc(d.title)}</h2>
+            <p class="blurb">${esc(d.blurb)}</p>
+            <div class="stat">
+              <span>${d.manual_count ?? 0} from the manual</span>
+              <span>${d.extra_count ?? 0} extra practice</span>
+            </div>
+          </a>`).join('');
+        const totalQ = divs.reduce((n, d) => n + (d.manual_count||0) + (d.extra_count||0), 0);
+        document.getElementById('masthead-meta').textContent =
+          `${divs.length} divisions · ${totalQ} practice questions with answers`;
+      })
+      .catch(() => {
+        document.getElementById('div-list').innerHTML =
+          '<li class="div-card"><p class="blurb">Could not load divisions.</p></li>';
+      });
+  </script>
+</body>
+</html>
