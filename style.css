@@ -129,13 +129,26 @@ h1.title {
   letter-spacing: -0.005em; color: var(--ink);
   margin: 44px 0 8px; padding-top: 18px; border-top: 1px solid var(--border);
 }
+.study { font-size: 16.5px; }
 .study h3 {
-  font-family: var(--sans); font-weight: 600; font-size: 16px;
-  color: var(--ink); margin: 24px 0 8px;
+  font-family: var(--serif); font-weight: 500; font-size: 21px;
+  letter-spacing: -0.005em; color: var(--ink); margin: 34px 0 10px;
 }
-.study p { margin: 0 0 14px; }
-.study ul { margin: 0 0 16px; padding-left: 20px; }
-.study li { margin: 4px 0; }
+.study h4 {
+  font-family: var(--sans); font-weight: 600; font-size: 15.5px;
+  color: var(--ink); margin: 22px 0 6px;
+}
+.study p { margin: 0 0 15px; }
+.study ul, .study ol { margin: 0 0 16px; padding-left: 22px; }
+.study li { margin: 5px 0; }
+.study li > strong:first-child { color: var(--ink); }
+.study table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; font-size: 14.5px; }
+.study th, .study td { border: 1px solid var(--border); padding: 8px 11px; text-align: left; vertical-align: top; }
+.study th { background: var(--panel-alt); font-weight: 600; color: var(--ink); }
+.study .note {
+  border-left: 3px solid var(--olive); background: var(--panel);
+  padding: 10px 16px; margin: 16px 0; border-radius: 0 8px 8px 0;
+}
 
 /* Key concepts */
 .concepts { display: grid; grid-template-columns: 1fr; gap: 0; margin: 8px 0 0; }
